@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#924700",
+                    "tertiary-container": "#b75b00",
+                    "surface": "#f8f9ff",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container": "#e5eeff",
+                    "secondary": "#585f67",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#0058be",
+                    "on-secondary-fixed": "#151c23",
+                    "inverse-surface": "#213145",
+                    "error": "#ba1a1a",
+                    "background": "#f8f9ff",
+                    "surface-variant": "#d3e4fe",
+                    "secondary-fixed": "#dce3ec",
+                    "on-secondary-fixed-variant": "#40484f",
+                    "on-tertiary-fixed": "#311400",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb786",
+                    "secondary-container": "#dce3ec",
+                    "on-primary-fixed-variant": "#004395",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#723600",
+                    "on-tertiary-container": "#fffbff",
+                    "surface-container-highest": "#d3e4fe",
+                    "on-primary-container": "#fefcff",
+                    "inverse-primary": "#adc6ff",
+                    "outline": "#727785",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#0b1c30",
+                    "surface-container-low": "#eff4ff",
+                    "surface-bright": "#f8f9ff",
+                    "secondary-fixed-dim": "#c0c7d0",
+                    "on-secondary-container": "#5e656d",
+                    "tertiary-fixed": "#ffdcc6",
+                    "surface-container-high": "#dce9ff",
+                    "on-background": "#0b1c30",
+                    "inverse-on-surface": "#eaf1ff",
+                    "surface-tint": "#005ac2",
+                    "on-primary-fixed": "#001a42",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#adc6ff",
+                    "outline-variant": "#c2c6d6",
+                    "primary-container": "#2170e4",
+                    "on-surface-variant": "#424754"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "card-padding": "1.5rem",
+                    "stack-sm": "0.5rem",
+                    "stack-md": "1rem",
+                    "gutter": "1rem",
+                    "stack-lg": "2rem",
+                    "container-padding": "2rem"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "headline-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f8f9ff;
+            font-family: 'Inter', sans-serif;
+        }
+        .card-shadow {
+            box-shadow: 0 8px 30px rgb(0,0,0,0.04);
+        }
+    </style>
+</head>
+<body class="flex min-h-screen">
+<!-- Sidebar Navigation (From JSON Guidance) -->
+<aside class="hidden md:flex flex-col h-screen left-0 sticky w-72 bg-surface-container-lowest border-r border-outline-variant/20 p-gutter gap-stack-md">
+<div class="mb-stack-lg">
+<h1 class="font-headline-md text-headline-md font-extrabold text-primary">Simplers Pro</h1>
+<p class="text-label-sm font-label-sm text-on-secondary-fixed-variant">Enterprise Admin</p>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 text-secondary rounded-xl px-4 py-3 font-medium hover:bg-surface-variant/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 bg-primary-container/10 text-primary rounded-xl px-4 py-3 font-semibold transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-label-sm">Transactions</span>
+</a>
+<a class="flex items-center gap-3 text-secondary rounded-xl px-4 py-3 font-medium hover:bg-surface-variant/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<span class="font-label-sm">Inventory</span>
+</a>
+<a class="flex items-center gap-3 text-secondary rounded-xl px-4 py-3 font-medium hover:bg-surface-variant/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-label-sm">Customers</span>
+</a>
+<a class="flex items-center gap-3 text-secondary rounded-xl px-4 py-3 font-medium hover:bg-surface-variant/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+<span class="font-label-sm">Staff</span>
+</a>
+<a class="flex items-center gap-3 text-secondary rounded-xl px-4 py-3 font-medium hover:bg-surface-variant/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+<span class="font-label-sm">Analytics</span>
+</a>
+</nav>
+<div class="mt-auto border-t border-outline-variant/20 pt-gutter flex flex-col gap-2">
+<a class="flex items-center gap-3 text-secondary rounded-xl px-4 py-3 font-medium hover:bg-surface-variant/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-sm">Settings</span>
+</a>
+<a class="flex items-center gap-3 text-secondary rounded-xl px-4 py-3 font-medium hover:bg-surface-variant/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="contact_support">contact_support</span>
+<span class="font-label-sm">Support</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col min-w-0 overflow-y-auto">
+<!-- Top App Bar -->
+<header class="bg-surface/80 backdrop-blur-md sticky top-0 z-50 flex items-center justify-between px-gutter py-stack-sm w-full border-b border-outline-variant/30">
+<div class="flex items-center gap-4">
+<h2 class="font-headline-md text-headline-md font-bold tracking-tight text-primary">Cierre de Caja</h2>
+<span class="text-on-secondary-fixed-variant font-medium text-body-md bg-surface-container px-3 py-1 rounded-full">24 Oct, 2023</span>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="flex items-center gap-2 px-4 py-2 rounded-xl text-primary font-semibold hover:bg-primary-container/10 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined" data-icon="picture_as_pdf">picture_as_pdf</span>
+<span class="text-label-sm">Download PDF</span>
+</button>
+<div class="flex items-center gap-2 pl-4 border-l border-outline-variant/30">
+<span class="material-symbols-outlined text-secondary" data-icon="notifications">notifications</span>
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden border-2 border-primary-fixed">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A professional headshot of a business manager in a clean, brightly lit modern office environment. The person has a warm, confident expression and is wearing a sleek navy blue blazer. The background is softly blurred with hints of glass partitions and minimalist tech, reflecting the high-end Simplers Pro brand identity." src="https://lh3.googleusercontent.com/aida/ADBb0ugm1_Wf4lJ8amtVmz-N-hVh5L8svTYcdDjmTjRlGpKM4qnwxfSPYPiahE1vpMnpuWwGkeTGJzwP9smxxohN-7vlx-xA2v5PUP-_PVKaWIosH1kTSTz1TpGerdLRh_N71uBm_uhcL0OJTrOTKxyHTTM47YrbB_GR0drJxbigZ_zIbmEXl3TFuzLLWXJoHLParvcccjR88MTdfJsbc_k-h-6mwTUuPxMiZtvTbv9s9uamApJTP7m0TUhemrWrDUpgRfyb-8m-I5M"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Dashboard Body -->
+<div class="p-container-padding space-y-stack-lg max-w-7xl mx-auto w-full">
+<!-- Summary Grid (Bento Style) -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Total Sales -->
+<div class="bg-surface-container-lowest p-card-padding rounded-[2rem] card-shadow border border-outline-variant/10 flex flex-col justify-between group hover:border-primary/20 transition-all">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+</span>
+<span class="text-label-sm font-label-sm text-primary bg-primary-fixed px-2 py-0.5 rounded-lg">+12%</span>
+</div>
+<p class="text-on-secondary-fixed-variant font-medium text-label-sm uppercase tracking-wider">Ventas Totales</p>
+<h3 class="font-display text-headline-lg text-on-surface mt-1">$45,280.00</h3>
+</div>
+<p class="text-label-sm text-secondary mt-4">Efectivo + Electrónico</p>
+</div>
+<!-- Credit Sales -->
+<div class="bg-surface-container-lowest p-card-padding rounded-[2rem] card-shadow border border-outline-variant/10 flex flex-col justify-between group hover:border-primary/20 transition-all">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-12 h-12 rounded-2xl bg-tertiary/10 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="credit_score">credit_score</span>
+</span>
+</div>
+<p class="text-on-secondary-fixed-variant font-medium text-label-sm uppercase tracking-wider">Ventas a Crédito</p>
+<h3 class="font-display text-headline-lg text-tertiary mt-1">$12,450.00</h3>
+</div>
+<p class="text-label-sm text-secondary mt-4">8 transacciones hoy</p>
+</div>
+<!-- Layaway Initial Payments -->
+<div class="bg-surface-container-lowest p-card-padding rounded-[2rem] card-shadow border border-outline-variant/10 flex flex-col justify-between group hover:border-primary/20 transition-all">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-12 h-12 rounded-2xl bg-secondary-container text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+</span>
+</div>
+<p class="text-on-secondary-fixed-variant font-medium text-label-sm uppercase tracking-wider">Apartados (Depósitos)</p>
+<h3 class="font-display text-headline-lg text-on-surface mt-1">$3,120.00</h3>
+</div>
+<p class="text-label-sm text-secondary mt-4">Resguardos iniciales</p>
+</div>
+<!-- Total Collected -->
+<div class="bg-primary p-card-padding rounded-[2rem] shadow-xl shadow-primary/20 flex flex-col justify-between text-white">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="w-12 h-12 rounded-2xl bg-white/20 text-white flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+</span>
+<span class="material-symbols-outlined text-white/50" data-icon="trending_up">trending_up</span>
+</div>
+<p class="text-white/80 font-medium text-label-sm uppercase tracking-wider">Total Recaudado (Neto)</p>
+<h3 class="font-display text-headline-lg mt-1">$35,950.00</h3>
+</div>
+<p class="text-white/70 text-label-sm mt-4">Flujo de caja real</p>
+</div>
+</section>
+<!-- Detailed Operational Breakdown -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Credit Sales Section -->
+<section class="lg:col-span-2 space-y-stack-md">
+<div class="bg-surface-container-lowest rounded-[2.5rem] card-shadow border border-outline-variant/10 p-card-padding overflow-hidden">
+<div class="flex items-center justify-between mb-6">
+<h4 class="font-headline-md text-on-surface">Ventas a Crédito</h4>
+<button class="text-primary font-semibold text-label-sm hover:underline">Ver todas</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full">
+<thead>
+<tr class="text-left border-b border-outline-variant/20">
+<th class="pb-4 font-label-sm text-secondary uppercase tracking-tight">Cliente</th>
+<th class="pb-4 font-label-sm text-secondary uppercase tracking-tight">Monto</th>
+<th class="pb-4 font-label-sm text-secondary uppercase tracking-tight">Score</th>
+<th class="pb-4 font-label-sm text-secondary uppercase tracking-tight text-right">Estado</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr class="group hover:bg-surface-container-low transition-colors">
+<td class="py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center text-xs font-bold text-primary">RM</div>
+<span class="font-body-md text-on-surface">Roberto Martinez</span>
+</div>
+</td>
+<td class="py-4 font-semibold text-on-surface">$2,450.00</td>
+<td class="py-4">
+<div class="flex items-center gap-1 text-green-600">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">840</span>
+</div>
+</td>
+<td class="py-4 text-right">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold">ACTIVO</span>
+</td>
+</tr>
+<tr class="group hover:bg-surface-container-low transition-colors">
+<td class="py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center text-xs font-bold text-primary">SC</div>
+<span class="font-body-md text-on-surface">Sofia Castro</span>
+</div>
+</td>
+<td class="py-4 font-semibold text-on-surface">$5,800.00</td>
+<td class="py-4">
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">710</span>
+</div>
+</td>
+<td class="py-4 text-right">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold">ACTIVO</span>
+</td>
+</tr>
+<tr class="group hover:bg-surface-container-low transition-colors">
+<td class="py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center text-xs font-bold text-primary">AG</div>
+<span class="font-body-md text-on-surface">Alejandro Gomez</span>
+</div>
+</td>
+<td class="py-4 font-semibold text-on-surface">$1,200.00</td>
+<td class="py-4">
+<div class="flex items-center gap-1 text-green-600">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">890</span>
+</div>
+</td>
+<td class="py-4 text-right">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold">ACTIVO</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Layaways Section -->
+<div class="bg-surface-container-lowest rounded-[2.5rem] card-shadow border border-outline-variant/10 p-card-padding">
+<div class="flex items-center justify-between mb-6">
+<h4 class="font-headline-md text-on-surface">Apartados (Layaways)</h4>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-2xl border border-outline-variant/5 hover:border-primary/20 transition-all cursor-pointer">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">Ticket #4521 - Laptop XPS</span>
+<span class="text-label-sm text-secondary">Depósito: $500.00</span>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-2xl border border-outline-variant/5 hover:border-primary/20 transition-all cursor-pointer">
+<div class="flex flex-col">
+<span class="font-semibold text-on-surface">Ticket #4528 - Smart TV</span>
+<span class="text-label-sm text-secondary">Depósito: $1,200.00</span>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Reconciliation and Final Actions -->
+<aside class="space-y-stack-lg">
+<!-- Cash Reconciliation -->
+<div class="bg-surface-container-lowest rounded-[2.5rem] card-shadow border border-outline-variant/10 p-card-padding">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="balance">balance</span>
+<h4 class="font-headline-md text-on-surface">Conciliación</h4>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center p-4 bg-surface rounded-2xl">
+<span class="text-body-md text-secondary">Esperado en Caja</span>
+<span class="font-bold text-on-surface">$20,380.00</span>
+</div>
+<div class="flex justify-between items-center p-4 bg-surface rounded-2xl">
+<span class="text-body-md text-secondary">Real en Caja</span>
+<div class="relative">
+<input class="bg-transparent border-none text-right font-bold text-primary p-0 focus:ring-0 w-32" type="text" value="$20,380.00"/>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant/20">
+<div class="flex justify-between items-center">
+<span class="text-label-sm font-semibold text-secondary">Diferencia</span>
+<span class="text-label-sm font-bold text-green-600 bg-green-50 px-2 py-1 rounded-lg">$0.00 (Cuadrado)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Finalize Card -->
+<div class="bg-gradient-to-br from-primary to-primary-container p-gutter rounded-[2.5rem] shadow-2xl shadow-primary/30 text-white relative overflow-hidden group">
+<div class="absolute -right-10 -top-10 w-40 h-40 bg-white/10 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700"></div>
+<div class="relative z-10 space-y-6">
+<div>
+<h4 class="font-headline-md">Finalizar Jornada</h4>
+<p class="text-white/80 text-body-md mt-2">Cierra el periodo contable y notifica a administración central.</p>
+</div>
+<button class="w-full bg-white text-primary font-bold py-4 rounded-2xl flex items-center justify-center gap-3 hover:bg-surface-container-lowest transition-all active:scale-[0.97] shadow-lg">
+<span class="material-symbols-outlined" data-icon="lock_open">lock_open</span>
+<span>Cerrar y Publicar</span>
+</button>
+<div class="flex items-center gap-2 justify-center text-white/60 text-xs">
+<span class="material-symbols-outlined text-sm" data-icon="info">info</span>
+<span>Esta acción no se puede deshacer</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<!-- Footer Shell Padding (Responsive) -->
+<div class="h-24 md:hidden"></div>
+</main>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-surface/90 backdrop-blur-lg border-t border-outline-variant/10 flex justify-around items-center py-4 px-6 z-50">
+<button class="flex flex-col items-center gap-1 text-secondary">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px] font-bold">Inicio</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="text-[10px] font-bold">Cierre</span>
+</button>
+<div class="-mt-12 bg-primary w-14 h-14 rounded-full flex items-center justify-center shadow-lg shadow-primary/40 border-4 border-white">
+<span class="material-symbols-outlined text-white" data-icon="add">add</span>
+</div>
+<button class="flex flex-col items-center gap-1 text-secondary">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="text-[10px] font-bold">Clientes</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-secondary">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-[10px] font-bold">Ajustes</span>
+</button>
+</nav>
+</body></html>

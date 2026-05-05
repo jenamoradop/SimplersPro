@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Simplers Terminal - Apartados</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed-variant": "#40484f",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed-dim": "#ffb786",
+            "secondary": "#585f67",
+            "primary-fixed-dim": "#adc6ff",
+            "on-background": "#0b1c30",
+            "surface-tint": "#005ac2",
+            "surface-bright": "#f8f9ff",
+            "inverse-on-surface": "#eaf1ff",
+            "surface-dim": "#cbdbf5",
+            "on-surface-variant": "#424754",
+            "on-primary-fixed-variant": "#004395",
+            "tertiary-container": "#b75b00",
+            "outline-variant": "#c2c6d6",
+            "on-error-container": "#93000a",
+            "outline": "#727785",
+            "on-tertiary-container": "#fffbff",
+            "on-secondary-container": "#5e656d",
+            "surface-container": "#e5eeff",
+            "error-container": "#ffdad6",
+            "surface-container-highest": "#d3e4fe",
+            "on-primary-fixed": "#001a42",
+            "secondary-fixed-dim": "#c0c7d0",
+            "inverse-primary": "#adc6ff",
+            "on-secondary-fixed": "#151c23",
+            "on-primary-container": "#fefcff",
+            "primary-fixed": "#d8e2ff",
+            "tertiary": "#924700",
+            "on-tertiary-fixed": "#311400",
+            "primary": "#0058be",
+            "secondary-fixed": "#dce3ec",
+            "background": "#f8f9ff",
+            "on-primary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "inverse-surface": "#213145",
+            "error": "#ba1a1a",
+            "on-error": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#dce9ff",
+            "surface-container-low": "#eff4ff",
+            "on-tertiary-fixed-variant": "#723600",
+            "tertiary-fixed": "#ffdcc6",
+            "on-surface": "#0b1c30",
+            "secondary-container": "#dce3ec",
+            "primary-container": "#2170e4",
+            "surface-variant": "#d3e4fe",
+            "surface": "#f8f9ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "stack-lg": "2rem",
+            "card-padding": "1.5rem",
+            "container-padding": "2rem",
+            "gutter": "1rem",
+            "stack-sm": "0.5rem",
+            "stack-md": "1rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-lg": ["Inter"],
+            "headline-md": ["Inter"],
+            "display": ["Inter"],
+            "body-md": ["Inter"]
+          },
+          "fontSize": {
+            "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+            "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .glass-effect {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .custom-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      background: #0058be;
+      cursor: pointer;
+      border-radius: 50%;
+      border: 4px solid white;
+      box-shadow: 0 4px 10px rgba(0, 88, 190, 0.3);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-hidden">
+<div class="flex h-screen w-full">
+<!-- SideNavBar (Shared Component) -->
+<aside class="flex flex-col h-full p-4 h-screen w-64 border-r border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-[20px_0_40px_rgba(59,130,246,0.05)] font-['Inter'] antialiased tracking-tight hidden md:flex">
+<div class="flex items-center gap-3 mb-10 px-2">
+<div class="w-10 h-10 bg-primary-container rounded-xl flex items-center justify-center text-white">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">terminal</span>
+</div>
+<div>
+<h1 class="text-xl font-bold text-slate-900 dark:text-white leading-tight">Simplers Pro</h1>
+<p class="text-[10px] uppercase tracking-wider text-slate-500 font-bold">Enterprise Tier</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 transition-all duration-200 ease-in-out hover:bg-slate-50 dark:hover:bg-slate-800/50 active:scale-95 transform transition-transform text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-sm text-label-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 transition-all duration-200 ease-in-out hover:bg-slate-50 dark:hover:bg-slate-800/50 active:scale-95 transform transition-transform text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-label-sm text-label-sm">Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 transition-all duration-200 ease-in-out hover:bg-slate-50 dark:hover:bg-slate-800/50 active:scale-95 transform transition-transform text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200" href="#">
+<span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+<span class="font-label-sm text-label-sm">Automation</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-blue-600 dark:text-blue-400 font-semibold bg-blue-50/50 dark:bg-blue-900/20 rounded-xl active:scale-95 transform transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="terminal" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<span class="font-label-sm text-label-sm">Terminal</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 transition-all duration-200 ease-in-out hover:bg-slate-50 dark:hover:bg-slate-800/50 active:scale-95 transform transition-transform text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-slate-100 dark:border-slate-800">
+<div class="bg-blue-600 p-4 rounded-2xl mb-6">
+<p class="text-white text-xs font-semibold mb-2">Ready for more?</p>
+<button class="w-full bg-white text-blue-600 py-2 rounded-xl text-xs font-bold hover:bg-slate-50 transition-colors">Upgrade Plan</button>
+</div>
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-slate-900 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="help">help</span>
+<span class="text-xs font-medium">Support</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-error hover:text-red-700 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="logout">logout</span>
+<span class="text-xs font-medium">Sign Out</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="flex-1 flex flex-col min-w-0 bg-background overflow-y-auto">
+<!-- TopAppBar (Shared Component) -->
+<header class="flex justify-between items-center px-8 py-4 w-full sticky top-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border-b border-slate-100 dark:border-slate-800 rounded-b-3xl shadow-sm">
+<div class="flex items-center gap-8">
+<span class="text-lg font-black text-slate-900 dark:text-white uppercase tracking-widest">Terminal</span>
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-2 bg-slate-50 border-none rounded-full w-64 text-sm focus:ring-2 focus:ring-primary focus:bg-white transition-all" placeholder="Search orders..." type="text"/>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-label-sm text-label-sm text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors cursor-pointer hover:opacity-80" href="#">Instances</a>
+<a class="font-label-sm text-label-sm text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors cursor-pointer hover:opacity-80" href="#">Logs</a>
+<a class="font-label-sm text-label-sm text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors cursor-pointer hover:opacity-80" href="#">Network</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-50 rounded-full transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-50 rounded-full transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<button class="bg-primary text-white px-6 py-2 rounded-full font-bold text-sm hover:shadow-lg hover:bg-blue-700 transition-all active:scale-95">Deploy</button>
+</div>
+</header>
+<!-- Content Canvas: Layaway (Apartados) Section -->
+<div class="flex-1 p-stack-lg flex flex-col gap-stack-lg max-w-6xl mx-auto w-full">
+<!-- Breadcrumb & Title -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-slate-400 text-sm">
+<span>Terminal</span>
+<span class="material-symbols-outlined text-xs" data-icon="chevron_right">chevron_right</span>
+<span class="text-primary font-semibold">Apartados</span>
+</div>
+<h2 class="font-display text-display text-on-background">Create New Layaway</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter lg:gap-stack-lg">
+<!-- Product Focus Section -->
+<div class="lg:col-span-7 flex flex-col gap-gutter">
+<!-- Product Card -->
+<div class="bg-surface-container-lowest rounded-3xl p-card-padding border border-outline-variant/30 shadow-[0_20px_40px_rgba(0,0,0,0.03)] overflow-hidden relative group">
+<div class="flex flex-col md:flex-row gap-stack-md">
+<div class="w-full md:w-48 h-48 rounded-2xl overflow-hidden bg-slate-100 flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A high-quality studio photograph of a premium ergonomic mechanical keyboard with subtle RGB lighting on a minimalist wooden desk. The background is a clean, bright workspace with soft natural light streaming in, emphasizing professional efficiency and high-end tech. The color palette is dominated by cool whites, light grays, and the deep blue of the keyboard, fitting a modern light-mode design aesthetic." src="https://lh3.googleusercontent.com/aida/ADBb0ugm1_Wf4lJ8amtVmz-N-hVh5L8svTYcdDjmTjRlGpKM4qnwxfSPYPiahE1vpMnpuWwGkeTGJzwP9smxxohN-7vlx-xA2v5PUP-_PVKaWIosH1kTSTz1TpGerdLRh_N71uBm_uhcL0OJTrOTKxyHTTM47YrbB_GR0drJxbigZ_zIbmEXl3TFuzLLWXJoHLParvcccjR88MTdfJsbc_k-h-6mwTUuPxMiZtvTbv9s9uamApJTP7m0TUhemrWrDUpgRfyb-8m-I5M"/>
+</div>
+<div class="flex flex-col justify-between py-2">
+<div>
+<span class="bg-primary-container/10 text-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Electronics</span>
+<h3 class="font-headline-md text-headline-md mt-2">Ultra-Responsive Ergo Keyboard</h3>
+<p class="text-on-surface-variant mt-2 text-sm max-w-sm">Serial Number: SKU-445671-B. Included in this reservation are the extra keycaps and a premium coiled cable.</p>
+</div>
+<div class="mt-4">
+<p class="text-xs text-slate-400 font-medium">Retail Price</p>
+<p class="font-headline-lg text-headline-lg text-primary">$299.00 USD</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Customer Selection Card -->
+<div class="bg-white rounded-3xl p-card-padding border border-outline-variant/30 shadow-[0_10px_30px_rgba(0,0,0,0.02)] flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-3xl" data-icon="person_add">person_add</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-slate-900">No Customer Selected</p>
+<p class="text-xs text-slate-500">Assign a profile to proceed with the reservation.</p>
+</div>
+</div>
+<button class="bg-slate-50 hover:bg-slate-100 text-slate-900 px-5 py-2.5 rounded-xl font-bold text-sm transition-all flex items-center gap-2 border border-slate-200">
+<span class="material-symbols-outlined text-lg" data-icon="search">search</span>
+                Select Customer
+              </button>
+</div>
+</div>
+<!-- Configuration Section (Down Payment & Summary) -->
+<div class="lg:col-span-5 flex flex-col gap-gutter">
+<div class="bg-primary text-white rounded-3xl p-stack-lg shadow-[0_25px_50px_rgba(0,88,190,0.15)] flex flex-col gap-6 relative overflow-hidden">
+<!-- Decorative background circles -->
+<div class="absolute -right-20 -top-20 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
+<div class="absolute -left-10 -bottom-10 w-40 h-40 bg-blue-400/20 rounded-full blur-2xl"></div>
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-6">
+<h4 class="font-headline-md text-headline-md opacity-90">Down Payment</h4>
+<span class="bg-white/20 text-white px-3 py-1 rounded-full text-xs font-bold">Monto Inicial</span>
+</div>
+<div class="flex flex-col items-center gap-4 mb-8">
+<div class="flex items-baseline gap-1">
+<span class="text-2xl font-bold opacity-70">$</span>
+<span class="text-6xl font-black tracking-tighter" id="downpayment-amount">89.70</span>
+</div>
+<div class="bg-white/15 px-4 py-2 rounded-full border border-white/10">
+<span class="text-sm font-bold">30% of total price</span>
+</div>
+</div>
+<div class="px-2">
+<input class="w-full h-2 bg-white/20 rounded-full appearance-none cursor-pointer custom-slider" max="90" min="10" type="range" value="30"/>
+<div class="flex justify-between text-[10px] font-bold mt-4 opacity-60 uppercase tracking-widest">
+<span>Min (10%)</span>
+<span>Max (90%)</span>
+</div>
+</div>
+<div class="mt-8 flex items-center gap-3 bg-blue-800/40 p-4 rounded-2xl border border-white/5">
+<span class="material-symbols-outlined text-blue-200" data-icon="info" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="text-xs text-blue-100 font-medium">Initial % configurable in Pro tier settings. Standard tier is locked between 10-90% range.</p>
+</div>
+</div>
+</div>
+<!-- Summary Table -->
+<div class="bg-surface-container-low rounded-3xl p-card-padding border border-outline-variant/30">
+<h5 class="font-label-sm text-label-sm text-slate-500 uppercase tracking-widest mb-4">Payment Breakdown</h5>
+<div class="space-y-4">
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant">Total Product Price</span>
+<span class="font-bold text-on-surface">$299.00</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant">Down Payment</span>
+<span class="font-bold text-primary">-$89.70</span>
+</div>
+<div class="h-px bg-outline-variant/50 w-full my-2"></div>
+<div class="flex justify-between items-center">
+<span class="font-bold text-on-surface">Remaining Balance</span>
+<span class="font-headline-md text-headline-md text-on-surface">$209.30</span>
+</div>
+</div>
+<div class="mt-8 flex flex-col gap-3">
+<button class="w-full bg-primary text-white py-4 rounded-2xl font-bold text-lg shadow-[0_15px_30px_rgba(0,88,190,0.2)] hover:bg-blue-700 transition-all flex items-center justify-center gap-2 active:scale-[0.98]">
+<span class="material-symbols-outlined" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                  Confirm Layaway
+                </button>
+<button class="w-full bg-white text-slate-400 py-3 rounded-2xl font-semibold text-sm hover:text-slate-600 transition-colors">
+                  Cancel Transaction
+                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer Navigation for Mobile -->
+<footer class="md:hidden fixed bottom-0 left-0 w-full glass-effect border-t border-slate-100 px-6 py-3 flex justify-between items-center z-50">
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px] font-bold uppercase">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" data-icon="terminal" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<span class="text-[10px] font-bold uppercase">Terminal</span>
+</div>
+<div class="bg-primary w-14 h-14 -mt-10 rounded-full border-4 border-white shadow-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="text-[10px] font-bold uppercase">History</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] font-bold uppercase">Profile</span>
+</div>
+</footer>
+</body></html>

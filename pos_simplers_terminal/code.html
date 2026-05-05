@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#ffb786",
+                    "inverse-primary": "#adc6ff",
+                    "on-tertiary-fixed": "#311400",
+                    "on-surface": "#191b23",
+                    "secondary-fixed": "#dce2f3",
+                    "surface-bright": "#f9f9ff",
+                    "primary-600": "#2563EB",
+                    "background": "#f9f9ff",
+                    "gray-700": "#374151",
+                    "on-secondary-container": "#5e6572",
+                    "error-700": "#B91C1C",
+                    "gray-600": "#4B5563",
+                    "on-secondary-fixed-variant": "#404754",
+                    "surface": "#f9f9ff",
+                    "gray-500": "#6B7280",
+                    "outline-variant": "#c2c6d6",
+                    "warning-50": "#FFFBEB",
+                    "primary-fixed": "#d8e2ff",
+                    "on-tertiary-container": "#fffbff",
+                    "surface-container-highest": "#e1e2ec",
+                    "on-primary-container": "#fefcff",
+                    "gray-50": "#F9FAFB",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e6e7f2",
+                    "primary-container": "#2170e4",
+                    "surface-container-low": "#f2f3fd",
+                    "on-tertiary-fixed-variant": "#723600",
+                    "on-surface-variant": "#424754",
+                    "on-tertiary": "#ffffff",
+                    "info-50": "#EFF6FF",
+                    "surface-variant": "#e1e2ec",
+                    "surface-tint": "#005ac2",
+                    "primary-500": "#3B82F6",
+                    "warning-600": "#D97706",
+                    "gray-200": "#E5E7EB",
+                    "success-700": "#047857",
+                    "outline": "#727785",
+                    "primary-50": "#EFF6FF",
+                    "warning-700": "#B45309",
+                    "error-50": "#FEF2F2",
+                    "success-50": "#ECFDF5",
+                    "surface-dim": "#d8d9e3",
+                    "gray-800": "#1F2937",
+                    "secondary": "#585f6c",
+                    "gray-100": "#F3F4F6",
+                    "on-background": "#191b23",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#924700",
+                    "inverse-on-surface": "#eff0fa",
+                    "success-600": "#059669",
+                    "on-primary-fixed": "#001a42",
+                    "tertiary-fixed": "#ffdcc6",
+                    "error-600": "#DC2626",
+                    "error": "#ba1a1a",
+                    "primary-700": "#1D4ED8",
+                    "primary-fixed-dim": "#adc6ff",
+                    "surface-container": "#ecedf7",
+                    "primary-100": "#DBEAFE",
+                    "inverse-surface": "#2e3038",
+                    "primary": "#0058be",
+                    "tertiary-container": "#b75b00",
+                    "on-secondary-fixed": "#151c27",
+                    "info-600": "#2563EB",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#c0c7d6",
+                    "gray-300": "#D1D5DB",
+                    "secondary-container": "#dce2f3",
+                    "gray-400": "#9CA3AF",
+                    "on-error-container": "#93000a",
+                    "info-700": "#1D4ED8",
+                    "on-primary-fixed-variant": "#004395",
+                    "gray-900": "#111827",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "md": "12px",
+                    "lg": "24px",
+                    "header-air": "48px",
+                    "xs": "4px",
+                    "base": "16px",
+                    "sm": "8px",
+                    "xl": "32px"
+            },
+            "fontFamily": {
+                    "hint": ["Inter"],
+                    "subtitle": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-main": ["Inter"],
+                    "metric": ["Inter"],
+                    "page-title": ["Inter"],
+                    "body-secondary": ["Inter"]
+            },
+            "fontSize": {
+                    "hint": ["12px", {"lineHeight": "1.25", "fontWeight": "400"}],
+                    "subtitle": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "1.25", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-main": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "metric": ["30px", {"lineHeight": "1.25", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "page-title": ["24px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                    "body-secondary": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body { background-color: #f9f9ff; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="font-body-main text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full h-16 border-b bg-white dark:bg-gray-950 border-gray-200 dark:border-gray-800 flex items-center justify-between px-6 gap-8 z-50">
+<div class="flex items-center gap-6">
+<h1 class="text-xl font-black text-gray-900 dark:text-gray-50">Simplers Terminal</h1>
+<div class="hidden md:flex items-center gap-4">
+<a class="font-subtitle text-base font-medium text-blue-600 dark:text-blue-400 border-b-2 border-blue-600 pb-4 h-16 flex items-center" href="#">Register</a>
+<a class="font-subtitle text-base font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 transition-opacity flex items-center h-16" href="#">My Shift</a>
+<a class="font-subtitle text-base font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 transition-opacity flex items-center h-16" href="#">History</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2 px-3 py-1 bg-success-50 rounded-full border border-success-700/10">
+<span class="w-2 h-2 rounded-full bg-success-700"></span>
+<span class="text-hint font-hint text-success-700">Sincronizado</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="material-symbols-outlined text-gray-500 hover:text-gray-900 transition-opacity">lock</button>
+<button class="material-symbols-outlined text-gray-500 hover:text-gray-900 transition-opacity">sync</button>
+<button class="material-symbols-outlined text-gray-500 hover:text-gray-900 transition-opacity">more_vert</button>
+<div class="w-8 h-8 rounded-full bg-gray-200 overflow-hidden ml-2 border border-gray-300">
+<img alt="Terminal Operator" class="w-full h-full object-cover" data-alt="Close-up portrait of a professional retail operator in a clean uniform, neutral studio lighting, sharp focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJdy1TY1VvQzwdklXR9Jjg3W8hxVybtQXunrVenhzezpknjAS2aKvrRGa9sw-t5srz2CstkPFS3ErMNJ6vTH4mdKfEXIWsxGSgz_jhZ_Xs9QY8kPzp-awRfMFIxb0aJGGL7HLuSWsd1IwDaM8BB4OMyOhj6zNiv6paq-9qkAQEAF1Dq0Kg_dTLPw2sixCFTp94Bj8HDAQTAhF-1rmN8HoQGqR_94CoM-gZJBRYoEEVFxtbPnN28kAimnP-JLWW9TchXlM4w-h7"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex h-[calc(100vh-64px)] overflow-hidden">
+<!-- Left Zone: Product Catalog (60%) -->
+<section class="w-3/5 flex flex-col bg-surface border-r border-gray-200 overflow-hidden">
+<!-- Search and Categories -->
+<div class="p-lg space-y-md">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-base top-1/2 -translate-y-1/2 text-gray-400">search</span>
+<input class="w-full pl-xl pr-base py-md bg-white border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-100 focus:border-blue-500 outline-none font-body-main transition-all" placeholder="Buscar productos..." type="text"/>
+</div>
+<div class="flex gap-sm overflow-x-auto no-scrollbar pb-xs">
+<button class="px-base py-sm bg-primary text-on-primary rounded-full font-label-caps whitespace-nowrap">Todos</button>
+<button class="px-base py-sm bg-white border border-gray-300 text-gray-700 rounded-full font-label-caps hover:bg-gray-50 whitespace-nowrap transition-colors">Bebidas</button>
+<button class="px-base py-sm bg-white border border-gray-300 text-gray-700 rounded-full font-label-caps hover:bg-gray-50 whitespace-nowrap transition-colors">Snacks</button>
+<button class="px-base py-sm bg-white border border-gray-300 text-gray-700 rounded-full font-label-caps hover:bg-gray-50 whitespace-nowrap transition-colors">Cafetería</button>
+<button class="px-base py-sm bg-white border border-gray-300 text-gray-700 rounded-full font-label-caps hover:bg-gray-50 whitespace-nowrap transition-colors">Panadería</button>
+<button class="px-base py-sm bg-white border border-gray-300 text-gray-700 rounded-full font-label-caps hover:bg-gray-50 whitespace-nowrap transition-colors">Postres</button>
+</div>
+</div>
+<!-- Product Grid -->
+<div class="flex-1 overflow-y-auto p-lg pt-0">
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Product Card 1 -->
+<button class="group flex flex-col bg-white border border-gray-200 rounded-xl overflow-hidden hover:border-primary-500 hover:shadow-sm transition-all active:scale-[0.98]">
+<div class="h-40 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Overhead view of a perfectly poured espresso in a white ceramic cup with rich crema and soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxPZpv3cUEjc7MznqdhkiO76BPPRmFmyksfOjXBhUc69ZCEzKo7ntNHMRQbcJXLtemyCxXB_X6Bll1cjK46txuKnXRPKvSZBe9D34p4coboQxVT4-KGViL8F1C4INaqkp9BRrGTYAFNBka4VWv8zYNq2qFZFDPLPCQja7wcacPs5KtohkAYLCzRi70f2JXkgp4tTIs2vYtIP2bMi0XHD3RY4dH7tKkF03UEtw-d3c0QBLKb5Mu6sDUgiyeccU3_yznvHjeePR-"/>
+</div>
+<div class="p-md text-left flex-1 flex flex-col justify-between">
+<span class="font-body-secondary text-gray-900 font-semibold mb-xs">Espresso Doble</span>
+<span class="font-metric text-lg text-primary">$45.00</span>
+</div>
+</button>
+<!-- Product Card 2 -->
+<button class="group flex flex-col bg-white border border-gray-200 rounded-xl overflow-hidden hover:border-primary-500 hover:shadow-sm transition-all active:scale-[0.98]">
+<div class="h-40 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up of a glazed artisanal donut on a minimalist grey plate with soft side lighting and fine sugar detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1KzYXvrkiapkHdE7h5v-wQGkbeLB4B-GstsX6Dt-GTWBTlXssCM5PAw4MI5wjLQQ9ULwoAlwsj9A-lZvp-ifgdM0lYMjtfUnFujNqmqNBI836zLPuB-ShqDPy37t-odBzkHBrdCPAfs1K-vgBO-ipzZob8flMg-KUnHz5zhqca937iv6ZUJpsTFmOdwVF2p8Jzx2zFiB3tcTbzeH2ZS1haXNEs0lhNJfPfrInEknMLt1gkk6Yfz_z_yyJXFGq_WUol-zrYQei"/>
+</div>
+<div class="p-md text-left flex-1 flex flex-col justify-between">
+<span class="font-body-secondary text-gray-900 font-semibold mb-xs">Dona Glaseada</span>
+<span class="font-metric text-lg text-primary">$32.00</span>
+</div>
+</button>
+<!-- Product Card 3 -->
+<button class="group flex flex-col bg-white border border-gray-200 rounded-xl overflow-hidden hover:border-primary-500 hover:shadow-sm transition-all active:scale-[0.98]">
+<div class="h-40 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A cold glass of iced latte with swirling milk and espresso layers, condensation on glass, bright airy lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZoRW-0B_eYtWgMGEloYkvSU0X4V9FHaM_RZfs_QT11Ki7dTEOCvkQJ1XqngoS70aO3Tq3QX24W9n0JLC5_pBMfMPFE3GTYEdnFOWi1Rv6_7nu5voeZGgKUKKWcTEp82P6xS3nI9uqdAsRJikJ4hqnqkX3ErpmjF7CeQ7yj9UQK40uzAvuBPrSOVnuwGFqmU0VXiYp-xDO1WnTjpINiKfKbFImcFB_h5akmmq1la6zxXTLP5zWe5AH3mH-mJxTrDR33gacoJGz"/>
+</div>
+<div class="p-md text-left flex-1 flex flex-col justify-between">
+<span class="font-body-secondary text-gray-900 font-semibold mb-xs">Iced Latte XL</span>
+<span class="font-metric text-lg text-primary">$68.00</span>
+</div>
+</button>
+<!-- Product Card 4 -->
+<button class="group flex flex-col bg-white border border-gray-200 rounded-xl overflow-hidden hover:border-primary-500 hover:shadow-sm transition-all active:scale-[0.98]">
+<div class="h-40 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Two freshly baked chocolate chip muffins with melted chocolate on a wooden cooling rack, warm cozy lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS-2T0yvnIOxuPkXfpI-te0plwE8xUElJxoSTnt5BGsyY6SaXpcCSdP8AbpYV1IEhLfOQt2fSfkahOEweHg6XG59lFu499MBy4hItiP1QnI5fAT7AlJLn7QiBbsW3PqrMaz_XshJ_qaZy5y78wAbY4KHij-EtXCrXo-Mic7WqfQg5-voXvu43WVmyNopygqX_Aq1_9tZjCbOGoKialILjkG3mOJfitYF3ssfDUcGmPCgz2tCbHkrJ9mIzQD-qgpokhmZwqYMsH"/>
+</div>
+<div class="p-md text-left flex-1 flex flex-col justify-between">
+<span class="font-body-secondary text-gray-900 font-semibold mb-xs">Muffin Chocolate</span>
+<span class="font-metric text-lg text-primary">$38.00</span>
+</div>
+</button>
+<!-- Product Card 5 -->
+<button class="group flex flex-col bg-white border border-gray-200 rounded-xl overflow-hidden hover:border-primary-500 hover:shadow-sm transition-all active:scale-[0.98]">
+<div class="h-40 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artisanal chocolate chip cookies stacked on a white ceramic plate, professional food photography, shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqAe4id9KjcPlXuc_hxFqky4oafU2oJz3HUWtLghnln_SyvXNug25DNATD801oBjZY0W_2aIsuBfspTWrhWMZ-SZ6-lT-2CLvpKZ5ythrC7rDpsdZFd8ktm26wYsSEr6xIRi5NGPSRE9fwKPFJ38_LNYkFfzzOZV9o1EOn0nHA2lLYLSwWxqksVRcNBMA-7rLrc309G1vMgWOg9fJErAERVN2vLt8USGAcP33zUV8OL60jgRw-Kt5X1F0fVagvWRnRbPAEtlxe"/>
+</div>
+<div class="p-md text-left flex-1 flex flex-col justify-between">
+<span class="font-body-secondary text-gray-900 font-semibold mb-xs">Galleta Triple Choc</span>
+<span class="font-metric text-lg text-primary">$28.00</span>
+</div>
+</button>
+<!-- Product Card 6 -->
+<button class="group flex flex-col bg-white border border-gray-200 rounded-xl overflow-hidden hover:border-primary-500 hover:shadow-sm transition-all active:scale-[0.98]">
+<div class="h-40 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Creamy cappuccino with latte art in a blue cup, rustic cafe setting with warm morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyzUz9kDfeJgfRWZfZ1BqZu7BrbSkt72UcEUCtYE-R-gEIV1_N8WEqMQpSvQ3BhaMPztz2hLpgQ5G27TEGgm1ExfGHOjw1Zc8F2Mi6VxbwUgfsjSeypg8rJ2lJzjUzjoR2GT1YXHpfnY-VHjeDE-6kyMMdh59OGIJzPPmvTQ6_a8Dq3D4-rgw8GGnmnD_mfEalqEVagf9wkrsXtAgfhfTuPA-Tob6Ph0FssfaJTSOn48KudeSsMFCbitWAHArv5mAThvh2x4pk"/>
+</div>
+<div class="p-md text-left flex-1 flex flex-col justify-between">
+<span class="font-body-secondary text-gray-900 font-semibold mb-xs">Cappuccino</span>
+<span class="font-metric text-lg text-primary">$52.00</span>
+</div>
+</button>
+</div>
+</div>
+</section>
+<!-- Right Zone: Cart/Ticket (40%) -->
+<section class="w-2/5 flex flex-col bg-white overflow-hidden shadow-[-4px_0_12px_rgba(0,0,0,0.02)]">
+<div class="p-lg border-b border-gray-100 flex justify-between items-center bg-gray-50/50">
+<div>
+<h2 class="font-page-title text-gray-900">Nueva Orden</h2>
+<p class="font-hint text-gray-500">Mesa #04 • Mesero: Juan P.</p>
+</div>
+<button class="p-sm rounded-lg hover:bg-gray-200 text-gray-400 hover:text-error transition-colors">
+<span class="material-symbols-outlined">delete_sweep</span>
+</button>
+</div>
+<!-- Cart Items -->
+<div class="flex-1 overflow-y-auto p-base space-y-md">
+<!-- Item 1 -->
+<div class="flex items-center gap-base p-sm rounded-xl border border-transparent hover:border-gray-100 group transition-all">
+<div class="flex-1">
+<h3 class="font-body-main font-semibold text-gray-900">Espresso Doble</h3>
+<p class="font-hint text-gray-500">$45.00 c/u</p>
+</div>
+<div class="flex items-center gap-sm">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-gray-200 hover:bg-gray-50 active:bg-gray-100">
+<span class="material-symbols-outlined text-gray-600">remove</span>
+</button>
+<span class="w-8 text-center font-metric text-base">2</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-gray-200 hover:bg-gray-50 active:bg-gray-100">
+<span class="material-symbols-outlined text-gray-600">add</span>
+</button>
+</div>
+<div class="w-20 text-right">
+<span class="font-body-main font-bold text-gray-900">$90.00</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center gap-base p-sm rounded-xl border border-transparent hover:border-gray-100 group transition-all">
+<div class="flex-1">
+<h3 class="font-body-main font-semibold text-gray-900">Iced Latte XL</h3>
+<p class="font-hint text-gray-500">$68.00 c/u</p>
+<p class="font-hint text-blue-600">+ Leche de Almendras</p>
+</div>
+<div class="flex items-center gap-sm">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-gray-200 hover:bg-gray-50 active:bg-gray-100">
+<span class="material-symbols-outlined text-gray-600">remove</span>
+</button>
+<span class="w-8 text-center font-metric text-base">1</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-gray-200 hover:bg-gray-50 active:bg-gray-100">
+<span class="material-symbols-outlined text-gray-600">add</span>
+</button>
+</div>
+<div class="w-20 text-right">
+<span class="font-body-main font-bold text-gray-900">$68.00</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center gap-base p-sm rounded-xl border border-transparent hover:border-gray-100 group transition-all">
+<div class="flex-1">
+<h3 class="font-body-main font-semibold text-gray-900">Muffin Chocolate</h3>
+<p class="font-hint text-gray-500">$38.00 c/u</p>
+</div>
+<div class="flex items-center gap-sm">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-gray-200 hover:bg-gray-50 active:bg-gray-100">
+<span class="material-symbols-outlined text-gray-600">remove</span>
+</button>
+<span class="w-8 text-center font-metric text-base">3</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-gray-200 hover:bg-gray-50 active:bg-gray-100">
+<span class="material-symbols-outlined text-gray-600">add</span>
+</button>
+</div>
+<div class="w-20 text-right">
+<span class="font-body-main font-bold text-gray-900">$114.00</span>
+</div>
+</div>
+</div>
+<!-- Checkout Summary -->
+<div class="p-lg bg-gray-50 border-t border-gray-200 space-y-md">
+<div class="space-y-sm">
+<div class="flex justify-between font-body-secondary text-gray-600">
+<span>Subtotal</span>
+<span>$272.00</span>
+</div>
+<div class="flex justify-between font-body-secondary text-gray-600">
+<span>IVA (16%)</span>
+<span>$43.52</span>
+</div>
+<div class="flex justify-between font-page-title text-gray-900 pt-sm border-t border-gray-200">
+<span>Total</span>
+<span class="text-primary font-metric">$315.52</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-md pt-md">
+<button class="py-lg bg-white border border-gray-300 rounded-xl font-subtitle font-bold text-gray-900 hover:bg-gray-50 transition-colors flex flex-col items-center gap-xs">
+<span class="material-symbols-outlined">receipt</span>
+<span>Pre-ticket</span>
+</button>
+<button class="py-lg bg-primary text-on-primary rounded-xl font-subtitle font-bold hover:bg-primary-700 transition-colors shadow-sm flex flex-col items-center gap-xs">
+<span class="material-symbols-outlined">payments</span>
+<span>Cobrar</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Overlay Loading State (Hidden by default) -->
+<div class="hidden fixed inset-0 bg-black/40 backdrop-blur-sm z-[100] flex items-center justify-center">
+<div class="bg-white p-xl rounded-2xl shadow-lg flex flex-col items-center gap-base max-w-xs text-center">
+<div class="w-12 h-12 border-4 border-primary border-t-transparent rounded-full animate-spin"></div>
+<p class="font-subtitle text-gray-900">Procesando Pago...</p>
+<p class="font-hint text-gray-500">Por favor, pida al cliente que inserte o acerque su tarjeta en la terminal.</p>
+</div>
+</div>
+</body></html>

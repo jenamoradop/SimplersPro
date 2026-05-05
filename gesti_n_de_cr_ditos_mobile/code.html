@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestión de Créditos - POS Pro Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#d3e4fe",
+                        "surface-container-high": "#dce9ff",
+                        "secondary-fixed": "#dce3ec",
+                        "on-tertiary-container": "#fffbff",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#dce3ec",
+                        "surface-bright": "#f8f9ff",
+                        "on-secondary-fixed-variant": "#40484f",
+                        "on-secondary-fixed": "#151c23",
+                        "surface-container-highest": "#d3e4fe",
+                        "secondary-fixed-dim": "#c0c7d0",
+                        "tertiary": "#924700",
+                        "tertiary-fixed-dim": "#ffb786",
+                        "outline-variant": "#c2c6d6",
+                        "primary-fixed": "#d8e2ff",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffdcc6",
+                        "background": "#f8f9ff",
+                        "tertiary-container": "#b75b00",
+                        "surface-container-low": "#eff4ff",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#cbdbf5",
+                        "surface": "#f8f9ff",
+                        "on-primary-fixed": "#001a42",
+                        "on-secondary-container": "#5e656d",
+                        "error-container": "#ffdad6",
+                        "on-background": "#0b1c30",
+                        "primary-container": "#2170e4",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#213145",
+                        "on-primary-fixed-variant": "#004395",
+                        "secondary": "#585f67",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#0b1c30",
+                        "surface-container": "#e5eeff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#fefcff",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "primary": "#0058be",
+                        "on-surface-variant": "#424754",
+                        "outline": "#727785",
+                        "inverse-on-surface": "#eaf1ff",
+                        "primary-fixed-dim": "#adc6ff",
+                        "surface-tint": "#005ac2",
+                        "on-tertiary-fixed": "#311400",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#adc6ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "3xl": "1.5rem"
+                    },
+                    "spacing": {
+                        "stack-sm": "0.5rem",
+                        "gutter": "1rem",
+                        "container-padding": "2rem",
+                        "stack-lg": "2rem",
+                        "card-padding": "1.5rem",
+                        "stack-md": "1rem"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-100 dark:border-gray-800 shadow-sm flex items-center justify-between px-6 py-4 w-full h-16">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-blue-600 dark:text-blue-400 active:scale-95 duration-200">menu</button>
+<h1 class="text-xl font-bold tracking-tight text-blue-600 dark:text-blue-400 font-headline-md">Gestión de Créditos</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary/20">
+<img alt="Admin User" data-alt="A professional headshot of a smiling store manager in a brightly lit office environment. The image is clean and minimalist, with a soft-focus background of a modern workspace. The lighting is warm and natural, reinforcing an efficient and friendly brand identity suitable for a SaaS administrator profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqb4H4LtLt61OdD0FPQSL0mVP_cFmegLGWUV5v20VKMg4eOweI7oZTVxeIP179_Ixt-tIszcY7jnSRM2rSZYAAG-zhDiHSwLm5vnfOiqc4nTdEDHowfoDdx0ccv4fVuGkFqQi9Z2A3DCzONar_SNHw2qPmu2odcRSv8cal3jsfj1vTHE7DIJ0fLOMwPoo_nWCQ5q3edbVyzdS60k9pu0lBPVXUQDZdhOGVWYzlRxnteLPGW2n6G4WbmH04HhjJ5g0t2CIcyfSY"/>
+</div>
+</header>
+<main class="pt-20 pb-32 px-4 space-y-6">
+<!-- Search Bar -->
+<div class="relative w-full">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full bg-surface-container-lowest border-none rounded-2xl py-4 pl-12 pr-4 shadow-sm focus:ring-2 focus:ring-primary/20 font-body-md text-on-surface" placeholder="Buscar clientes..." type="text"/>
+</div>
+<!-- Summary Horizontal Scroll -->
+<div class="flex overflow-x-auto gap-4 no-scrollbar pb-2">
+<!-- Total Pending -->
+<div class="flex-shrink-0 w-64 p-card-padding rounded-3xl bg-white border border-gray-100 shadow-sm">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary bg-primary-fixed p-2 rounded-xl">account_balance_wallet</span>
+<span class="text-label-sm font-label-sm text-secondary">Crédito Pendiente Total</span>
+</div>
+<div class="text-headline-md font-headline-md text-on-surface">$1,452,800</div>
+<div class="mt-2 flex items-center text-label-sm text-green-600 font-label-sm">
+<span class="material-symbols-outlined text-[16px] mr-1">trending_up</span>
+                    +4.2% vs mes anterior
+                </div>
+</div>
+<!-- Due Today -->
+<div class="flex-shrink-0 w-64 p-card-padding rounded-3xl bg-error-container border border-error/10 shadow-sm relative overflow-hidden">
+<div class="absolute top-0 right-0 p-2">
+<span class="bg-error text-white text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">Urgent</span>
+</div>
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-error bg-white/50 p-2 rounded-xl">event_busy</span>
+<span class="text-label-sm font-label-sm text-on-error-container">Cobros Vencen Hoy</span>
+</div>
+<div class="text-headline-md font-headline-md text-on-error-container">14 Facturas</div>
+<div class="mt-2 text-label-sm font-label-sm text-on-error-container/80">Total: $42,500.00</div>
+</div>
+<!-- Risk Score -->
+<div class="flex-shrink-0 w-64 p-card-padding rounded-3xl bg-white border border-gray-100 shadow-sm">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-tertiary bg-tertiary-fixed p-2 rounded-xl">speed</span>
+<span class="text-label-sm font-label-sm text-secondary">Riesgo Promedio</span>
+</div>
+<div class="flex items-end gap-2">
+<div class="text-headline-md font-headline-md text-on-surface">68/100</div>
+<span class="text-label-sm font-label-sm text-tertiary pb-1">Moderado</span>
+</div>
+<!-- Visual Meter -->
+<div class="mt-3 w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[68%]"></div>
+</div>
+</div>
+</div>
+<!-- Featured High Risk Section -->
+<section class="space-y-4">
+<div class="flex justify-between items-center px-2">
+<h2 class="font-headline-md text-headline-md text-on-surface">Créditos por Cobrar</h2>
+<button class="text-primary font-label-sm text-label-sm">Ver todos</button>
+</div>
+<!-- List of Credits -->
+<div class="space-y-3">
+<!-- Card 1: High Risk -->
+<div class="bg-white p-4 rounded-3xl border border-gray-100 shadow-sm flex items-center gap-4 hover:bg-gray-50 transition-colors">
+<div class="relative">
+<img class="w-12 h-12 rounded-2xl object-cover" data-alt="A portrait of a male business customer with a neutral expression, positioned against a soft, clean architectural background. The image uses soft, diffused morning light to create a professional and clean aesthetic, maintaining the brand's minimal and high-end SaaS feel. Colors are muted with subtle blue undertones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqQavlJ0yJ8mIN24v0oT95rBJd2vgX1jdwWe_KoTjtgpyYb3y3c5xxHezcpjr92kT6Hzpl5A7KHEH0YEDYDzp6M2OPgKBKKousQKykL4O-tQ4iUsWQ2II1wLIZ2QAjlBEaa7A2R9swUi74aE_AT2ihVBklpkenGH_Vh_yBtejWv9Rbdhex7BrR7RKsBOeUS1UFpx2O70ap9W64um7Ax6SIwdhs0DLqALhoR5eX1kfvn-C4SmW3iw_jjx5swucS2hL2VxULlMK1"/>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-error rounded-full border-2 border-white"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-body-md font-semibold truncate text-on-surface">Distribuidora Global S.A.</h3>
+<span class="text-error font-bold text-body-md">$24,500</span>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-label-sm font-label-sm px-2 py-0.5 bg-error-container text-on-error-container rounded-lg">Vencido</span>
+<span class="text-label-sm font-label-sm text-secondary">Hace 12 días</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-[10px] font-bold text-error uppercase tracking-tighter">Riesgo Alto</span>
+<div class="w-10 h-10 rounded-full border-4 border-error/20 flex items-center justify-center">
+<span class="text-xs font-bold text-error">88</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Medium Risk -->
+<div class="bg-white p-4 rounded-3xl border border-gray-100 shadow-sm flex items-center gap-4 hover:bg-gray-50 transition-colors">
+<img class="w-12 h-12 rounded-2xl object-cover" data-alt="A close-up portrait of a professional woman in a bright, modern office space. The lighting is high-key and soft, emphasizing a clean and airy light-mode UI style. The subject is smiling slightly, representing a trustworthy and successful client profile within a premium SaaS application environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7u9HconciurFK1RpCHpvl-2zxkIi7zzwzcwzbOX20UGX14D_b3slmvvskJ4k1xJVJ-KUxMuZuxXtP1EmPD82zwQRliiDziKy--qtS7K2XKkA5rwkXcTwTivinj6UnOSyraXROw92-RfrPB2ZhGDqIJJoVPP2sOPvTtkqnJtJfC4ge85r7eqM38p-jC_dSecCMZkbUzWnOTOpH4WPDRGbx4Q7mDyXuYR-UNEqKeb62-x1XfjiO89BHW5MMEPqSO0gLi6dcTTyy"/>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-body-md font-semibold truncate text-on-surface">Elena Rodriguez</h3>
+<span class="text-on-surface font-bold text-body-md">$8,200</span>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-label-sm font-label-sm px-2 py-0.5 bg-surface-container text-on-surface-variant rounded-lg">Próximo</span>
+<span class="text-label-sm font-label-sm text-secondary">Vence en 3 días</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-[10px] font-bold text-tertiary uppercase tracking-tighter">Riesgo Med</span>
+<div class="w-10 h-10 rounded-full border-4 border-tertiary/20 flex items-center justify-center">
+<span class="text-xs font-bold text-tertiary">45</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Graphic Visual -->
+<div class="relative h-48 w-full rounded-3xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A sophisticated data visualization dashboard showing financial growth trends and credit risk analysis metrics. The visuals use a clean blue and white color palette with soft gradients and glassmorphism elements. The atmosphere is professional, sleek, and high-tech, perfectly reflecting the effortless efficiency of the POS Pro Admin system." src="https://lh3.googleusercontent.com/aida/ADBb0ugm1_Wf4lJ8amtVmz-N-hVh5L8svTYcdDjmTjRlGpKM4qnwxfSPYPiahE1vpMnpuWwGkeTGJzwP9smxxohN-7vlx-xA2v5PUP-_PVKaWIosH1kTSTz1TpGerdLRh_N71uBm_uhcL0OJTrOTKxyHTTM47YrbB_GR0drJxbigZ_zIbmEXl3TFuzLLWXJoHLParvcccjR88MTdfJsbc_k-h-6mwTUuPxMiZtvTbv9s9uamApJTP7m0TUhemrWrDUpgRfyb-8m-I5M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-blue-900/60 to-transparent flex flex-col justify-end p-6">
+<p class="text-white font-headline-md text-body-md">Análisis de Cartera Q3</p>
+<p class="text-white/80 text-label-sm font-label-sm">Descarga el reporte detallado de riesgo trimestral.</p>
+</div>
+</div>
+<!-- Card 4: Low Risk -->
+<div class="bg-white p-4 rounded-3xl border border-gray-100 shadow-sm flex items-center gap-4 hover:bg-gray-50 transition-colors">
+<img class="w-12 h-12 rounded-2xl object-cover" data-alt="A portrait of a male professional against a minimalist grey background with soft natural lighting. The clean composition and calm color palette of soft whites and blues align with the modern and efficient aesthetic of a professional fintech management platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvz1tmfLjUrrTmb-uuYV2yzDNO5du48X2CFaebgwXHmMi37utn1qjfGQrKy-1ZSNn36V4xMtcSJuFLyTJkLPS4b7MhaByLAwEVJSzjIRvRHWKM7U_9hC8h7TF-oFkvEd5vM2AM5H_o4l7auLgKPHm9W0_G2eS9YG8lMt4wOSrqek2f_sToyiZJ1tmJuAM-gkmmWP8gMNS2MTA77Ws0ckVa9D0d21Bj4IGklU4zlE2V-UxlvKmHjM-aP00aKNoUf8hAWojRd1CF"/>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-body-md font-semibold truncate text-on-surface">Marcos López Int.</h3>
+<span class="text-on-surface font-bold text-body-md">$15,750</span>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-label-sm font-label-sm px-2 py-0.5 bg-green-50 text-green-700 rounded-lg">Al día</span>
+<span class="text-label-sm font-label-sm text-secondary">Pagado parcial</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-[10px] font-bold text-green-600 uppercase tracking-tighter">Riesgo Bajo</span>
+<div class="w-10 h-10 rounded-full border-4 border-green-100 flex items-center justify-center">
+<span class="text-xs font-bold text-green-600">12</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FAB -->
+<button class="fixed bottom-28 right-6 w-14 h-14 bg-primary text-on-primary rounded-2xl shadow-xl flex items-center justify-center active:scale-90 transition-transform z-40">
+<span class="material-symbols-outlined text-[28px]">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-white dark:bg-gray-950 border-t border-gray-100 dark:border-gray-800 shadow-[0_-4px_20px_0_rgba(0,0,0,0.05)] flex justify-around items-center px-4 pb-6 pt-2 rounded-t-3xl h-24">
+<!-- Sales -->
+<button class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 hover:text-blue-500 transition-colors">
+<span class="material-symbols-outlined mb-1">point_of_sale</span>
+<span class="text-[11px] font-semibold tracking-wide">Sales</span>
+</button>
+<!-- Inventory -->
+<button class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 hover:text-blue-500 transition-colors">
+<span class="material-symbols-outlined mb-1">inventory_2</span>
+<span class="text-[11px] font-semibold tracking-wide">Inventory</span>
+</button>
+<!-- Reports (Active) -->
+<button class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-300 rounded-2xl px-3 py-1.5 active:scale-90 transition-transform">
+<span class="material-symbols-outlined mb-1">analytics</span>
+<span class="text-[11px] font-semibold tracking-wide">Reports</span>
+</button>
+<!-- Staff -->
+<button class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 hover:text-blue-500 transition-colors">
+<span class="material-symbols-outlined mb-1">badge</span>
+<span class="text-[11px] font-semibold tracking-wide">Staff</span>
+</button>
+<!-- Settings -->
+<button class="flex flex-col items-center justify-center text-gray-400 dark:text-gray-500 hover:text-blue-500 transition-colors">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="text-[11px] font-semibold tracking-wide">Settings</span>
+</button>
+</nav>
+</body></html>

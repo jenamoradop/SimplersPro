@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout | Simplers Terminal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#2170e4",
+                        "surface-dim": "#cbdbf5",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#adc6ff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c2c6d6",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#585f67",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f8f9ff",
+                        "secondary-fixed-dim": "#c0c7d0",
+                        "tertiary": "#924700",
+                        "on-surface-variant": "#424754",
+                        "surface-container": "#e5eeff",
+                        "primary": "#0058be",
+                        "on-secondary-container": "#5e656d",
+                        "surface-container-high": "#dce9ff",
+                        "secondary-container": "#dce3ec",
+                        "on-background": "#0b1c30",
+                        "surface": "#f8f9ff",
+                        "on-tertiary-fixed": "#311400",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#adc6ff",
+                        "on-secondary-fixed-variant": "#40484f",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#213145",
+                        "on-primary-fixed": "#001a42",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#b75b00",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-tertiary-container": "#fffbff",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "surface-variant": "#d3e4fe",
+                        "tertiary-fixed-dim": "#ffb786",
+                        "on-primary-fixed-variant": "#004395",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#eff4ff",
+                        "primary-fixed": "#d8e2ff",
+                        "on-surface": "#0b1c30",
+                        "outline": "#727785",
+                        "secondary-fixed": "#dce3ec",
+                        "on-secondary-fixed": "#151c23",
+                        "background": "#f8f9ff",
+                        "tertiary-fixed": "#ffdcc6",
+                        "on-primary-container": "#fefcff",
+                        "surface-tint": "#005ac2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "2rem",
+                        "gutter": "1rem",
+                        "card-padding": "1.5rem",
+                        "stack-sm": "0.5rem",
+                        "container-padding": "2rem",
+                        "stack-md": "1rem"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .glass-overlay { backdrop-filter: blur(8px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-100 dark:border-gray-800 shadow-sm flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<button class="active:scale-95 duration-200 hover:bg-gray-50 p-2 rounded-xl">
+<span class="material-symbols-outlined text-blue-600">close</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight text-blue-600 font-headline-md">Terminal Checkout</h1>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-gray-500 font-label-sm">Order #8821</span>
+</div>
+</header>
+<main class="flex-1 pt-24 pb-8 px-4 flex flex-col max-w-lg mx-auto w-full gap-stack-md">
+<!-- Total Summary Card -->
+<div class="bg-primary-container text-on-primary rounded-3xl p-card-padding shadow-xl shadow-primary/20 flex flex-col items-center justify-center text-center">
+<span class="font-label-sm opacity-80 mb-1">TOTAL AMOUNT DUE</span>
+<div class="font-display text-display tracking-tight">$248.50</div>
+<div class="mt-4 flex gap-2">
+<span class="bg-white/20 px-3 py-1 rounded-full font-label-sm">3 Items</span>
+<span class="bg-white/20 px-3 py-1 rounded-full font-label-sm">Tax Incl.</span>
+</div>
+</div>
+<!-- Payment Method Selector -->
+<div class="grid grid-cols-3 gap-3">
+<button class="flex flex-col items-center justify-center gap-2 bg-white border-2 border-primary-container rounded-3xl p-4 shadow-sm active:scale-95 transition-transform">
+<div class="bg-primary-container/10 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<span class="font-label-sm font-bold text-primary-container">Cash</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 bg-white border-2 border-transparent hover:border-gray-100 rounded-3xl p-4 shadow-sm active:scale-95 transition-transform">
+<div class="bg-gray-100 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-gray-500">credit_card</span>
+</div>
+<span class="font-label-sm font-bold text-gray-500">Card</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 bg-white border-2 border-transparent hover:border-gray-100 rounded-3xl p-4 shadow-sm active:scale-95 transition-transform">
+<div class="bg-gray-100 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-gray-500">account_balance</span>
+</div>
+<span class="font-label-sm font-bold text-gray-500">Transfer</span>
+</button>
+</div>
+<!-- Cash Input Section -->
+<div class="bg-white rounded-3xl p-card-padding shadow-sm border border-gray-100 flex flex-col gap-4">
+<div class="flex justify-between items-end">
+<div class="flex flex-col">
+<span class="font-label-sm text-gray-500">AMOUNT TENDERED</span>
+<span class="font-headline-lg text-primary">$300.00</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-gray-500">CHANGE DUE</span>
+<span class="font-headline-lg text-tertiary-container">$51.50</span>
+</div>
+</div>
+<!-- Keypad -->
+<div class="grid grid-cols-3 gap-3 mt-4">
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">1</button>
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">2</button>
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">3</button>
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">4</button>
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">5</button>
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">6</button>
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">7</button>
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">8</button>
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">9</button>
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">.</button>
+<button class="h-16 flex items-center justify-center bg-surface-container-low hover:bg-surface-container rounded-2xl text-xl font-bold active:scale-90 transition-transform">0</button>
+<button class="h-16 flex items-center justify-center bg-error-container text-on-error-container hover:bg-red-200 rounded-2xl text-xl font-bold active:scale-90 transition-transform">
+<span class="material-symbols-outlined">backspace</span>
+</button>
+</div>
+<!-- Quick Cash Presets -->
+<div class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+<button class="whitespace-nowrap px-6 py-3 bg-gray-100 hover:bg-gray-200 rounded-xl font-bold text-gray-700 active:scale-95 transition-transform">Exact</button>
+<button class="whitespace-nowrap px-6 py-3 bg-gray-100 hover:bg-gray-200 rounded-xl font-bold text-gray-700 active:scale-95 transition-transform">$250</button>
+<button class="whitespace-nowrap px-6 py-3 bg-gray-100 hover:bg-gray-200 rounded-xl font-bold text-gray-700 active:scale-95 transition-transform">$300</button>
+<button class="whitespace-nowrap px-6 py-3 bg-gray-100 hover:bg-gray-200 rounded-xl font-bold text-gray-700 active:scale-95 transition-transform">$500</button>
+</div>
+</div>
+<!-- Receipt & Customer Section -->
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center gap-3 bg-white p-4 rounded-2xl border border-gray-100 shadow-sm active:scale-95 transition-transform">
+<div class="bg-surface-container p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-sm">print</span>
+</div>
+<span class="font-label-sm font-semibold">Print Receipt</span>
+</button>
+<button class="flex items-center gap-3 bg-white p-4 rounded-2xl border border-gray-100 shadow-sm active:scale-95 transition-transform">
+<div class="bg-surface-container p-2 rounded-lg">
+<span class="material-symbols-outlined text-primary text-sm">person_add</span>
+</div>
+<span class="font-label-sm font-semibold">Add Customer</span>
+</button>
+</div>
+</main>
+<!-- Bottom Action Button Container -->
+<div class="fixed bottom-0 left-0 w-full p-4 bg-white/80 backdrop-blur-xl border-t border-gray-100 dark:bg-gray-950/80 z-50">
+<div class="max-w-lg mx-auto">
+<button class="w-full bg-primary-container text-on-primary rounded-2xl py-5 flex items-center justify-center gap-3 shadow-lg shadow-primary/30 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined font-bold">check_circle</span>
+<span class="text-xl font-bold tracking-wide">Confirm Sale</span>
+</button>
+</div>
+</div>
+<!-- Background Decoration for High-End feel -->
+<div class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none opacity-40">
+<div class="absolute top-[10%] left-[5%] w-64 h-64 bg-primary-container/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-[20%] right-[5%] w-72 h-72 bg-tertiary-container/10 rounded-full blur-3xl"></div>
+</div>
+</body></html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#ffb786",
+                    "inverse-primary": "#adc6ff",
+                    "on-tertiary-fixed": "#311400",
+                    "on-surface": "#191b23",
+                    "secondary-fixed": "#dce2f3",
+                    "surface-bright": "#f9f9ff",
+                    "primary-600": "#2563EB",
+                    "background": "#f9f9ff",
+                    "gray-700": "#374151",
+                    "on-secondary-container": "#5e6572",
+                    "error-700": "#B91C1C",
+                    "gray-600": "#4B5563",
+                    "on-secondary-fixed-variant": "#404754",
+                    "surface": "#f9f9ff",
+                    "gray-500": "#6B7280",
+                    "outline-variant": "#c2c6d6",
+                    "warning-50": "#FFFBEB",
+                    "primary-fixed": "#d8e2ff",
+                    "on-tertiary-container": "#fffbff",
+                    "surface-container-highest": "#e1e2ec",
+                    "on-primary-container": "#fefcff",
+                    "gray-50": "#F9FAFB",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e6e7f2",
+                    "primary-container": "#2170e4",
+                    "surface-container-low": "#f2f3fd",
+                    "on-tertiary-fixed-variant": "#723600",
+                    "on-surface-variant": "#424754",
+                    "on-tertiary": "#ffffff",
+                    "info-50": "#EFF6FF",
+                    "surface-variant": "#e1e2ec",
+                    "surface-tint": "#005ac2",
+                    "primary-500": "#3B82F6",
+                    "warning-600": "#D97706",
+                    "gray-200": "#E5E7EB",
+                    "success-700": "#047857",
+                    "outline": "#727785",
+                    "primary-50": "#EFF6FF",
+                    "warning-700": "#B45309",
+                    "error-50": "#FEF2F2",
+                    "success-50": "#ECFDF5",
+                    "surface-dim": "#d8d9e3",
+                    "gray-800": "#1F2937",
+                    "secondary": "#585f6c",
+                    "gray-100": "#F3F4F6",
+                    "on-background": "#191b23",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#924700",
+                    "inverse-on-surface": "#eff0fa",
+                    "success-600": "#059669",
+                    "on-primary-fixed": "#001a42",
+                    "tertiary-fixed": "#ffdcc6",
+                    "error-600": "#DC2626",
+                    "error": "#ba1a1a",
+                    "primary-700": "#1D4ED8",
+                    "primary-fixed-dim": "#adc6ff",
+                    "surface-container": "#ecedf7",
+                    "primary-100": "#DBEAFE",
+                    "inverse-surface": "#2e3038",
+                    "primary": "#0058be",
+                    "tertiary-container": "#b75b00",
+                    "on-secondary-fixed": "#151c27",
+                    "info-600": "#2563EB",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#c0c7d6",
+                    "gray-300": "#D1D5DB",
+                    "secondary-container": "#dce2f3",
+                    "gray-400": "#9CA3AF",
+                    "on-error-container": "#93000a",
+                    "info-700": "#1D4ED8",
+                    "on-primary-fixed-variant": "#004395",
+                    "gray-900": "#111827",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "md": "12px",
+                    "lg": "24px",
+                    "header-air": "48px",
+                    "xs": "4px",
+                    "base": "16px",
+                    "sm": "8px",
+                    "xl": "32px"
+            },
+            "fontFamily": {
+                    "hint": ["Inter"],
+                    "subtitle": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-main": ["Inter"],
+                    "metric": ["Inter"],
+                    "page-title": ["Inter"],
+                    "body-secondary": ["Inter"]
+            },
+            "fontSize": {
+                    "hint": ["12px", {"lineHeight": "1.25", "fontWeight": "400"}],
+                    "subtitle": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "1.25", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-main": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "metric": ["30px", {"lineHeight": "1.25", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "page-title": ["24px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                    "body-secondary": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface antialiased min-h-screen flex flex-col">
+<!-- Transactional Header: No Navigation per Shell Visibility Rule -->
+<header class="w-full h-16 flex items-center justify-between px-lg border-b border-gray-100 bg-white">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+<span class="font-metric text-subtitle tracking-tight text-gray-900">Simplers Terminal</span>
+</div>
+<div class="flex items-center gap-base">
+<span class="text-hint font-hint text-gray-400">v2.4.0</span>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center p-lg">
+<div class="w-full max-w-lg bg-white p-xl rounded-xl shadow-sm border border-gray-100">
+<!-- Brand Anchor Representation -->
+<div class="flex flex-col items-center text-center space-y-md">
+<div class="w-16 h-16 bg-primary-50 rounded-full flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined text-primary text-[32px]" data-icon="key">key</span>
+</div>
+<h1 class="font-page-title text-page-title text-gray-900">Activar esta terminal</h1>
+<p class="font-body-main text-body-main text-gray-600 max-w-sm">
+                    Ingresa el código generado en tu panel de <span class="font-semibold text-gray-900">Simplers Pro</span> para vincular este dispositivo.
+                </p>
+<!-- OTP Input Logic -->
+<div class="py-xl w-full">
+<div class="flex justify-center gap-sm">
+<input class="w-12 h-16 md:w-16 md:h-20 text-center text-metric font-metric border-2 border-gray-200 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary-100 transition-all outline-none" maxlength="1" placeholder="-" type="text"/>
+<input class="w-12 h-16 md:w-16 md:h-20 text-center text-metric font-metric border-2 border-gray-200 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary-100 transition-all outline-none" maxlength="1" placeholder="-" type="text"/>
+<input class="w-12 h-16 md:w-16 md:h-20 text-center text-metric font-metric border-2 border-gray-200 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary-100 transition-all outline-none" maxlength="1" placeholder="-" type="text"/>
+<div class="flex items-center px-xs">
+<div class="w-2 h-0.5 bg-gray-300 rounded-full"></div>
+</div>
+<input class="w-12 h-16 md:w-16 md:h-20 text-center text-metric font-metric border-2 border-gray-200 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary-100 transition-all outline-none" maxlength="1" placeholder="-" type="text"/>
+<input class="w-12 h-16 md:w-16 md:h-20 text-center text-metric font-metric border-2 border-gray-200 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary-100 transition-all outline-none" maxlength="1" placeholder="-" type="text"/>
+<input class="w-12 h-16 md:w-16 md:h-20 text-center text-metric font-metric border-2 border-gray-200 rounded-lg focus:border-primary focus:ring-2 focus:ring-primary-100 transition-all outline-none" maxlength="1" placeholder="-" type="text"/>
+</div>
+</div>
+<div class="w-full pt-md flex flex-col gap-sm">
+<button class="w-full h-[56px] bg-primary text-white font-subtitle rounded-lg flex items-center justify-center gap-sm hover:bg-primary-700 active:opacity-70 transition-all shadow-sm">
+                        Confirmar activación
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="w-full py-md text-gray-500 font-body-secondary hover:text-gray-900 transition-colors flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="help">help</span>
+                        ¿No encuentras el código?
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Utility -->
+<footer class="w-full p-lg flex flex-col md:flex-row items-center justify-between border-t border-gray-100 bg-white gap-md">
+<div class="flex items-center gap-lg">
+<div class="flex items-center gap-xs text-gray-500">
+<span class="material-symbols-outlined text-[18px]" data-icon="location_on">location_on</span>
+<span class="text-hint font-hint">Terminal ID: TML-8842-X</span>
+</div>
+<div class="flex items-center gap-xs text-gray-500">
+<span class="material-symbols-outlined text-[18px]" data-icon="wifi">wifi</span>
+<span class="text-hint font-hint">Conectado</span>
+</div>
+</div>
+<div class="flex items-center gap-base">
+<a class="text-hint font-hint text-gray-400 hover:text-gray-600 transition-colors" href="#">Términos de servicio</a>
+<span class="w-1 h-1 bg-gray-200 rounded-full"></span>
+<a class="text-hint font-hint text-gray-400 hover:text-gray-600 transition-colors" href="#">Privacidad</a>
+</div>
+</footer>
+<!-- Decorative Background Elements -->
+<div class="fixed inset-0 -z-10 pointer-events-none overflow-hidden">
+<div class="absolute -top-[10%] -left-[5%] w-[40%] h-[40%] bg-primary-50/30 blur-[120px] rounded-full"></div>
+<div class="absolute -bottom-[10%] -right-[5%] w-[30%] h-[30%] bg-blue-50/40 blur-[100px] rounded-full"></div>
+</div>
+</body></html>

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es-419"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard de Crédito - Simplers Pro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#fffbff",
+                        "on-surface": "#0b1c30",
+                        "on-primary-container": "#fefcff",
+                        "surface-container-high": "#dce9ff",
+                        "secondary-container": "#dce3ec",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#adc6ff",
+                        "primary": "#0058be",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-dim": "#cbdbf5",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#001a42",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#727785",
+                        "surface-variant": "#d3e4fe",
+                        "secondary-fixed-dim": "#c0c7d0",
+                        "tertiary-fixed-dim": "#ffb786",
+                        "surface-container-low": "#eff4ff",
+                        "tertiary-container": "#b75b00",
+                        "on-background": "#0b1c30",
+                        "background": "#f8f9ff",
+                        "outline-variant": "#c2c6d6",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#151c23",
+                        "on-tertiary-fixed": "#311400",
+                        "on-secondary-fixed-variant": "#40484f",
+                        "on-surface-variant": "#424754",
+                        "tertiary-fixed": "#ffdcc6",
+                        "surface-bright": "#f8f9ff",
+                        "surface-tint": "#005ac2",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#5e656d",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#d3e4fe",
+                        "secondary-fixed": "#dce3ec",
+                        "on-primary-fixed-variant": "#004395",
+                        "tertiary": "#924700",
+                        "secondary": "#585f67",
+                        "surface-container": "#e5eeff",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "inverse-surface": "#213145",
+                        "surface": "#f8f9ff",
+                        "inverse-primary": "#adc6ff",
+                        "primary-container": "#2170e4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem"
+                    },
+                    "spacing": {
+                        "stack-sm": "0.5rem",
+                        "stack-md": "1rem",
+                        "gutter": "1rem",
+                        "card-padding": "1.5rem",
+                        "stack-lg": "2rem",
+                        "container-padding": "2rem"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "display": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tabular-nums { font-variant-numeric: tabular-nums; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(241, 245, 249, 1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- Sidebar Navigation -->
+<aside class="flex flex-col w-64 fixed left-0 top-0 h-full p-stack-md bg-surface shadow-md border-r border-outline-variant/10 rounded-3xl m-gutter h-[calc(100vh-2rem)] z-50">
+<div class="flex items-center gap-3 px-3 mb-10">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary">credit_score</span>
+</div>
+<div>
+<h1 class="text-headline-md font-display font-black text-primary">Simplers Pro</h1>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Enterprise Admin</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<div class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high hover:translate-x-1 transition-all duration-200 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-display text-label-sm font-medium">Dashboard</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high hover:translate-x-1 transition-all duration-200 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-display text-label-sm font-medium">Inventory</span>
+</div>
+<!-- ACTIVE TAB: Créditos (Mapped from Staff/Context) -->
+<div class="flex items-center gap-3 px-4 py-3 bg-primary-container text-on-primary-container rounded-xl translate-x-1 transition-all duration-200 cursor-pointer shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-display text-label-sm font-bold">Créditos</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high hover:translate-x-1 transition-all duration-200 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-display text-label-sm font-medium">Reports</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high hover:translate-x-1 transition-all duration-200 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined">point_of_sale</span>
+<span class="font-display text-label-sm font-medium">Terminal</span>
+</div>
+</nav>
+<div class="mt-auto pt-6">
+<button class="w-full py-4 bg-primary text-on-primary rounded-2xl font-bold flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">add_card</span>
+<span>Nuevo Crédito</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-72 mr-gutter py-8 min-h-screen">
+<!-- Header -->
+<header class="flex justify-between items-center mb-8 px-2">
+<div>
+<h2 class="text-headline-lg font-display font-bold text-on-surface">Gestión de Créditos</h2>
+<p class="text-on-surface-variant text-body-md">Resumen ejecutivo y control de cobranza corporativa.</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex bg-surface-container rounded-full px-4 py-2 border border-outline-variant/30">
+<span class="material-symbols-outlined text-outline">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48 placeholder:text-outline-variant" placeholder="Buscar cliente..." type="text"/>
+</div>
+<div class="relative w-12 h-12 rounded-full overflow-hidden border-2 border-primary/20 cursor-pointer active:scale-95 transition-transform">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="A professional business executive with a friendly expression, wearing a tailored charcoal suit and a crisp light blue shirt. The background is a blurred high-end office interior with warm ambient lighting. The visual style is polished, high-resolution, and perfectly suited for a premium fintech dashboard interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYkyWw7Z7kjHt6_9I-cfVS9YNeNFJrkWIJwGhI5ZlaCrX-V5859Mmm3Tr0h_nun8H_aZTPZkaQ2bQ8FqKb9wJT7AkOm50kQPGqPAU5qga-_cxaCyB9BNidF9jW22VsKLOMCIjeqw5UK1hoEl8NkgOSLibrIMUx4LOCVHnNoE7s6bvboXJzwvy_95jmnhwHk9fGccHL-C7SVYR6T_KeRo4Mxy7T7IegRLdSNrjopkufAHahQFMirrQhBAcM2lB9fyft1GXSx_hX"/>
+</div>
+</div>
+</header>
+<!-- Top Metrics (Bento Grid Style) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+<div class="glass-card rounded-3xl p-card-padding flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start">
+<div class="bg-primary/10 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-primary">account_balance_wallet</span>
+</div>
+<span class="text-primary font-bold text-label-sm">+4.2% mes</span>
+</div>
+<div class="mt-4">
+<p class="text-on-surface-variant font-medium text-label-sm uppercase tracking-wide">Crédito Pendiente Total</p>
+<h3 class="text-display font-display tabular-nums mt-1">$2.48M</h3>
+</div>
+</div>
+<div class="glass-card rounded-3xl p-card-padding flex flex-col justify-between shadow-sm border-l-4 border-l-tertiary">
+<div class="flex justify-between items-start">
+<div class="bg-tertiary/10 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-tertiary">today</span>
+</div>
+<span class="text-tertiary font-bold text-label-sm">Urgente</span>
+</div>
+<div class="mt-4">
+<p class="text-on-surface-variant font-medium text-label-sm uppercase tracking-wide">Cobros Vencen Hoy</p>
+<h3 class="text-display font-display tabular-nums mt-1 text-tertiary">$42,150</h3>
+</div>
+</div>
+<div class="glass-card rounded-3xl p-card-padding flex flex-col justify-between shadow-sm overflow-hidden relative">
+<div class="absolute -right-10 -bottom-10 opacity-10">
+<span class="material-symbols-outlined text-[160px]">monitoring</span>
+</div>
+<div class="flex justify-between items-start">
+<div class="bg-secondary/10 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-secondary">analytics</span>
+</div>
+<span class="text-on-surface-variant font-medium text-label-sm">Promedio General</span>
+</div>
+<div class="mt-4">
+<p class="text-on-surface-variant font-medium text-label-sm uppercase tracking-wide">Risk Score Promedio</p>
+<div class="flex items-baseline gap-2">
+<h3 class="text-display font-display tabular-nums mt-1">74</h3>
+<span class="text-body-lg text-on-surface-variant">/100</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Layout Split -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Outstanding Credits Table (8 columns) -->
+<div class="lg:col-span-8">
+<div class="glass-card rounded-3xl shadow-sm border border-outline-variant/20 overflow-hidden">
+<div class="p-card-padding border-b border-outline-variant/10 flex flex-wrap justify-between items-center gap-4">
+<h4 class="text-headline-md font-bold text-on-surface">Créditos por Cobrar</h4>
+<div class="flex gap-2">
+<button class="px-4 py-2 rounded-full text-label-sm font-bold bg-surface-container-high text-on-surface-variant hover:bg-primary/10 transition-colors">Próximo a vencer</button>
+<button class="px-4 py-2 rounded-full text-label-sm font-bold bg-error-container text-on-error-container">Vencido</button>
+<button class="px-4 py-2 rounded-full text-label-sm font-bold bg-surface-container-high text-on-surface-variant hover:bg-primary/10 transition-colors">Riesgo Alto</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-surface-container-low text-on-surface-variant text-label-sm uppercase font-bold tracking-wider">
+<tr>
+<th class="px-6 py-4">Cliente</th>
+<th class="px-6 py-4">Monto Adeudado</th>
+<th class="px-6 py-4">Fecha Vencimiento</th>
+<th class="px-6 py-4">Último Pago</th>
+<th class="px-6 py-4 text-right">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-surface-container-highest flex items-center justify-center font-bold text-primary">AM</div>
+<span class="font-bold text-on-surface">Abarrotes México S.A.</span>
+</div>
+</td>
+<td class="px-6 py-5 tabular-nums font-bold text-on-surface">$12,450.00</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full text-[12px] font-bold bg-error-container text-on-error-container">Vencido (3d)</span>
+</td>
+<td class="px-6 py-5 tabular-nums text-on-surface-variant text-sm">12 Oct 2023</td>
+<td class="px-6 py-5 text-right">
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg bg-primary/10 text-primary hover:bg-primary hover:text-on-primary transition-colors" title="Registrar Pago">
+<span class="material-symbols-outlined text-sm">receipt_long</span>
+</button>
+<button class="p-2 rounded-lg bg-surface-container-highest text-on-surface-variant hover:bg-on-surface hover:text-on-primary transition-colors" title="Ver Estado">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-surface-container-highest flex items-center justify-center font-bold text-primary">CP</div>
+<span class="font-bold text-on-surface">Constructora del Pacifico</span>
+</div>
+</td>
+<td class="px-6 py-5 tabular-nums font-bold text-on-surface">$85,200.00</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full text-[12px] font-bold bg-surface-container-highest text-primary">Próximo a pagar</span>
+</td>
+<td class="px-6 py-5 tabular-nums text-on-surface-variant text-sm">28 Sep 2023</td>
+<td class="px-6 py-5 text-right">
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg bg-primary/10 text-primary hover:bg-primary hover:text-on-primary transition-colors" title="Registrar Pago">
+<span class="material-symbols-outlined text-sm">receipt_long</span>
+</button>
+<button class="p-2 rounded-lg bg-surface-container-highest text-on-surface-variant hover:bg-on-surface hover:text-on-primary transition-colors" title="Ver Estado">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-surface-container-highest flex items-center justify-center font-bold text-primary">LT</div>
+<span class="font-bold text-on-surface">Logística Transatlántica</span>
+</div>
+</td>
+<td class="px-6 py-5 tabular-nums font-bold text-on-surface">$4,120.00</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full text-[12px] font-bold bg-surface-container-highest text-on-surface-variant">Mañana</span>
+</td>
+<td class="px-6 py-5 tabular-nums text-on-surface-variant text-sm">05 Oct 2023</td>
+<td class="px-6 py-5 text-right">
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg bg-primary/10 text-primary hover:bg-primary hover:text-on-primary transition-colors" title="Registrar Pago">
+<span class="material-symbols-outlined text-sm">receipt_long</span>
+</button>
+<button class="p-2 rounded-lg bg-surface-container-highest text-on-surface-variant hover:bg-on-surface hover:text-on-primary transition-colors" title="Ver Estado">
+<span class="material-symbols-outlined text-sm">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-4 bg-surface-container-low/50 text-center">
+<button class="text-primary font-bold text-label-sm hover:underline">Ver todos los movimientos (142)</button>
+</div>
+</div>
+</div>
+<!-- Top Clients Risk Score (4 columns) -->
+<div class="lg:col-span-4 space-y-6">
+<!-- Visual Risk Score Section -->
+<div class="glass-card rounded-3xl p-card-padding shadow-sm">
+<h4 class="text-headline-md font-bold text-on-surface mb-6">Top Clientes por Riesgo</h4>
+<div class="space-y-6">
+<!-- Client 1 -->
+<div class="space-y-2">
+<div class="flex justify-between items-end">
+<div>
+<p class="font-bold text-on-surface">Global Tech Corp</p>
+<p class="text-sm text-on-surface-variant">Crédito: $150,000 / $200,000</p>
+</div>
+<span class="text-headline-md font-black text-primary">92</span>
+</div>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 92%"></div>
+</div>
+<div class="flex justify-between text-[10px] uppercase font-bold text-on-surface-variant tracking-tighter">
+<span>Excelente</span>
+<span class="text-primary">Bajo Riesgo</span>
+</div>
+</div>
+<!-- Client 2 -->
+<div class="space-y-2">
+<div class="flex justify-between items-end">
+<div>
+<p class="font-bold text-on-surface">Moda Urbana S.A.</p>
+<p class="text-sm text-on-surface-variant">Crédito: $62,000 / $100,000</p>
+</div>
+<span class="text-headline-md font-black text-tertiary">58</span>
+</div>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-tertiary" style="width: 58%"></div>
+</div>
+<div class="flex justify-between text-[10px] uppercase font-bold text-on-surface-variant tracking-tighter">
+<span>Observación</span>
+<span class="text-tertiary">Riesgo Medio</span>
+</div>
+</div>
+<!-- Client 3 -->
+<div class="space-y-2">
+<div class="flex justify-between items-end">
+<div>
+<p class="font-bold text-on-surface">Insumos Industriales</p>
+<p class="text-sm text-on-surface-variant">Crédito: $120,000 / $125,000</p>
+</div>
+<span class="text-headline-md font-black text-error">34</span>
+</div>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-error" style="width: 34%"></div>
+</div>
+<div class="flex justify-between text-[10px] uppercase font-bold text-on-surface-variant tracking-tighter">
+<span>Crítico</span>
+<span class="text-error">Riesgo Alto</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Chart/Illustration Area -->
+<div class="rounded-3xl overflow-hidden shadow-lg h-64 relative">
+<img alt="Financial Chart" class="w-full h-full object-cover" data-alt="A sophisticated 3D financial visualization showing a growing data wave of glowing blue particles and interconnected nodes. The background is a dark, sleek gradient that transitions into a soft light blue mist. The overall aesthetic is high-tech, professional, and represents the abstract concept of credit risk analysis and capital growth." src="https://lh3.googleusercontent.com/aida/ADBb0ugm1_Wf4lJ8amtVmz-N-hVh5L8svTYcdDjmTjRlGpKM4qnwxfSPYPiahE1vpMnpuWwGkeTGJzwP9smxxohN-7vlx-xA2v5PUP-_PVKaWIosH1kTSTz1TpGerdLRh_N71uBm_uhcL0OJTrOTKxyHTTM47YrbB_GR0drJxbigZ_zIbmEXl3TFuzLLWXJoHLParvcccjR88MTdfJsbc_k-h-6mwTUuPxMiZtvTbv9s9uamApJTP7m0TUhemrWrDUpgRfyb-8m-I5M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-6">
+<h5 class="text-on-primary font-bold text-body-lg">Análisis Predictivo</h5>
+<p class="text-on-primary/80 text-sm">Basado en comportamiento de pago de los últimos 6 meses.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB for quick access (suppressed on detailed pages, but relevant for dashboard credit entry) -->
+<button class="fixed bottom-10 right-10 w-16 h-16 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center active:scale-95 transition-transform group z-50">
+<span class="material-symbols-outlined text-3xl group-hover:rotate-90 transition-transform">add</span>
+</button>
+</body></html>

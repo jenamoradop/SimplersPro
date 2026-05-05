@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#ffb786",
+                        "inverse-primary": "#adc6ff",
+                        "on-tertiary-fixed": "#311400",
+                        "on-surface": "#191b23",
+                        "secondary-fixed": "#dce2f3",
+                        "surface-bright": "#f9f9ff",
+                        "primary-600": "#2563EB",
+                        "background": "#f9f9ff",
+                        "gray-700": "#374151",
+                        "on-secondary-container": "#5e6572",
+                        "error-700": "#B91C1C",
+                        "gray-600": "#4B5563",
+                        "on-secondary-fixed-variant": "#404754",
+                        "surface": "#f9f9ff",
+                        "gray-500": "#6B7280",
+                        "outline-variant": "#c2c6d6",
+                        "warning-50": "#FFFBEB",
+                        "primary-fixed": "#d8e2ff",
+                        "on-tertiary-container": "#fffbff",
+                        "surface-container-highest": "#e1e2ec",
+                        "on-primary-container": "#fefcff",
+                        "gray-50": "#F9FAFB",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e6e7f2",
+                        "primary-container": "#2170e4",
+                        "surface-container-low": "#f2f3fd",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "on-surface-variant": "#424754",
+                        "on-tertiary": "#ffffff",
+                        "info-50": "#EFF6FF",
+                        "surface-variant": "#e1e2ec",
+                        "surface-tint": "#005ac2",
+                        "primary-500": "#3B82F6",
+                        "warning-600": "#D97706",
+                        "gray-200": "#E5E7EB",
+                        "success-700": "#047857",
+                        "outline": "#727785",
+                        "primary-50": "#EFF6FF",
+                        "warning-700": "#B45309",
+                        "error-50": "#FEF2F2",
+                        "success-50": "#ECFDF5",
+                        "surface-dim": "#d8d9e3",
+                        "gray-800": "#1F2937",
+                        "secondary": "#585f6c",
+                        "gray-100": "#F3F4F6",
+                        "on-background": "#191b23",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#924700",
+                        "inverse-on-surface": "#eff0fa",
+                        "success-600": "#059669",
+                        "on-primary-fixed": "#001a42",
+                        "tertiary-fixed": "#ffdcc6",
+                        "error-600": "#DC2626",
+                        "error": "#ba1a1a",
+                        "primary-700": "#1D4ED8",
+                        "primary-fixed-dim": "#adc6ff",
+                        "surface-container": "#ecedf7",
+                        "primary-100": "#DBEAFE",
+                        "inverse-surface": "#2e3038",
+                        "primary": "#0058be",
+                        "tertiary-container": "#b75b00",
+                        "on-secondary-fixed": "#151c27",
+                        "info-600": "#2563EB",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#c0c7d6",
+                        "gray-300": "#D1D5DB",
+                        "secondary-container": "#dce2f3",
+                        "gray-400": "#9CA3AF",
+                        "on-error-container": "#93000a",
+                        "info-700": "#1D4ED8",
+                        "on-primary-fixed-variant": "#004395",
+                        "gray-900": "#111827",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "12px",
+                        "lg": "24px",
+                        "header-air": "48px",
+                        "xs": "4px",
+                        "base": "16px",
+                        "sm": "8px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "hint": ["Inter"],
+                        "subtitle": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "body-main": ["Inter"],
+                        "metric": ["Inter"],
+                        "page-title": ["Inter"],
+                        "body-secondary": ["Inter"]
+                    },
+                    "fontSize": {
+                        "hint": ["12px", {"lineHeight": "1.25", "fontWeight": "400"}],
+                        "subtitle": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                        "label-caps": ["12px", {"lineHeight": "1.25", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-main": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "metric": ["30px", {"lineHeight": "1.25", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "page-title": ["24px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                        "body-secondary": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9ff;
+        }
+        .notion-card {
+            transition: background-color 0.15s ease;
+        }
+        .notion-card:hover {
+            background-color: #F3F4F6;
+        }
+    </style>
+</head>
+<body class="font-body-main text-on-surface antialiased">
+<!-- SideNavBar Anchor -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r bg-white border-gray-200 transition-all duration-200 ease-in-out z-50">
+<div class="flex flex-col h-full">
+<div class="p-6 border-b border-gray-200">
+<h1 class="text-lg font-bold tracking-tight text-gray-900">Simplers Pro</h1>
+<p class="text-hint text-gray-500 font-hint">Enterprise Admin</p>
+</div>
+<nav class="flex flex-col gap-1 p-4 flex-grow">
+<a class="flex items-center gap-3 px-3 py-2 text-gray-600 hover:bg-gray-50 transition-all duration-200 ease-in-out font-['Inter'] text-sm antialiased rounded" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                    Dashboard
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-600 hover:bg-gray-50 transition-all duration-200 ease-in-out font-['Inter'] text-sm antialiased rounded" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+                    Inventory
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-600 hover:bg-gray-50 transition-all duration-200 ease-in-out font-['Inter'] text-sm antialiased rounded" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+                    Invoices
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 bg-gray-100 text-blue-600 font-semibold transition-all duration-200 ease-in-out font-['Inter'] text-sm antialiased rounded" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+                    Cash Drawers
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-600 hover:bg-gray-50 transition-all duration-200 ease-in-out font-['Inter'] text-sm antialiased rounded" href="#">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+                    Terminals
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-600 hover:bg-gray-50 transition-all duration-200 ease-in-out font-['Inter'] text-sm antialiased rounded mt-auto border-t pt-4 border-gray-100" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                    Settings
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-600 hover:bg-gray-50 transition-all duration-200 ease-in-out font-['Inter'] text-sm antialiased rounded" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+                    Help
+                </a>
+</nav>
+<div class="p-4 border-t border-gray-100 flex items-center gap-3">
+<img alt="Admin user profile" class="w-8 h-8 rounded-full object-cover border border-gray-200" data-alt="portrait of a professional male administrator in a modern office environment with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASuImVtb8cO_5Beol04WT1bYad0FqXZMDsO3O2Z1jxPvqr6S7EA75isMz-dnLPvq7eOXPdTFLe3xD4IeHwrqtSLQWqVVcuNNzz1Nus9a80RM4N8FlqWavf3T7zXG0vnbRrGk5gYZNO4LbmWUrAsunhNpfEv-5ufR8inPQ2rlzrmXL51h7OtdxMfjwRQdH83Redv8_tgSKOswxheF79seGpOAtC1lBYLJA-lYUZfwHx1Ch-s0Nns3TX5e42mPzcofmjIynjoNuA"/>
+<div class="overflow-hidden">
+<p class="text-sm font-semibold truncate">Roberto Sanchez</p>
+<p class="text-xs text-gray-500 truncate">roberto@simplers.pro</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="pl-64 min-h-screen">
+<!-- Top Utility Bar -->
+<header class="h-16 flex items-center justify-between px-8 bg-white border-b border-gray-200 sticky top-0 z-40">
+<h2 class="font-page-title text-page-title text-gray-900">Cash Drawers</h2>
+<div class="flex items-center gap-4">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-sm" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-2 border border-gray-200 rounded-lg text-sm focus:ring-2 focus:ring-blue-100 focus:border-blue-500 transition-all w-64" placeholder="Search drawer..." type="text"/>
+</div>
+<button class="flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-700 transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                    Abrir Nueva Caja
+                </button>
+</div>
+</header>
+<!-- Stats Overview -->
+<section class="p-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+<div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+<p class="font-label-caps text-label-caps text-gray-500 mb-2">OPERATING CASH</p>
+<p class="font-metric text-metric text-gray-900">$12,450.00</p>
+<p class="font-hint text-hint text-success-600 mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="trending_up">trending_up</span>
+                        +4.2% vs yesterday
+                    </p>
+</div>
+<div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+<p class="font-label-caps text-label-caps text-gray-500 mb-2">ACTIVE TERMINALS</p>
+<p class="font-metric text-metric text-gray-900">4 <span class="text-body-secondary text-gray-400 font-normal">/ 6</span></p>
+<p class="font-hint text-hint text-gray-500 mt-2">2 maintenance required</p>
+</div>
+<div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+<p class="font-label-caps text-label-caps text-gray-500 mb-2">DAILY VARIANCE</p>
+<p class="font-metric text-metric text-error-600">-$24.50</p>
+<p class="font-hint text-hint text-gray-500 mt-2">Across all locations</p>
+</div>
+</div>
+<!-- Drawers Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- ACTIVE DRAWER 1 -->
+<div class="bg-white rounded-xl border-l-4 border-l-blue-500 border border-gray-200 shadow-sm overflow-hidden flex flex-col">
+<div class="p-5 flex justify-between items-start">
+<div>
+<span class="px-2 py-0.5 bg-blue-50 text-blue-700 text-[10px] font-bold uppercase rounded-sm mb-2 inline-block">Active</span>
+<h3 class="font-subtitle text-subtitle text-gray-900">Terminal A-01</h3>
+<p class="text-hint font-hint text-gray-500 mt-1">Main Lobby Entrance</p>
+</div>
+<span class="material-symbols-outlined text-gray-300" data-icon="more_horiz">more_horiz</span>
+</div>
+<div class="px-5 pb-5 space-y-4 flex-grow">
+<div class="flex items-center gap-4">
+<img alt="Operator" class="w-10 h-10 rounded-full border border-gray-100 object-cover" data-alt="headshot of a smiling male employee with glasses in professional attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVKPTeVROWUSx6l8Hxg9B_EN4j1WzJHlbKu9NQzQR5B-1q2yv31HT6g0OVbUkn8F2sLk5Of8QiEe3ZozY8ykWPHM6cjyqebq7r8ME8fvRIdkxEDi6NUihzQPGzzhxrlSQdXU_TS4STTuUVuE3Apn-JL1Kl8cP7yyAevFpZl_6k0PWKVvjXTTIUwHtNuJuiZOwRAJnqFpMfNK2PpwiaB9cf-mxPqOVxmlGjFEkhseGxIRhIikTbiFcZHCwZb0Lzbg2lqiBIE3Sa"/>
+<div>
+<p class="text-sm font-semibold">Carlos Mendez</p>
+<p class="text-xs text-gray-500">Started 08:30 AM</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 py-4 border-y border-gray-50">
+<div>
+<p class="text-xs text-gray-400 uppercase font-semibold">Initial Amount</p>
+<p class="text-sm font-bold text-gray-900">$200.00</p>
+</div>
+<div>
+<p class="text-xs text-gray-400 uppercase font-semibold">Current Sales</p>
+<p class="text-sm font-bold text-gray-900">$1,452.20</p>
+</div>
+</div>
+</div>
+<div class="p-4 bg-gray-50 border-t border-gray-100 mt-auto">
+<button class="w-full bg-white border border-gray-300 text-gray-700 py-2.5 rounded-lg text-sm font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="lock_open">lock_open</span>
+                            Cerrar Caja
+                        </button>
+</div>
+</div>
+<!-- CLOSED DRAWER 1 (Balanced) -->
+<div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden flex flex-col opacity-90 grayscale-[0.2]">
+<div class="p-5 flex justify-between items-start">
+<div>
+<span class="px-2 py-0.5 bg-gray-100 text-gray-600 text-[10px] font-bold uppercase rounded-sm mb-2 inline-block">Closed</span>
+<h3 class="font-subtitle text-subtitle text-gray-900">Terminal B-04</h3>
+<p class="text-hint font-hint text-gray-500 mt-1">Bakery Section</p>
+</div>
+<span class="material-symbols-outlined text-gray-300" data-icon="history">history</span>
+</div>
+<div class="px-5 pb-5 space-y-4 flex-grow">
+<div class="flex items-center gap-4">
+<img alt="Operator" class="w-10 h-10 rounded-full border border-gray-100 object-cover" data-alt="professional portrait of a young woman with a neutral expression in a bright studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNaEbgYWhZBSAjf4cCadwBfAtY0Vet-f3TzeTHNntn8X36ouHEWTWPeyCcuRDG9faFqgEu5l--xBSpqertxBkdd3_J8h2rmn_cwcuTLb3l4p2tn9L6LULZhUnufbSAvakTisBop5_cF780Z4EiONMDanXrHW2Xjvlvr5ioP2O9bgFjmIzkxwrq3TnxWFYACosHDdLbbL9NrG_SMSTfeEYddBHovUQZvBD6gtVkGajDzV2luVWK3VcAeQ0tR6UOXT1rQkTt6gM3"/>
+<div>
+<p class="text-sm font-semibold">Elena Rossi</p>
+<p class="text-xs text-gray-500">Closed 02:45 PM</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 py-4 border-y border-gray-50">
+<div>
+<p class="text-xs text-gray-400 uppercase font-semibold">Expected</p>
+<p class="text-sm font-bold text-gray-900">$840.50</p>
+</div>
+<div>
+<p class="text-xs text-gray-400 uppercase font-semibold">Counted</p>
+<p class="text-sm font-bold text-gray-900">$840.50</p>
+</div>
+</div>
+</div>
+<div class="p-4 bg-gray-50 border-t border-gray-100 mt-auto flex items-center justify-between">
+<span class="flex items-center gap-1.5 px-3 py-1 bg-success-50 text-success-700 text-xs font-bold rounded-full">
+<span class="material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span>
+                            Diferencia: $0.00
+                        </span>
+<button class="text-blue-600 text-xs font-semibold hover:underline">Ver Detalle</button>
+</div>
+</div>
+<!-- CLOSED DRAWER 2 (Variance) -->
+<div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden flex flex-col">
+<div class="p-5 flex justify-between items-start">
+<div>
+<span class="px-2 py-0.5 bg-gray-100 text-gray-600 text-[10px] font-bold uppercase rounded-sm mb-2 inline-block">Closed</span>
+<h3 class="font-subtitle text-subtitle text-gray-900">Terminal C-02</h3>
+<p class="text-hint font-hint text-gray-500 mt-1">Customer Service</p>
+</div>
+<span class="material-symbols-outlined text-gray-300" data-icon="warning">warning</span>
+</div>
+<div class="px-5 pb-5 space-y-4 flex-grow">
+<div class="flex items-center gap-4">
+<img alt="Operator" class="w-10 h-10 rounded-full border border-gray-100 object-cover" data-alt="close up headshot of a middle-aged man with short hair and professional look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5KsBdVsJ48_ktJLpnG_zibrwY8Q-gRwTTRSuV7ULzPsuh9Q_5S6ieVVi9-tDFp8ucogc8OhUFpmpN6sohNvI6F3wzo977NrWfHksa0lEa-0UJ9nKUUKDifi4sHOCdNKx55d5-3YkSmhReMtxDkKL8656fE4wjsGiuIzfcY6jy6exLV9PPlPpQdgjvo9NkH-qaFR77I9pw1uraWB8Sv53_GbRR-BHP3Pn9TtBfV9q1x420KERtJSamDPie2xvJp9unBWvlrYeA"/>
+<div>
+<p class="text-sm font-semibold">Julian Vaca</p>
+<p class="text-xs text-gray-500">Closed 06:12 PM</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 py-4 border-y border-gray-50">
+<div>
+<p class="text-xs text-gray-400 uppercase font-semibold">Expected</p>
+<p class="text-sm font-bold text-gray-900">$1,210.00</p>
+</div>
+<div>
+<p class="text-xs text-gray-400 uppercase font-semibold">Counted</p>
+<p class="text-sm font-bold text-gray-900">$1,195.50</p>
+</div>
+</div>
+</div>
+<div class="p-4 bg-gray-50 border-t border-gray-100 mt-auto flex items-center justify-between">
+<span class="flex items-center gap-1.5 px-3 py-1 bg-error-50 text-error-700 text-xs font-bold rounded-full">
+<span class="material-symbols-outlined text-[14px]" data-icon="error">error</span>
+                            Diferencia: -$14.50
+                        </span>
+<button class="text-blue-600 text-xs font-semibold hover:underline">Ver Detalle</button>
+</div>
+</div>
+<!-- ACTIVE DRAWER 2 -->
+<div class="bg-white rounded-xl border-l-4 border-l-blue-500 border border-gray-200 shadow-sm overflow-hidden flex flex-col">
+<div class="p-5 flex justify-between items-start">
+<div>
+<span class="px-2 py-0.5 bg-blue-50 text-blue-700 text-[10px] font-bold uppercase rounded-sm mb-2 inline-block">Active</span>
+<h3 class="font-subtitle text-subtitle text-gray-900">Terminal D-05</h3>
+<p class="text-hint font-hint text-gray-500 mt-1">Drive-Thru Window</p>
+</div>
+<span class="material-symbols-outlined text-gray-300" data-icon="sensors">sensors</span>
+</div>
+<div class="px-5 pb-5 space-y-4 flex-grow">
+<div class="flex items-center gap-4">
+<img alt="Operator" class="w-10 h-10 rounded-full border border-gray-100 object-cover" data-alt="portrait of a young woman with a calm expression looking into the camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8unUyFh6-0bPJKQ2pNOJkhCgFM_2C6AVl3-atifcZCntDE63gydae9OY3tEtP61zH3YgwAo2UcmeKS_1OWkrfoxwMml0Y8J9fpL4udfWJ1lLMFWW7x1Gkv0OwcvbxcPhQKZB1QvIkhroel_16u0Jlmmc0NVhwtp8LDxU4BT2eusPO_yQf3vbh2Ur9ckTHRlU7yPu0ZevJE5bWqHZ08t2hD7VJ2FDYDdy1sn9NcS55VhCGW7bj9gb79sk2VYIWxWbTJpkIoxXb"/>
+<div>
+<p class="text-sm font-semibold">Sofia Kim</p>
+<p class="text-xs text-gray-500">Started 12:00 PM</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 py-4 border-y border-gray-50">
+<div>
+<p class="text-xs text-gray-400 uppercase font-semibold">Initial Amount</p>
+<p class="text-sm font-bold text-gray-900">$300.00</p>
+</div>
+<div>
+<p class="text-xs text-gray-400 uppercase font-semibold">Current Sales</p>
+<p class="text-sm font-bold text-gray-900">$2,890.15</p>
+</div>
+</div>
+</div>
+<div class="p-4 bg-gray-50 border-t border-gray-100 mt-auto">
+<button class="w-full bg-white border border-gray-300 text-gray-700 py-2.5 rounded-lg text-sm font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="lock_open">lock_open</span>
+                            Cerrar Caja
+                        </button>
+</div>
+</div>
+<!-- ADD NEW PLACEHOLDER -->
+<div class="border-2 border-dashed border-gray-200 rounded-xl flex flex-col items-center justify-center p-8 text-center bg-gray-50 hover:bg-white transition-all cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center group-hover:bg-blue-50 transition-colors mb-4">
+<span class="material-symbols-outlined text-gray-400 group-hover:text-blue-500 transition-colors" data-icon="add_circle">add_circle</span>
+</div>
+<p class="font-subtitle text-subtitle text-gray-600 group-hover:text-blue-600">Register New Terminal</p>
+<p class="text-hint text-gray-400 mt-1">Configure hardware &amp; initial balance</p>
+</div>
+</div>
+<!-- Audit Log (Numerical Accuracy Section) -->
+<div class="mt-12 bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+<div class="p-6 border-b border-gray-100 flex items-center justify-between">
+<h3 class="font-subtitle text-subtitle text-gray-900">Recent Movements Audit</h3>
+<button class="text-sm text-gray-500 hover:text-gray-900 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span>
+                        Export PDF
+                    </button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-4 font-label-caps text-label-caps text-gray-500">TIMESTAMP</th>
+<th class="px-6 py-4 font-label-caps text-label-caps text-gray-500">TERMINAL</th>
+<th class="px-6 py-4 font-label-caps text-label-caps text-gray-500">ACTION</th>
+<th class="px-6 py-4 font-label-caps text-label-caps text-gray-500">OPERATOR</th>
+<th class="px-6 py-4 font-label-caps text-label-caps text-gray-500 text-right">AMOUNT</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-100">
+<tr class="hover:bg-gray-50 transition-colors">
+<td class="px-6 py-4 text-sm text-gray-600">May 24, 18:12</td>
+<td class="px-6 py-4 text-sm font-medium text-gray-900">C-02</td>
+<td class="px-6 py-4">
+<span class="px-2 py-0.5 bg-gray-100 text-gray-600 rounded text-[10px] font-bold uppercase">Cash Closure</span>
+</td>
+<td class="px-6 py-4 text-sm text-gray-600">Julian Vaca</td>
+<td class="px-6 py-4 text-sm font-bold text-gray-900 text-right">$1,195.50</td>
+</tr>
+<tr class="hover:bg-gray-50 transition-colors">
+<td class="px-6 py-4 text-sm text-gray-600">May 24, 17:45</td>
+<td class="px-6 py-4 text-sm font-medium text-gray-900">A-01</td>
+<td class="px-6 py-4">
+<span class="px-2 py-0.5 bg-blue-50 text-blue-600 rounded text-[10px] font-bold uppercase">Payout / Vendor</span>
+</td>
+<td class="px-6 py-4 text-sm text-gray-600">Carlos Mendez</td>
+<td class="px-6 py-4 text-sm font-bold text-error-600 text-right">-$50.00</td>
+</tr>
+<tr class="hover:bg-gray-50 transition-colors">
+<td class="px-6 py-4 text-sm text-gray-600">May 24, 15:30</td>
+<td class="px-6 py-4 text-sm font-medium text-gray-900">D-05</td>
+<td class="px-6 py-4">
+<span class="px-2 py-0.5 bg-green-50 text-green-600 rounded text-[10px] font-bold uppercase">Refill</span>
+</td>
+<td class="px-6 py-4 text-sm text-gray-600">Sofia Kim</td>
+<td class="px-6 py-4 text-sm font-bold text-success-600 text-right">+$100.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</main>
+</body></html>

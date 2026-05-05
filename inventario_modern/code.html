@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Inventory Management - Simplers Pro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#cbdbf5",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#151c23",
+                    "tertiary-fixed-dim": "#ffb786",
+                    "secondary": "#585f67",
+                    "surface-bright": "#f8f9ff",
+                    "on-background": "#0b1c30",
+                    "primary": "#0058be",
+                    "background": "#f8f9ff",
+                    "on-tertiary-fixed-variant": "#723600",
+                    "secondary-fixed-dim": "#c0c7d0",
+                    "tertiary": "#924700",
+                    "on-primary-container": "#fefcff",
+                    "on-secondary-fixed-variant": "#40484f",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#311400",
+                    "surface-variant": "#d3e4fe",
+                    "primary-fixed-dim": "#adc6ff",
+                    "secondary-container": "#dce3ec",
+                    "inverse-primary": "#adc6ff",
+                    "surface": "#f8f9ff",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#0b1c30",
+                    "inverse-on-surface": "#eaf1ff",
+                    "secondary-fixed": "#dce3ec",
+                    "primary-container": "#2170e4",
+                    "outline-variant": "#c2c6d6",
+                    "surface-container-low": "#eff4ff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#001a42",
+                    "on-primary-fixed-variant": "#004395",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#ffdcc6",
+                    "surface-container": "#e5eeff",
+                    "inverse-surface": "#213145",
+                    "tertiary-container": "#b75b00",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#005ac2",
+                    "outline": "#727785",
+                    "on-surface-variant": "#424754",
+                    "primary-fixed": "#d8e2ff",
+                    "on-secondary-container": "#5e656d",
+                    "surface-container-high": "#dce9ff",
+                    "on-tertiary-container": "#fffbff",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "0.5rem",
+                    "stack-md": "1rem",
+                    "card-padding": "1.5rem",
+                    "container-padding": "2rem",
+                    "stack-lg": "2rem",
+                    "gutter": "1rem"
+            },
+            "fontFamily": {
+                    "label-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "display": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f8f9ff;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<div class="flex min-h-screen">
+<!-- SideNavBar Component -->
+<aside class="h-screen w-64 border-r border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-[20px_0_40px_rgba(59,130,246,0.05)] flex flex-col p-4 font-['Inter'] antialiased tracking-tight sticky top-0 shrink-0">
+<div class="mb-8 px-2">
+<h1 class="text-xl font-bold text-slate-900 dark:text-white">Simplers Pro</h1>
+<p class="text-xs text-slate-500 font-medium mt-1">Enterprise Tier</p>
+</div>
+<nav class="flex-grow space-y-1">
+<!-- Dashboard Active -->
+<a class="flex items-center gap-3 px-3 py-2 text-blue-600 dark:text-blue-400 font-semibold bg-blue-50/50 dark:bg-blue-900/20 rounded-xl transition-all duration-200 ease-in-out active:scale-95 transform transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-label-sm font-label-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-all duration-200 ease-in-out hover:bg-slate-50 dark:hover:bg-slate-800/50 active:scale-95 transform transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="text-label-sm font-label-sm">Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-all duration-200 ease-in-out hover:bg-slate-50 dark:hover:bg-slate-800/50 active:scale-95 transform transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+<span class="text-label-sm font-label-sm">Automation</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-all duration-200 ease-in-out hover:bg-slate-50 dark:hover:bg-slate-800/50 active:scale-95 transform transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+<span class="text-label-sm font-label-sm">Terminal</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-all duration-200 ease-in-out hover:bg-slate-50 dark:hover:bg-slate-800/50 active:scale-95 transform transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-label-sm font-label-sm">Settings</span>
+</a>
+</nav>
+<div class="mt-auto space-y-4">
+<div class="bg-primary p-4 rounded-2xl text-white">
+<p class="text-xs font-semibold uppercase tracking-wider mb-2 opacity-80">Enterprise Plan</p>
+<button class="w-full bg-white text-primary text-label-sm font-label-sm py-2 rounded-xl active:scale-95 transition-transform">Upgrade Plan</button>
+</div>
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 transition-all duration-200 ease-in-out hover:bg-slate-50" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="text-label-sm font-label-sm">Support</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 transition-all duration-200 ease-in-out hover:bg-slate-50" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="text-label-sm font-label-sm">Sign Out</span>
+</a>
+</div>
+</div>
+</aside>
+<main class="flex-grow flex flex-col min-w-0">
+<!-- TopAppBar Component -->
+<header class="sticky top-0 w-full rounded-b-3xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl border-b border-slate-100 dark:border-slate-800 shadow-sm flex justify-between items-center px-8 py-4 z-10">
+<div class="flex items-center gap-8 flex-grow">
+<span class="text-lg font-black text-slate-900 dark:text-white uppercase tracking-widest">Terminal</span>
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-100 border-none rounded-full text-sm focus:ring-2 focus:ring-blue-500/20 focus:bg-white transition-all" placeholder="Search inventory..." type="text"/>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-['Inter'] text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-blue-500 transition-colors" href="#">Instances</a>
+<a class="font-['Inter'] text-sm font-medium text-blue-600 dark:text-blue-400 border-b-2 border-blue-600 pb-1" href="#">Logs</a>
+<a class="font-['Inter'] text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-blue-500 transition-colors" href="#">Network</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:text-blue-500 transition-colors cursor-pointer hover:opacity-80">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:text-blue-500 transition-colors cursor-pointer hover:opacity-80">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<button class="bg-primary text-white px-6 py-2 rounded-full font-semibold text-sm hover:opacity-90 transition-opacity active:scale-95 transform">Deploy</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<div class="p-container-padding space-y-stack-lg">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-background">Inventory Overview</h2>
+<p class="font-body-md text-body-md text-secondary mt-1">Manage and monitor your global cluster assets.</p>
+</div>
+<div class="flex gap-2">
+<button class="flex items-center gap-2 bg-secondary-container text-on-secondary-container px-4 py-2 rounded-full font-label-sm text-label-sm hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+                            Filter
+                        </button>
+<button class="flex items-center gap-2 bg-primary text-white px-6 py-2 rounded-full font-label-sm text-label-sm hover:opacity-90 transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                            Add Item
+                        </button>
+</div>
+</div>
+<!-- Stats Overview Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="bg-surface-container-lowest p-card-padding rounded-3xl border border-outline-variant shadow-sm transition-all hover:shadow-md">
+<div class="flex items-center justify-between mb-4">
+<div class="p-2 bg-primary-container/10 rounded-xl text-primary">
+<span class="material-symbols-outlined">inventory_2</span>
+</div>
+<span class="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-1 rounded-full">+12%</span>
+</div>
+<p class="font-label-sm text-label-sm text-secondary">Total Stock</p>
+<p class="font-display text-[28px] text-on-background mt-1">12,482</p>
+</div>
+<div class="bg-surface-container-lowest p-card-padding rounded-3xl border border-outline-variant shadow-sm transition-all hover:shadow-md">
+<div class="flex items-center justify-between mb-4">
+<div class="p-2 bg-tertiary-container/10 rounded-xl text-tertiary">
+<span class="material-symbols-outlined">warning</span>
+</div>
+<span class="text-xs font-semibold text-error bg-error-container px-2 py-1 rounded-full">Critical</span>
+</div>
+<p class="font-label-sm text-label-sm text-secondary">Low Stock Items</p>
+<p class="font-display text-[28px] text-on-background mt-1">24</p>
+</div>
+<div class="bg-surface-container-lowest p-card-padding rounded-3xl border border-outline-variant shadow-sm transition-all hover:shadow-md">
+<div class="flex items-center justify-between mb-4">
+<div class="p-2 bg-secondary-container rounded-xl text-secondary">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-1 rounded-full">In Transit</span>
+</div>
+<p class="font-label-sm text-label-sm text-secondary">Pending Orders</p>
+<p class="font-display text-[28px] text-on-background mt-1">156</p>
+</div>
+<div class="bg-surface-container-lowest p-card-padding rounded-3xl border border-outline-variant shadow-sm transition-all hover:shadow-md">
+<div class="flex items-center justify-between mb-4">
+<div class="p-2 bg-primary-container rounded-xl text-white">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<span class="text-xs font-semibold text-primary bg-primary-fixed px-2 py-1 rounded-full">Total</span>
+</div>
+<p class="font-label-sm text-label-sm text-secondary">Inventory Value</p>
+<p class="font-display text-[28px] text-on-background mt-1">$45.2k</p>
+</div>
+</div>
+<!-- Modern Table Container -->
+<div class="bg-surface-container-lowest rounded-[2rem] border border-outline-variant shadow-[0_8px_30px_rgb(0,0,0,0.04)] overflow-hidden">
+<div class="p-6 border-b border-slate-100 flex items-center justify-between bg-white/50 backdrop-blur-md">
+<h3 class="font-headline-md text-headline-md text-on-surface">Asset List</h3>
+<div class="flex items-center gap-3">
+<div class="flex bg-slate-100 p-1 rounded-full">
+<button class="px-4 py-1.5 rounded-full text-sm font-medium bg-white shadow-sm text-primary transition-all">All Items</button>
+<button class="px-4 py-1.5 rounded-full text-sm font-medium text-slate-500 hover:text-slate-700 transition-all">Archived</button>
+</div>
+<button class="p-2 text-slate-400 hover:text-slate-600">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-slate-50">
+<th class="px-6 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-wider">Product</th>
+<th class="px-6 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-wider">Category</th>
+<th class="px-6 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-wider">Status</th>
+<th class="px-6 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-wider">Stock Level</th>
+<th class="px-6 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-wider text-right">Unit Price</th>
+<th class="px-6 py-4 font-label-sm text-label-sm text-secondary uppercase tracking-wider text-center">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-50">
+<tr class="hover:bg-slate-50/80 transition-colors group">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-slate-100 overflow-hidden shrink-0">
+<img alt="Cloud Cluster X1" class="w-full h-full object-cover" data-alt="Modern sleek enterprise server hardware in a clean white industrial setting with soft ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoKvXeg8Qr93JTk9ejaywtg-Q_TMWPWhzF0p3JBRez98jyARTxzvVnTEy8hq3zIeYdzMOrTd9LWVtVBWKHYB3KBOZmB7qPJFV0fpb69f4ebV0RiQgeSdlyUzDRhcLMWSEI9iBNsp-xCEXxd9uZAqypuAl0TwTO8kN57twyD6Wb-KDEKSYJG7VVHOKaRURjeiSla_k20ik2qLPKwwquV92jwd6NY0xdLsAVieYz9MeXCGkH-u9s5Ks1koWZ6uffwF5kgfc2vOVw"/>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-background">Cloud Cluster X1</p>
+<p class="text-xs text-slate-400 font-medium">SKU: CLD-001-X</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-600">Infrastructure</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-600 border border-emerald-100">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                                            Operational
+                                        </span>
+</td>
+<td class="px-6 py-4">
+<div class="w-full max-w-[100px] bg-slate-100 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 85%"></div>
+</div>
+<p class="text-[11px] text-slate-400 mt-1 font-medium">1,200 of 1,500 units</p>
+</td>
+<td class="px-6 py-4 text-right font-medium text-slate-700">$2,499.00</td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-full hover:bg-white hover:shadow-sm text-slate-400 hover:text-primary transition-all">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="p-2 rounded-full hover:bg-white hover:shadow-sm text-slate-400 hover:text-error transition-all">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-slate-50/80 transition-colors group">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-slate-100 overflow-hidden shrink-0">
+<img alt="Neural Link Module" class="w-full h-full object-cover" data-alt="Abstract glowing neural network nodes on a sleek blue metallic surface representing high-tech computing hardware" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqmL9Yf24aOq0K_JpqsSEz2UhWwsyGRZVMSK3mQHHqWOr-Uf-km6tsmvHTRyTFvvl9XlgR_C_GHRy3RxBjVxlVtUAf7WJJjSinKvym2eYwFiwPEiTKbgl0ZpG7yj_U1E2SSlO-Ih4KJd1yRQ8e_YUtd38SZn7ROFndoS2RdJZfjly6ZYKvRkza2_3NZuF-I1c3a7h5pAnTZabMLKqN8iEFKzapSP3ZvgTqbFVTAbzSDpmnk6JWz5oDJVWE1f3fVbA7nwbH2hvd"/>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-background">Neural Link Module</p>
+<p class="text-xs text-slate-400 font-medium">SKU: AI-NL-22</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-600">Processing</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-600 border border-amber-100">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                                            Low Stock
+                                        </span>
+</td>
+<td class="px-6 py-4">
+<div class="w-full max-w-[100px] bg-slate-100 h-1.5 rounded-full overflow-hidden">
+<div class="bg-amber-400 h-full rounded-full" style="width: 15%"></div>
+</div>
+<p class="text-[11px] text-slate-400 mt-1 font-medium">12 of 80 units</p>
+</td>
+<td class="px-6 py-4 text-right font-medium text-slate-700">$5,800.00</td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-full hover:bg-white hover:shadow-sm text-slate-400 hover:text-primary transition-all">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="p-2 rounded-full hover:bg-white hover:shadow-sm text-slate-400 hover:text-error transition-all">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-slate-50/80 transition-colors group">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-slate-100 overflow-hidden shrink-0">
+<img alt="Storage Array Z" class="w-full h-full object-cover" data-alt="Close-up of brushed metal storage drives with blinking blue LED lights in a data center environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl4IJEHwn20D2P1FmVI9rCk4V1BxV9U9xIGDti81hsGhAjERgjJSziEbjVrU0KtZ0A3-aE4y3Kc8lL2xoic339yIQtIxZHYz7G33WvsAVNgjcIcTuC_mQXuG2Ft51Jyu5wpWZjtoLYlYnI7VndymkrciLcRhJr-nrcl5HCGUiIV4lDRZDoK5wKdZVrJP4CjNL5dpBChrgMWqVc-PUoF7gvh1BtoWgiAv163J2jdSL7gvE936yfU-AFGkemYurS9rL1b0R-b05d"/>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-background">Storage Array Z</p>
+<p class="text-xs text-slate-400 font-medium">SKU: STO-99-Z</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-600">Storage</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-slate-50 text-slate-500 border border-slate-100">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                                            Maintenance
+                                        </span>
+</td>
+<td class="px-6 py-4">
+<div class="w-full max-w-[100px] bg-slate-100 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 50%"></div>
+</div>
+<p class="text-[11px] text-slate-400 mt-1 font-medium">45 of 90 units</p>
+</td>
+<td class="px-6 py-4 text-right font-medium text-slate-700">$1,150.00</td>
+<td class="px-6 py-4">
+<div class="flex items-center justify-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-full hover:bg-white hover:shadow-sm text-slate-400 hover:text-primary transition-all">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="p-2 rounded-full hover:bg-white hover:shadow-sm text-slate-400 hover:text-error transition-all">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-6 bg-slate-50/50 border-t border-slate-100 flex items-center justify-between">
+<p class="text-sm text-slate-500">Showing 1 to 10 of 248 items</p>
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-white hover:shadow-sm transition-all text-slate-400">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-primary text-white shadow-sm transition-all text-sm font-semibold">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-white hover:shadow-sm transition-all text-sm text-slate-600">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-white hover:shadow-sm transition-all text-sm text-slate-600">3</button>
+<span class="px-2 text-slate-400">...</span>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-white hover:shadow-sm transition-all text-sm text-slate-600">24</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-white hover:shadow-sm transition-all text-slate-400">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Featured Assets Grid Section -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="bg-surface-container-low p-6 rounded-[2.5rem] border border-outline-variant shadow-sm relative overflow-hidden flex flex-col justify-end min-h-[280px] group">
+<div class="absolute inset-0 z-0">
+<img alt="Tech Background" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Futuristic cyber technology visual with glowing blue circuits and binary data projections in a dark room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAUe3-2wV1jGXMT7IEqlXdrhh4IQogk6D-dFITLRSU-54cOF9qH-WDAlYAUr8XqnStJDZE0JZ2p2otJCUA-ukS8MZEIp4t2ZgM9-Pjez6-EBkK1JwV8UEXSsYElGgicfeR31ospfX1dh-0AUfcFoIJkp5gLlYxZW8lftHrTWHrV-k9pjk--PgBUe4ySLvWOviEPoslDGrbgW2vdsUfLhhF96Yzw6H14kaHAjpVZn7JeHFWNOL4K68g2EFnLFHHzf7ngxSOy1gC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent"></div>
+</div>
+<div class="relative z-10">
+<span class="inline-block px-3 py-1 bg-blue-500 text-white text-[10px] font-bold uppercase tracking-widest rounded-full mb-3">Featured Tech</span>
+<h4 class="text-white font-headline-md text-headline-md mb-2">Next Gen GPU Clusters</h4>
+<p class="text-slate-300 text-sm max-w-md">Our high-performance computing clusters have arrived. Deploy instant AI training capacity across your local network.</p>
+<button class="mt-4 bg-white/10 backdrop-blur-md border border-white/20 text-white px-6 py-2 rounded-full text-sm font-semibold hover:bg-white hover:text-slate-900 transition-all active:scale-95">Explore Resources</button>
+</div>
+</div>
+<div class="bg-primary p-1 rounded-[2.5rem] shadow-xl shadow-primary/20">
+<div class="bg-white rounded-[2.2rem] h-full p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-6">
+<div class="p-3 bg-primary/10 rounded-2xl">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<div class="text-right">
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Active Automation</p>
+<p class="text-primary font-bold text-lg">98.4% Efficiency</p>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-slate-900 mb-2">Auto-Replenish Enabled</h4>
+<p class="text-slate-500 text-sm">Your inventory is being monitored by the Simplers AI. Stock for 'Critical' items will be automatically reordered at 12:00 AM UTC.</p>
+</div>
+<div class="mt-8 flex items-center justify-between">
+<div class="flex -space-x-3">
+<img alt="User" class="w-10 h-10 rounded-full border-2 border-white object-cover" data-alt="Professional male corporate portrait with warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiBLOMdSkDTZaPq93yuP3tQkEIB01H-SY3n_Xrtb4Zq0QDYHItyRTVTbRSMKv3SLC_z4Qg3PHGaZeQdpyP57vNua_uzYOvRExcl23fBvJJUN9Hny74lpqU7Edu3VnYOgE-xDZpxjkmT_Vpi-QXx0c9Vg8P32eO2LjDNTs25dwAfMakiTtpVsz6ZCPBcv4b8VcRBTHqOfrX1u07_v6LRFWMufbj-XQ-3CCHkKbtcq5KbHutDltyk1UEaEhWYaHbVaM0SW8tQiXe"/>
+<img alt="User" class="w-10 h-10 rounded-full border-2 border-white object-cover" data-alt="Confident young woman smiling in a bright office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsQNuVuYybXTQtZSFDlg1qrzQfyQvkSjlCnpDar4T-2R6sQcI40koamc4kvlJS0V8k29O8mAk_SCQi-o-fMtBPhVFXZDOS17IGCz7NfKpeEhpoJkEfGDoNTlt23JbVlUiWP3gedczHs3VPE4NutdMbRznnZpVAqJ0sFQsfiBcGXMWk2RjnODoBW9KjltzOrLQlE1h1YWU1X6fGY75dLaT8GjqCoWXJ0wefH84sxib9tFy8RsSG3-h-O62Wk3xLo1iqngRQ4nYt"/>
+<div class="w-10 h-10 rounded-full bg-slate-100 border-2 border-white flex items-center justify-center text-[10px] font-bold text-slate-400">+12</div>
+</div>
+<button class="text-primary font-semibold text-sm hover:underline">View Automation Logs</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

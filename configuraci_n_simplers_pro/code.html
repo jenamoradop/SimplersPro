@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Configuración del negocio - Simplers Pro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#ffb786",
+                        "inverse-primary": "#adc6ff",
+                        "on-tertiary-fixed": "#311400",
+                        "on-surface": "#191b23",
+                        "secondary-fixed": "#dce2f3",
+                        "surface-bright": "#f9f9ff",
+                        "primary-600": "#2563EB",
+                        "background": "#f9f9ff",
+                        "gray-700": "#374151",
+                        "on-secondary-container": "#5e6572",
+                        "error-700": "#B91C1C",
+                        "gray-600": "#4B5563",
+                        "on-secondary-fixed-variant": "#404754",
+                        "surface": "#f9f9ff",
+                        "gray-500": "#6B7280",
+                        "outline-variant": "#c2c6d6",
+                        "warning-50": "#FFFBEB",
+                        "primary-fixed": "#d8e2ff",
+                        "on-tertiary-container": "#fffbff",
+                        "surface-container-highest": "#e1e2ec",
+                        "on-primary-container": "#fefcff",
+                        "gray-50": "#F9FAFB",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e6e7f2",
+                        "primary-container": "#2170e4",
+                        "surface-container-low": "#f2f3fd",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "on-surface-variant": "#424754",
+                        "on-tertiary": "#ffffff",
+                        "info-50": "#EFF6FF",
+                        "surface-variant": "#e1e2ec",
+                        "surface-tint": "#005ac2",
+                        "primary-500": "#3B82F6",
+                        "warning-600": "#D97706",
+                        "gray-200": "#E5E7EB",
+                        "success-700": "#047857",
+                        "outline": "#727785",
+                        "primary-50": "#EFF6FF",
+                        "warning-700": "#B45309",
+                        "error-50": "#FEF2F2",
+                        "success-50": "#ECFDF5",
+                        "surface-dim": "#d8d9e3",
+                        "gray-800": "#1F2937",
+                        "secondary": "#585f6c",
+                        "gray-100": "#F3F4F6",
+                        "on-background": "#191b23",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#924700",
+                        "inverse-on-surface": "#eff0fa",
+                        "success-600": "#059669",
+                        "on-primary-fixed": "#001a42",
+                        "tertiary-fixed": "#ffdcc6",
+                        "error-600": "#DC2626",
+                        "error": "#ba1a1a",
+                        "primary-700": "#1D4ED8",
+                        "primary-fixed-dim": "#adc6ff",
+                        "surface-container": "#ecedf7",
+                        "primary-100": "#DBEAFE",
+                        "inverse-surface": "#2e3038",
+                        "primary": "#0058be",
+                        "tertiary-container": "#b75b00",
+                        "on-secondary-fixed": "#151c27",
+                        "info-600": "#2563EB",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#c0c7d6",
+                        "gray-300": "#D1D5DB",
+                        "secondary-container": "#dce2f3",
+                        "gray-400": "#9CA3AF",
+                        "on-error-container": "#93000a",
+                        "info-700": "#1D4ED8",
+                        "on-primary-fixed-variant": "#004395",
+                        "gray-900": "#111827",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "12px",
+                        "lg": "24px",
+                        "header-air": "48px",
+                        "xs": "4px",
+                        "base": "16px",
+                        "sm": "8px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "hint": ["Inter"],
+                        "subtitle": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "body-main": ["Inter"],
+                        "metric": ["Inter"],
+                        "page-title": ["Inter"],
+                        "body-secondary": ["Inter"]
+                    },
+                    "fontSize": {
+                        "hint": ["12px", {"lineHeight": "1.25", "fontWeight": "400"}],
+                        "subtitle": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                        "label-caps": ["12px", {"lineHeight": "1.25", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-main": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "metric": ["30px", {"lineHeight": "1.25", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "page-title": ["24px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                        "body-secondary": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9ff;
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- SideNavBar Shell -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r border-gray-200 bg-white dark:bg-gray-950 flex flex-col gap-1 p-4 transition-all duration-200 ease-in-out font-['Inter'] text-sm antialiased z-50">
+<!-- Brand Header -->
+<div class="flex flex-col mb-8 px-2">
+<h1 class="text-lg font-bold tracking-tight text-gray-900 dark:text-gray-50">Simplers Pro</h1>
+<p class="text-xs text-gray-500 font-medium uppercase tracking-wider">Enterprise Admin</p>
+</div>
+<!-- Navigation Tabs -->
+<nav class="flex-1 flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<span>Inventory</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span>Invoices</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span>Cash Drawers</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+<span>Terminals</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-gray-100 dark:bg-gray-900 text-blue-600 dark:text-blue-400 font-semibold transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span>Help</span>
+</a>
+</nav>
+<!-- User Profile -->
+<div class="mt-auto border-t border-gray-100 pt-4 px-2 flex items-center gap-3">
+<img alt="Admin user profile" class="w-8 h-8 rounded-full border border-gray-200" data-alt="portrait of a professional male business administrator in a clean office setting with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgG8FrPv1teBr5hy0UCokSrmd6NbKuPQNIBkpnCgLl5GlNMj1s_R-KwtK0xX-qYp4FsZhXfmKOyrpfRhbDVnLSesDIijpg7Es8dw8VR3oVZQOKweIvuBQIpKbPqf06s9arEECDORCMz4c9BMYIL8GtKjRZJtkPEJ93Kx6u4V8mzLeJUOyHoc88kijB5P-kxGMokV8Y64xw4kDLdbiwsIvHajzyZdoes6Kr5rOyFKezNC2BV8tTGk6IfhdWlBAbF_zD0cpWg1xW"/>
+<div class="flex flex-col">
+<span class="text-xs font-bold text-on-surface">Carlos Mendoza</span>
+<span class="text-[10px] text-gray-500">System Admin</span>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 min-h-screen">
+<!-- TopAppBar Header -->
+<header class="sticky top-0 w-full h-16 border-b border-gray-200 bg-white/80 backdrop-blur-md flex items-center justify-between px-8 z-40">
+<h2 class="text-page-title font-page-title text-gray-900">Configuración del negocio</h2>
+<div class="flex items-center gap-4">
+<button class="px-4 py-2 text-gray-600 hover:bg-gray-50 rounded-lg text-body-secondary font-body-secondary transition-all">Descartar</button>
+<button class="bg-blue-600 text-white px-6 py-2 rounded-lg text-body-secondary font-body-secondary hover:bg-blue-700 shadow-sm transition-all">Guardar cambios</button>
+</div>
+</header>
+<!-- Configuration Form Body -->
+<div class="max-w-3xl mx-auto py-12 px-6">
+<div class="space-y-12">
+<!-- Section: General Info -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10 border-b border-gray-200">
+<div>
+<h3 class="text-subtitle font-subtitle text-gray-900 mb-1">Información General</h3>
+<p class="text-body-secondary font-body-secondary text-gray-500">Los datos legales y de contacto que aparecerán en tus facturas y documentos oficiales.</p>
+</div>
+<div class="md:col-span-2 space-y-4">
+<div class="grid grid-cols-1 gap-4">
+<div>
+<label class="text-label-caps font-label-caps text-gray-600 block mb-1.5">Nombre del Negocio</label>
+<input class="w-full rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 transition-all text-body-main font-body-main px-3 py-2.5" type="text" value="Simplers Terminal Pro"/>
+</div>
+<div>
+<label class="text-label-caps font-label-caps text-gray-600 block mb-1.5">RTN (Tax ID)</label>
+<input class="w-full rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 transition-all text-body-main font-body-main px-3 py-2.5" type="text" value="0801-1990-123456"/>
+</div>
+<div>
+<label class="text-label-caps font-label-caps text-gray-600 block mb-1.5">Dirección Física</label>
+<textarea class="w-full rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 transition-all text-body-main font-body-main px-3 py-2.5" rows="3">Colonia Las Lomas, Edificio Empresarial, Piso 4, Tegucigalpa, Honduras.</textarea>
+</div>
+<div>
+<label class="text-label-caps font-label-caps text-gray-600 block mb-1.5">Teléfono del Negocio</label>
+<div class="relative">
+<span class="absolute left-3 top-2.5 text-gray-400 material-symbols-outlined text-[20px]" data-icon="phone">phone</span>
+<input class="w-full pl-10 rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 transition-all text-body-main font-body-main py-2.5" type="tel" value="+504 2234-5678"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Logo -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10 border-b border-gray-200">
+<div>
+<h3 class="text-subtitle font-subtitle text-gray-900 mb-1">Logotipo</h3>
+<p class="text-body-secondary font-body-secondary text-gray-500">Sube el logo de tu empresa para personalizar tus terminales y tickets de venta.</p>
+</div>
+<div class="md:col-span-2">
+<div class="flex items-center gap-6">
+<div class="w-24 h-24 rounded-xl border border-gray-200 bg-white flex items-center justify-center overflow-hidden shadow-sm">
+<img alt="Current Business Logo" class="w-16 h-16 object-contain" data-alt="minimalist geometric company logo in navy blue on a clean white background, professional and modern style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ5qzxLYJYvUi8MZj2q_e-UAghOj9lpVTqfjH8K0uGMBQmrD7Fke1Pvv66keqLiN7Tup7aGVWSrPSaxzUoZ5yJH8pJJt62-A4JQqWZTWITAlmF9YZmAULhwYNiOh202cP0YX43cidXBuDPBGOk8YTGn2xRcUkkM-02rT08KXlwMZLb1qXVYEqvXEXr-BpnThNyJKDOaNIC5BL1oWVBhwPzAbhamE9L8pLV7JiveRyzq3GcsIxjBA4a577btMzsIAssBIDLgaIu"/>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<button class="bg-white border border-gray-300 text-gray-700 px-4 py-2 rounded-lg text-body-secondary font-body-secondary hover:bg-gray-50 transition-all shadow-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="upload">upload</span>
+                                        Cambiar Logo
+                                    </button>
+<button class="text-error font-body-secondary text-body-secondary hover:underline">Eliminar</button>
+</div>
+<p class="text-hint font-hint text-gray-500">JPG, PNG o SVG. Recomendado 500x500px.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Invoice Printing -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10">
+<div>
+<h3 class="text-subtitle font-subtitle text-gray-900 mb-1">Impresión de Facturas</h3>
+<p class="text-body-secondary font-body-secondary text-gray-500">Configura el comportamiento de las impresoras térmicas conectadas a tus terminales.</p>
+</div>
+<div class="md:col-span-2 space-y-6">
+<div class="flex items-center justify-between p-4 bg-white border border-gray-200 rounded-xl shadow-sm">
+<div class="flex flex-col">
+<span class="text-body-main font-semibold text-gray-900">Impresión automática</span>
+<span class="text-body-secondary font-body-secondary text-gray-500">Imprimir recibo inmediatamente después de cada pago.</span>
+</div>
+<!-- Custom Toggle -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-blue-600"></div>
+</label>
+</div>
+<div>
+<label class="text-label-caps font-label-caps text-gray-600 block mb-1.5">Tamaño de papel</label>
+<select class="w-full rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 transition-all text-body-main font-body-main px-3 py-2.5 appearance-none bg-white">
+<option value="80">80mm (Estándar de escritorio)</option>
+<option value="58">58mm (Portátil / Mini)</option>
+</select>
+<p class="mt-2 text-hint font-hint text-gray-500 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="info">info</span>
+                                El tamaño de 80mm es recomendado para facturas con mucho detalle.
+                            </p>
+</div>
+</div>
+</section>
+<!-- Footer Summary Card -->
+<div class="p-6 bg-blue-50 border border-blue-100 rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-blue-600" data-icon="security" style="font-variation-settings: 'FILL' 1;">security</span>
+<div>
+<h4 class="text-body-main font-bold text-blue-900">Configuración de Seguridad</h4>
+<p class="text-body-secondary font-body-secondary text-blue-800">Cualquier cambio en el RTN o Nombre Legal será auditado y requerirá validación de administrador principal.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

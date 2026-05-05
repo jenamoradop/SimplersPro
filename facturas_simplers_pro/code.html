@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#ffb786",
+                        "inverse-primary": "#adc6ff",
+                        "on-tertiary-fixed": "#311400",
+                        "on-surface": "#191b23",
+                        "secondary-fixed": "#dce2f3",
+                        "surface-bright": "#f9f9ff",
+                        "primary-600": "#2563EB",
+                        "background": "#f9f9ff",
+                        "gray-700": "#374151",
+                        "on-secondary-container": "#5e6572",
+                        "error-700": "#B91C1C",
+                        "gray-600": "#4B5563",
+                        "on-secondary-fixed-variant": "#404754",
+                        "surface": "#f9f9ff",
+                        "gray-500": "#6B7280",
+                        "outline-variant": "#c2c6d6",
+                        "warning-50": "#FFFBEB",
+                        "primary-fixed": "#d8e2ff",
+                        "on-tertiary-container": "#fffbff",
+                        "surface-container-highest": "#e1e2ec",
+                        "on-primary-container": "#fefcff",
+                        "gray-50": "#F9FAFB",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e6e7f2",
+                        "primary-container": "#2170e4",
+                        "surface-container-low": "#f2f3fd",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "on-surface-variant": "#424754",
+                        "on-tertiary": "#ffffff",
+                        "info-50": "#EFF6FF",
+                        "surface-variant": "#e1e2ec",
+                        "surface-tint": "#005ac2",
+                        "primary-500": "#3B82F6",
+                        "warning-600": "#D97706",
+                        "gray-200": "#E5E7EB",
+                        "success-700": "#047857",
+                        "outline": "#727785",
+                        "primary-50": "#EFF6FF",
+                        "warning-700": "#B45309",
+                        "error-50": "#FEF2F2",
+                        "success-50": "#ECFDF5",
+                        "surface-dim": "#d8d9e3",
+                        "gray-800": "#1F2937",
+                        "secondary": "#585f6c",
+                        "gray-100": "#F3F4F6",
+                        "on-background": "#191b23",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#924700",
+                        "inverse-on-surface": "#eff0fa",
+                        "success-600": "#059669",
+                        "on-primary-fixed": "#001a42",
+                        "tertiary-fixed": "#ffdcc6",
+                        "error-600": "#DC2626",
+                        "error": "#ba1a1a",
+                        "primary-700": "#1D4ED8",
+                        "primary-fixed-dim": "#adc6ff",
+                        "surface-container": "#ecedf7",
+                        "primary-100": "#DBEAFE",
+                        "inverse-surface": "#2e3038",
+                        "primary": "#0058be",
+                        "tertiary-container": "#b75b00",
+                        "on-secondary-fixed": "#151c27",
+                        "info-600": "#2563EB",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#c0c7d6",
+                        "gray-300": "#D1D5DB",
+                        "secondary-container": "#dce2f3",
+                        "gray-400": "#9CA3AF",
+                        "on-error-container": "#93000a",
+                        "info-700": "#1D4ED8",
+                        "on-primary-fixed-variant": "#004395",
+                        "gray-900": "#111827",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "12px",
+                        "lg": "24px",
+                        "header-air": "48px",
+                        "xs": "4px",
+                        "base": "16px",
+                        "sm": "8px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "hint": ["Inter"],
+                        "subtitle": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "body-main": ["Inter"],
+                        "metric": ["Inter"],
+                        "page-title": ["Inter"],
+                        "body-secondary": ["Inter"]
+                    },
+                    "fontSize": {
+                        "hint": ["12px", {"lineHeight": "1.25", "fontWeight": "400"}],
+                        "subtitle": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                        "label-caps": ["12px", {"lineHeight": "1.25", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-main": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "metric": ["30px", {"lineHeight": "1.25", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "page-title": ["24px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                        "body-secondary": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .tabular-nums { font-variant-numeric: tabular-nums; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-main">
+<!-- SideNavBar Anchor -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r bg-white dark:bg-gray-950 border-gray-200 dark:border-gray-800 flex flex-col gap-1 p-4 font-['Inter'] text-sm antialiased z-50">
+<div class="mb-8 px-2 flex items-center gap-3">
+<div class="w-8 h-8 bg-primary rounded flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-lg">terminal</span>
+</div>
+<div>
+<h1 class="text-lg font-bold tracking-tight text-gray-900 dark:text-gray-50">Simplers Pro</h1>
+<p class="text-xs text-gray-500">Enterprise Admin</p>
+</div>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span>Inventory</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-gray-100 dark:bg-gray-900 text-blue-600 dark:text-blue-400 font-semibold transition-all duration-200" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span>Invoices</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span>Cash Drawers</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">terminal</span>
+<span>Terminals</span>
+</a>
+<div class="mt-auto pt-4 flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">help</span>
+<span>Help</span>
+</a>
+</div>
+</nav>
+<div class="mt-4 p-3 border-t border-gray-100 flex items-center gap-3">
+<img alt="Admin user profile" class="w-8 h-8 rounded-full object-cover" data-alt="Professional headshot of a businessman in a clean white background with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfugEbtOf3wh9oqLVOGBwZFPWaueHjRRhmmXkQiSQNEYZBMNcdFn1roWcTAHxWE28Ml33iU2tBD9joxklgME3-84oCYEy3QlKQw7v2QtOt1lmY914_cvZIC7tGX7WbMLqH7oPZG1pxn725W82tnI4DKSAFsLgpZ_Da3Vt2M_q4V0-l9gG7n6gBbwVMXdHnjDnwJe6I5yu7zTLGByy1GvBqiARE5NpzK429PIi64fu0rOUfd6cr4aRHkbb3-pONkI-lrn-5Ib5z"/>
+<div class="overflow-hidden">
+<p class="text-xs font-bold truncate">Admin User</p>
+<p class="text-[10px] text-gray-500 truncate">admin@simplers.pro</p>
+</div>
+</div>
+</aside>
+<main class="ml-64 min-h-screen">
+<!-- Top Header Area -->
+<header class="h-16 flex items-center justify-between px-8 bg-white border-b border-gray-200 sticky top-0 z-40">
+<h2 class="font-page-title text-page-title text-gray-900">Invoices &amp; Transactions</h2>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-white px-4 py-2 rounded-lg font-body-secondary flex items-center gap-2 hover:bg-primary-700 transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+                    Nueva Venta
+                </button>
+</div>
+</header>
+<!-- Content Canvas -->
+<div class="p-8 max-w-7xl mx-auto space-y-6">
+<!-- Bento Stats Summary -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+<p class="font-label-caps text-label-caps text-gray-500 uppercase">Total Ventas (Hoy)</p>
+<div class="mt-2 flex items-baseline gap-2">
+<p class="font-metric text-metric tabular-nums">L. 12,450.00</p>
+</div>
+<p class="text-success-600 text-hint font-hint mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+                        +12.5% vs ayer
+                    </p>
+</div>
+<div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+<p class="font-label-caps text-label-caps text-gray-500 uppercase">Transacciones</p>
+<div class="mt-2">
+<p class="font-metric text-metric tabular-nums">142</p>
+</div>
+<p class="text-gray-500 text-hint font-hint mt-1">Ticket promedio L. 87.60</p>
+</div>
+<div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+<p class="font-label-caps text-label-caps text-gray-500 uppercase">Pagos con Tarjeta</p>
+<div class="mt-2">
+<p class="font-metric text-metric tabular-nums">64%</p>
+</div>
+<div class="w-full bg-gray-100 h-1 rounded-full mt-3">
+<div class="bg-primary h-1 rounded-full w-[64%]"></div>
+</div>
+</div>
+<div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
+<p class="font-label-caps text-label-caps text-gray-500 uppercase">Terminales Activas</p>
+<div class="mt-2">
+<p class="font-metric text-metric tabular-nums">08/10</p>
+</div>
+<p class="text-warning-600 text-hint font-hint mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+                        2 terminales offline
+                    </p>
+</div>
+</div>
+<!-- Filter Controls -->
+<div class="bg-white border border-gray-200 rounded-xl p-4 flex flex-wrap items-center gap-4">
+<div class="flex-1 min-w-[240px] relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-gray-400">calendar_today</span>
+<input class="w-full pl-10 pr-4 py-2 bg-gray-50 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-100 focus:border-blue-500 outline-none transition-all" placeholder="Fecha: Hoy (04 Oct 2023)" type="text"/>
+</div>
+<div class="relative">
+<select class="appearance-none pl-10 pr-10 py-2 bg-gray-50 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-100 focus:border-blue-500 outline-none transition-all cursor-pointer">
+<option>Todos los Cajeros</option>
+<option>Carlos Mendoza</option>
+<option>Ana Rodriguez</option>
+<option>Luis Posadas</option>
+</select>
+<span class="absolute left-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-gray-400">person</span>
+<span class="absolute right-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-gray-400 pointer-events-none">expand_more</span>
+</div>
+<div class="relative">
+<select class="appearance-none pl-10 pr-10 py-2 bg-gray-50 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-blue-100 focus:border-blue-500 outline-none transition-all cursor-pointer">
+<option>Todas las Terminales</option>
+<option>POS-01 (Caja Principal)</option>
+<option>POS-02 (Bar)</option>
+<option>POS-03 (Terraza)</option>
+</select>
+<span class="absolute left-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-gray-400">point_of_sale</span>
+<span class="absolute right-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-gray-400 pointer-events-none">expand_more</span>
+</div>
+<button class="flex items-center gap-2 px-4 py-2 text-gray-600 hover:bg-gray-100 rounded-lg text-sm transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+                    Más filtros
+                </button>
+</div>
+<!-- Main Table Card -->
+<div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+<table class="w-full border-collapse">
+<thead>
+<tr class="bg-gray-50/50 border-b border-gray-200">
+<th class="px-6 py-4 text-left font-label-caps text-label-caps text-gray-500 uppercase">Factura #</th>
+<th class="px-6 py-4 text-left font-label-caps text-label-caps text-gray-500 uppercase">Fecha / Hora</th>
+<th class="px-6 py-4 text-left font-label-caps text-label-caps text-gray-500 uppercase">Cliente</th>
+<th class="px-6 py-4 text-right font-label-caps text-label-caps text-gray-500 uppercase">Total (L)</th>
+<th class="px-6 py-4 text-center font-label-caps text-label-caps text-gray-500 uppercase">Pago</th>
+<th class="px-6 py-4 text-left font-label-caps text-label-caps text-gray-500 uppercase">Terminal</th>
+<th class="px-6 py-4 text-right font-label-caps text-label-caps text-gray-500 uppercase">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-100">
+<!-- Row 1 -->
+<tr class="hover:bg-gray-50 transition-colors group">
+<td class="px-6 py-4">
+<span class="font-semibold text-gray-900">FAC-10492</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-gray-700">04 Oct, 2023</span>
+<span class="text-xs text-gray-500">14:32 PM</span>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="text-sm text-gray-700">Consumidor Final</span>
+</td>
+<td class="px-6 py-4 text-right tabular-nums font-semibold text-gray-900">
+                                450.00
+                            </td>
+<td class="px-6 py-4 text-center">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-success-50 text-success-700">
+                                    Efectivo
+                                </span>
+</td>
+<td class="px-6 py-4 text-sm text-gray-600">
+                                POS-01
+                            </td>
+<td class="px-6 py-4 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">visibility</span>
+</button>
+<button class="p-2 text-gray-400 hover:text-error-600 transition-colors">
+<span class="material-symbols-outlined text-xl">block</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-gray-50 transition-colors group">
+<td class="px-6 py-4">
+<span class="font-semibold text-gray-900">FAC-10491</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-gray-700">04 Oct, 2023</span>
+<span class="text-xs text-gray-500">14:15 PM</span>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="text-sm text-gray-700">Marcos Velasquez</span>
+</td>
+<td class="px-6 py-4 text-right tabular-nums font-semibold text-gray-900">
+                                1,280.50
+                            </td>
+<td class="px-6 py-4 text-center">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-info-50 text-info-700">
+                                    Tarjeta
+                                </span>
+</td>
+<td class="px-6 py-4 text-sm text-gray-600">
+                                POS-02
+                            </td>
+<td class="px-6 py-4 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">visibility</span>
+</button>
+<button class="p-2 text-gray-400 hover:text-error-600 transition-colors">
+<span class="material-symbols-outlined text-xl">block</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 (Voided example) -->
+<tr class="bg-error-50/20 hover:bg-error-50/30 transition-colors group">
+<td class="px-6 py-4">
+<span class="font-semibold text-error-700 line-through">FAC-10490</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-gray-700">04 Oct, 2023</span>
+<span class="text-xs text-gray-500">13:58 PM</span>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="text-sm text-gray-700">Inversiones HN S.A.</span>
+</td>
+<td class="px-6 py-4 text-right tabular-nums font-semibold text-gray-400 line-through">
+                                3,500.00
+                            </td>
+<td class="px-6 py-4 text-center">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-500">
+                                    Anulada
+                                </span>
+</td>
+<td class="px-6 py-4 text-sm text-gray-600">
+                                POS-01
+                            </td>
+<td class="px-6 py-4 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">visibility</span>
+</button>
+<span class="text-xs text-error-600 font-medium px-2">Anulada</span>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-gray-50 transition-colors group">
+<td class="px-6 py-4">
+<span class="font-semibold text-gray-900">FAC-10489</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-gray-700">04 Oct, 2023</span>
+<span class="text-xs text-gray-500">13:40 PM</span>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="text-sm text-gray-700">Consumidor Final</span>
+</td>
+<td class="px-6 py-4 text-right tabular-nums font-semibold text-gray-900">
+                                85.00
+                            </td>
+<td class="px-6 py-4 text-center">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-50 text-primary-700">
+                                    Transf.
+                                </span>
+</td>
+<td class="px-6 py-4 text-sm text-gray-600">
+                                POS-03
+                            </td>
+<td class="px-6 py-4 text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">visibility</span>
+</button>
+<button class="p-2 text-gray-400 hover:text-error-600 transition-colors">
+<span class="material-symbols-outlined text-xl">block</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Pagination -->
+<div class="px-6 py-4 bg-gray-50 flex items-center justify-between border-t border-gray-200">
+<p class="text-sm text-gray-500">Mostrando <span class="font-semibold">1-4</span> de <span class="font-semibold">2,482</span> transacciones</p>
+<div class="flex items-center gap-2">
+<button class="px-3 py-1 bg-white border border-gray-300 rounded text-sm text-gray-600 hover:bg-gray-50 transition-colors disabled:opacity-50" disabled="">Anterior</button>
+<button class="px-3 py-1 bg-primary text-white border border-primary rounded text-sm hover:bg-primary-700 transition-colors">1</button>
+<button class="px-3 py-1 bg-white border border-gray-300 rounded text-sm text-gray-600 hover:bg-gray-50 transition-colors">2</button>
+<button class="px-3 py-1 bg-white border border-gray-300 rounded text-sm text-gray-600 hover:bg-gray-50 transition-colors">3</button>
+<button class="px-3 py-1 bg-white border border-gray-300 rounded text-sm text-gray-600 hover:bg-gray-50 transition-colors">Siguiente</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Contextual "Anular" Dialog Mockup (Ghost) -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center" id="void-confirmation">
+<div class="absolute inset-0 bg-black/40 backdrop-blur-sm"></div>
+<div class="relative bg-white rounded-xl shadow-lg border border-gray-200 w-full max-w-md p-6">
+<h3 class="text-xl font-bold text-gray-900 mb-2">¿Anular transacción?</h3>
+<p class="text-gray-600 mb-6">Esta acción no se puede deshacer y registrará una reversión de inventario para la factura <span class="font-semibold">FAC-10492</span>.</p>
+<div class="flex justify-end gap-3">
+<button class="px-4 py-2 text-gray-600 hover:bg-gray-100 rounded-lg transition-colors">Cancelar</button>
+<button class="px-4 py-2 bg-error-600 text-white rounded-lg hover:bg-error-700 transition-colors shadow-sm">Confirmar Anulación</button>
+</div>
+</div>
+</div>
+</body></html>

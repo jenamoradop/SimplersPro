@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#d3e4fe",
+                    "on-secondary-fixed-variant": "#40484f",
+                    "tertiary-fixed": "#ffdcc6",
+                    "secondary-fixed-dim": "#c0c7d0",
+                    "on-background": "#0b1c30",
+                    "primary-container": "#2170e4",
+                    "surface-container": "#e5eeff",
+                    "on-primary-fixed-variant": "#004395",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#723600",
+                    "tertiary-fixed-dim": "#ffb786",
+                    "outline": "#727785",
+                    "surface-dim": "#cbdbf5",
+                    "on-surface": "#0b1c30",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c2c6d6",
+                    "surface": "#f8f9ff",
+                    "primary-fixed-dim": "#adc6ff",
+                    "primary": "#0058be",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#005ac2",
+                    "secondary-fixed": "#dce3ec",
+                    "on-surface-variant": "#424754",
+                    "inverse-on-surface": "#eaf1ff",
+                    "surface-bright": "#f8f9ff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#5e656d",
+                    "primary-fixed": "#d8e2ff",
+                    "on-error": "#ffffff",
+                    "secondary": "#585f67",
+                    "on-primary-fixed": "#001a42",
+                    "on-primary-container": "#fefcff",
+                    "on-secondary-fixed": "#151c23",
+                    "on-tertiary-container": "#fffbff",
+                    "inverse-primary": "#adc6ff",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#b75b00",
+                    "surface-container-high": "#dce9ff",
+                    "surface-variant": "#d3e4fe",
+                    "error": "#ba1a1a",
+                    "tertiary": "#924700",
+                    "inverse-surface": "#213145",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#311400",
+                    "surface-container-low": "#eff4ff",
+                    "secondary-container": "#dce3ec",
+                    "background": "#f8f9ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-padding": "2rem",
+                    "card-padding": "1.5rem",
+                    "stack-sm": "0.5rem",
+                    "gutter": "1rem",
+                    "stack-md": "1rem",
+                    "stack-lg": "2rem"
+            },
+            "fontFamily": {
+                    "display": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9ff;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface flex min-h-screen">
+<!-- SideNavBar Component -->
+<aside class="flex flex-col w-64 fixed left-0 top-0 h-full p-stack-md bg-surface dark:bg-surface-container-lowest shadow-md border-r border-outline-variant/10 rounded-3xl m-gutter h-[calc(100vh-2rem)] z-50">
+<div class="mb-stack-lg px-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div>
+<h1 class="text-headline-md font-display font-black text-primary dark:text-primary-fixed-dim">Simplers Pro</h1>
+<p class="font-display text-label-sm font-medium text-on-surface-variant">Enterprise Admin</p>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high hover:translate-x-1 transition-all duration-200 font-display text-label-sm font-medium" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+                Dashboard
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high hover:translate-x-1 transition-all duration-200 font-display text-label-sm font-medium" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+                Inventory
+            </a>
+<!-- Active State for "Staff" (Gestión de Personal) -->
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-xl transition-all duration-200 font-display text-label-sm font-medium" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">groups</span>
+                Staff
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high hover:translate-x-1 transition-all duration-200 font-display text-label-sm font-medium" href="#">
+<span class="material-symbols-outlined">analytics</span>
+                Reports
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-high hover:translate-x-1 transition-all duration-200 font-display text-label-sm font-medium" href="#">
+<span class="material-symbols-outlined">point_of_sale</span>
+                Terminal
+            </a>
+</nav>
+<div class="mt-auto">
+<button class="w-full py-3 bg-tertiary-container text-on-tertiary-container rounded-xl font-semibold active:scale-95 transition-transform">
+                Quick Action
+            </button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 ml-72 p-container-padding">
+<!-- Top Header Section -->
+<header class="flex justify-between items-center mb-stack-lg">
+<div>
+<h2 class="font-display text-headline-lg font-semibold text-on-surface">Gestión de Personal</h2>
+<p class="text-on-surface-variant font-body-md">Administra tu equipo y monitorea su desempeño diario.</p>
+</div>
+<button class="flex items-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-xl font-bold shadow-sm hover:shadow-md transition-shadow active:scale-95">
+<span class="material-symbols-outlined">person_add</span>
+                + Agregar Empleado
+            </button>
+</header>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Employee Table Section (High priority, large space) -->
+<section class="col-span-12 lg:col-span-8 bg-surface-container-lowest rounded-3xl p-card-padding shadow-sm border border-outline-variant/5">
+<div class="flex items-center justify-between mb-stack-md">
+<h3 class="font-display text-headline-md text-on-surface">Equipo de Trabajo</h3>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-label-sm text-on-surface-variant cursor-pointer hover:bg-surface-variant transition-colors">Todos</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-label-sm text-primary font-bold cursor-pointer transition-colors">Activos</span>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse">
+<thead>
+<tr class="text-left border-b border-outline-variant/10">
+<th class="pb-4 font-display text-label-sm text-on-surface-variant uppercase tracking-wider">Empleado</th>
+<th class="pb-4 font-display text-label-sm text-on-surface-variant uppercase tracking-wider">Rol</th>
+<th class="pb-4 font-display text-label-sm text-on-surface-variant uppercase tracking-wider">Terminal</th>
+<th class="pb-4 font-display text-label-sm text-on-surface-variant uppercase tracking-wider">Estado</th>
+<th class="pb-4 font-display text-label-sm text-on-surface-variant uppercase tracking-wider text-right">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/5">
+<!-- Row 1 -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden">
+<img alt="User" class="w-full h-full object-cover" data-alt="A professional portrait of a male employee for a corporate profile. The man is smiling warmly against a soft blue studio background with clean, high-key lighting. He wears a smart casual navy shirt. The image reflects a modern, trustworthy, and efficient professional vibe consistent with a high-end SaaS platform aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSvfLUBf-zgDVkM2R2D1GHlx-4TSiTACRXT4xQe1-sic_77Wcw4SeKIg3If1ajrQk16qjMdnwKJ5dLxcZVSTQ4jZUShSfv0kbGDJWqlQ48t6MT-xAgF4mUTcAgbfyxpYnNMZRZ8e46ywo9jpRH-QNjRI2MwIhmBUB9nRxn5QW7JAx-foR63_BYPobqbf-fGne7TNKxsk9cpdkT-_ge9bnEGUsBw-OiM44veLwJaRXA_1ne2q8NESavGfhI0cAF4UGrwkz04C2i"/>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Carlos Mendoza</p>
+<p class="text-xs text-on-surface-variant">carlos.m@simplers.pro</p>
+</div>
+</td>
+<td class="py-4">
+<span class="px-2 py-1 bg-secondary-container text-on-secondary-container rounded-lg text-xs font-medium">Administrador</span>
+</td>
+<td class="py-4 text-on-surface-variant text-sm">Terminal A-01</td>
+<td class="py-4">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-sm font-medium">Activo</span>
+</div>
+</td>
+<td class="py-4 text-right">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="text-on-surface-variant hover:text-error transition-colors p-1">
+<span class="material-symbols-outlined">block</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden">
+<img alt="User" class="w-full h-full object-cover" data-alt="A cheerful female employee smiling for a workplace identification photo. She has a bright and friendly expression, set against a clean white and soft grey background. The lighting is balanced and professional, emphasizing a modern minimalist office environment. The color palette is composed of soft blues and crisp whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7e0ODcLgyyCBMlPBJNF4p6wjqC3VwrEfQeng1wPdLShWGLF1fXIZ4BCdP0lRvDToLXzqUYs3H3rVOhQuCZxSlQi61VGCYFQoWL9WhifxIhmny-jGIEK973WEDk2m_JN_NSkN2qSC9kVHT6FCLCPUdoxHLZ3OmTarakH62PeIFwYcXYWR7N60t7ZOYsoqL9FAZHRu8frOAFCroUrFnhtQUhI0JcVnXl0DKDF5LHQ0EJNJqE87Gl43rsWji_1AK9JNKB0XrQfYO"/>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Ana Silva</p>
+<p class="text-xs text-on-surface-variant">ana.s@simplers.pro</p>
+</div>
+</td>
+<td class="py-4">
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant rounded-lg text-xs font-medium">Cajero</span>
+</td>
+<td class="py-4 text-on-surface-variant text-sm">Terminal B-04</td>
+<td class="py-4">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span class="text-sm font-medium">En descanso</span>
+</div>
+</td>
+<td class="py-4 text-right">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="text-on-surface-variant hover:text-error transition-colors p-1">
+<span class="material-symbols-outlined">block</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors">
+<td class="py-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden">
+<img alt="User" class="w-full h-full object-cover" data-alt="Close-up portrait of a young male professional in a modern workspace. He looks focused and approachable, wearing a light grey shirt. The background is a blurred office interior with soft natural lighting and hints of blue accents. The visual style is premium and clear, conveying efficiency and professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9t_8u-e7rIphuDaaFIHrC0EvNxdaItIItMFSNFvF9d_-oInb4dh8XN0uNUm9Oib79gW9bAdNnLf9AFnw4_6x5UoGVTfT-6yKBpufz--D8E6_EAdFIXaRAkiS8d08_pgsVWcGPqEkJanCdgDhf2QDH2xkH53I66oraw0mriczRysxnV9XNN-NnWDOM652wHG0cTd6UGjkJL69bA7iJkCZGigniqyl8nE9CsY0KTM37IK8hW3X9DAAukkFTHh4CBWrKphysntyl"/>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Roberto Gomez</p>
+<p class="text-xs text-on-surface-variant">r.gomez@simplers.pro</p>
+</div>
+</td>
+<td class="py-4">
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant rounded-lg text-xs font-medium">Cajero</span>
+</td>
+<td class="py-4 text-on-surface-variant text-sm">Terminal A-02</td>
+<td class="py-4">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-sm font-medium">Activo</span>
+</div>
+</td>
+<td class="py-4 text-right">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="text-on-surface-variant hover:text-error transition-colors p-1">
+<span class="material-symbols-outlined">block</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="mt-6 flex justify-center">
+<button class="text-primary font-bold text-sm hover:underline">Ver todos los empleados</button>
+</div>
+</section>
+<!-- Performance Summary (Best Sellers) -->
+<section class="col-span-12 lg:col-span-4 flex flex-col gap-gutter">
+<!-- Sales metric card -->
+<div class="bg-primary-container text-on-primary-container rounded-3xl p-card-padding shadow-md relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="font-display text-headline-md mb-stack-sm">Top Vendedores</h3>
+<p class="text-primary-fixed opacity-90 text-sm mb-stack-md">Rendimiento acumulado de hoy</p>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-bold text-lg">1.</span>
+<span class="font-medium">Carlos Mendoza</span>
+</div>
+<span class="font-black">$2,450.00</span>
+</div>
+<div class="w-full bg-white/20 h-2 rounded-full overflow-hidden">
+<div class="bg-white h-full" style="width: 85%"></div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-bold text-lg">2.</span>
+<span class="font-medium">Roberto Gomez</span>
+</div>
+<span class="font-black">$1,890.50</span>
+</div>
+<div class="w-full bg-white/20 h-2 rounded-full overflow-hidden">
+<div class="bg-white h-full" style="width: 60%"></div>
+</div>
+</div>
+</div>
+<!-- Abstract decorative shape -->
+<div class="absolute -bottom-10 -right-10 w-40 h-40 bg-white/10 rounded-full blur-3xl"></div>
+</div>
+<!-- Assistance Control Card -->
+<div class="bg-surface-container-low rounded-3xl p-card-padding shadow-sm border border-outline-variant/10">
+<div class="flex items-center justify-between mb-stack-md">
+<h3 class="font-display text-body-lg font-bold text-on-surface">Control de Asistencia</h3>
+<span class="text-xs font-semibold text-primary">Hoy, 24 Oct</span>
+</div>
+<ul class="space-y-4">
+<li class="flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-sm">login</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Ana Silva</p>
+<p class="text-xs text-on-surface-variant">Ingreso Terminal B-04</p>
+</div>
+</div>
+<span class="text-xs font-medium text-on-surface">08:02 AM</span>
+</li>
+<li class="flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-tertiary-container/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-sm">logout</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Carlos Mendoza</p>
+<p class="text-xs text-on-surface-variant">Salida Almuerzo</p>
+</div>
+</div>
+<span class="text-xs font-medium text-on-surface">01:30 PM</span>
+</li>
+<li class="flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-sm">login</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Roberto Gomez</p>
+<p class="text-xs text-on-surface-variant">Ingreso Terminal A-02</p>
+</div>
+</div>
+<span class="text-xs font-medium text-on-surface">09:15 AM</span>
+</li>
+</ul>
+<button class="w-full mt-6 py-2 border border-outline-variant text-on-surface-variant rounded-xl text-sm font-medium hover:bg-surface transition-colors">
+                        Ver Historial Completo
+                    </button>
+</div>
+</section>
+<!-- Bottom Highlights / Actions -->
+<section class="col-span-12 grid grid-cols-1 md:grid-cols-3 gap-gutter mt-stack-md">
+<!-- Action 1: Permisos -->
+<div class="bg-surface-container-lowest p-stack-lg rounded-3xl shadow-sm border border-outline-variant/5 flex items-center gap-4 group cursor-pointer hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-2xl bg-secondary-container flex items-center justify-center text-on-secondary-container group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">key</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Gestionar Permisos</h4>
+<p class="text-xs text-on-surface-variant">Configura niveles de acceso</p>
+</div>
+</div>
+<!-- Action 2: Ventas -->
+<div class="bg-surface-container-lowest p-stack-lg rounded-3xl shadow-sm border border-outline-variant/5 flex items-center gap-4 group cursor-pointer hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-2xl bg-primary-container/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Historial de Ventas</h4>
+<p class="text-xs text-on-surface-variant">Reportes detallados por cajero</p>
+</div>
+</div>
+<!-- Action 3: Desactivar -->
+<div class="bg-surface-container-lowest p-stack-lg rounded-3xl shadow-sm border border-outline-variant/5 flex items-center gap-4 group cursor-pointer hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-2xl bg-error-container/20 flex items-center justify-center text-error group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">person_off</span>
+</div>
+<div>
+<h4 class="font-bold text-error">Desactivar Cuentas</h4>
+<p class="text-xs text-on-surface-variant">Dar de baja temporal o definitiva</p>
+</div>
+</div>
+</section>
+<!-- Visual Asset Section -->
+<div class="col-span-12 mt-stack-lg h-64 rounded-3xl overflow-hidden relative group">
+<img alt="Simplers Pro Enterprise Environment" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A panoramic view of a modern, high-tech enterprise office space during the evening. Large windows reveal a city skyline with glowing lights. The interior features sleek ergonomic furniture, ambient blue and white LED lighting, and large digital dashboard screens displaying real-time data visualizations. The atmosphere is quiet, professional, and technologically sophisticated, following a clean minimalist fluid design aesthetic." src="https://lh3.googleusercontent.com/aida/ADBb0ugm1_Wf4lJ8amtVmz-N-hVh5L8svTYcdDjmTjRlGpKM4qnwxfSPYPiahE1vpMnpuWwGkeTGJzwP9smxxohN-7vlx-xA2v5PUP-_PVKaWIosH1kTSTz1TpGerdLRh_N71uBm_uhcL0OJTrOTKxyHTTM47YrbB_GR0drJxbigZ_zIbmEXl3TFuzLLWXJoHLParvcccjR88MTdfJsbc_k-h-6mwTUuPxMiZtvTbv9s9uamApJTP7m0TUhemrWrDUpgRfyb-8m-I5M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-stack-lg">
+<p class="text-white font-display text-headline-md">Optimizando el Futuro de Simplers Pro</p>
+<p class="text-white/80 max-w-lg">Nuestra plataforma de gestión de personal está diseñada para escalar con su negocio, garantizando transparencia y eficiencia en cada terminal.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Contextual FAB - Restricted to Home/Staff Main for Add action -->
+<button class="fixed bottom-gutter right-gutter w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center active:scale-90 transition-transform md:hidden">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+</button>
+</body></html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#ffb786",
+                        "inverse-primary": "#adc6ff",
+                        "on-tertiary-fixed": "#311400",
+                        "on-surface": "#191b23",
+                        "secondary-fixed": "#dce2f3",
+                        "surface-bright": "#f9f9ff",
+                        "primary-600": "#2563EB",
+                        "background": "#f9f9ff",
+                        "gray-700": "#374151",
+                        "on-secondary-container": "#5e6572",
+                        "error-700": "#B91C1C",
+                        "gray-600": "#4B5563",
+                        "on-secondary-fixed-variant": "#404754",
+                        "surface": "#f9f9ff",
+                        "gray-500": "#6B7280",
+                        "outline-variant": "#c2c6d6",
+                        "warning-50": "#FFFBEB",
+                        "primary-fixed": "#d8e2ff",
+                        "on-tertiary-container": "#fffbff",
+                        "surface-container-highest": "#e1e2ec",
+                        "on-primary-container": "#fefcff",
+                        "gray-50": "#F9FAFB",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e6e7f2",
+                        "primary-container": "#2170e4",
+                        "surface-container-low": "#f2f3fd",
+                        "on-tertiary-fixed-variant": "#723600",
+                        "on-surface-variant": "#424754",
+                        "on-tertiary": "#ffffff",
+                        "info-50": "#EFF6FF",
+                        "surface-variant": "#e1e2ec",
+                        "surface-tint": "#005ac2",
+                        "primary-500": "#3B82F6",
+                        "warning-600": "#D97706",
+                        "gray-200": "#E5E7EB",
+                        "success-700": "#047857",
+                        "outline": "#727785",
+                        "primary-50": "#EFF6FF",
+                        "warning-700": "#B45309",
+                        "error-50": "#FEF2F2",
+                        "success-50": "#ECFDF5",
+                        "surface-dim": "#d8d9e3",
+                        "gray-800": "#1F2937",
+                        "secondary": "#585f6c",
+                        "gray-100": "#F3F4F6",
+                        "on-background": "#191b23",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#924700",
+                        "inverse-on-surface": "#eff0fa",
+                        "success-600": "#059669",
+                        "on-primary-fixed": "#001a42",
+                        "tertiary-fixed": "#ffdcc6",
+                        "error-600": "#DC2626",
+                        "error": "#ba1a1a",
+                        "primary-700": "#1D4ED8",
+                        "primary-fixed-dim": "#adc6ff",
+                        "surface-container": "#ecedf7",
+                        "primary-100": "#DBEAFE",
+                        "inverse-surface": "#2e3038",
+                        "primary": "#0058be",
+                        "tertiary-container": "#b75b00",
+                        "on-secondary-fixed": "#151c27",
+                        "info-600": "#2563EB",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#c0c7d6",
+                        "gray-300": "#D1D5DB",
+                        "secondary-container": "#dce2f3",
+                        "gray-400": "#9CA3AF",
+                        "on-error-container": "#93000a",
+                        "info-700": "#1D4ED8",
+                        "on-primary-fixed-variant": "#004395",
+                        "gray-900": "#111827",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "12px",
+                        "lg": "24px",
+                        "header-air": "48px",
+                        "xs": "4px",
+                        "base": "16px",
+                        "sm": "8px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "hint": ["Inter"],
+                        "subtitle": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "body-main": ["Inter"],
+                        "metric": ["Inter"],
+                        "page-title": ["Inter"],
+                        "body-secondary": ["Inter"]
+                    },
+                    "fontSize": {
+                        "hint": ["12px", {"lineHeight": "1.25", "fontWeight": "400"}],
+                        "subtitle": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                        "label-caps": ["12px", {"lineHeight": "1.25", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-main": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "metric": ["30px", {"lineHeight": "1.25", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "page-title": ["24px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                        "body-secondary": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9ff;
+            color: #191b23;
+        }
+    </style>
+</head>
+<body class="font-body-main antialiased overflow-hidden">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full h-16 border-b bg-white dark:bg-gray-950 border-gray-200 dark:border-gray-800 flex items-center justify-between px-6 gap-8 z-50">
+<div class="flex items-center gap-6">
+<span class="text-xl font-black text-gray-900 dark:text-gray-50 tracking-tight">Simplers Terminal</span>
+<nav class="flex items-center gap-8 font-['Inter'] text-base font-medium">
+<a class="text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 transition-opacity" href="#">Register</a>
+<a class="text-blue-600 dark:text-blue-400 border-b-2 border-blue-600 pb-4" href="#">My Shift</a>
+<a class="text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 transition-opacity" href="#">History</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 cursor-pointer active:opacity-70 transition-opacity" data-icon="lock">lock</span>
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 cursor-pointer active:opacity-70 transition-opacity" data-icon="sync">sync</span>
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400 cursor-pointer active:opacity-70 transition-opacity" data-icon="more_vert">more_vert</span>
+<div class="h-8 w-8 rounded-full bg-gray-200 flex items-center justify-center overflow-hidden border border-gray-300">
+<img alt="Terminal Operator" class="h-full w-full object-cover" data-alt="close up headshot of professional store manager wearing a corporate uniform in a bright retail environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz5Bb-9RTDncNDNuSS6DqmaUjkgCPsZn-tabJ9wz_PIvskvA2a78w1PjV2V0e4iePKEVRvQbCBXQhvEQ68Ar9lPUwV5nICVlu8qNvmap15STOf0WCuTgWFwiCMGBwkf4G8hOSNan59kajijNHBNH1yf7yxDC4_KxVl1H0VLifJORjlMzWQcfMneBCUvVKJ-amIz1aGLnbDnNxJjGsrfN5HEiqpnMy4eLFj7AFRWXPRZTGpU7SL7vKyJ3Cse3Pm7aMyFNQmxWrv"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas (Background behind modal) -->
+<main class="relative h-[calc(100vh-64px)] w-full p-lg overflow-hidden flex items-center justify-center">
+<!-- Dashboard Background Decoration -->
+<div class="absolute inset-0 grid grid-cols-4 gap-6 p-lg opacity-20 pointer-events-none scale-105">
+<div class="bg-white border border-gray-200 p-6 rounded-lg shadow-sm h-32"></div>
+<div class="bg-white border border-gray-200 p-6 rounded-lg shadow-sm h-32"></div>
+<div class="bg-white border border-gray-200 p-6 rounded-lg shadow-sm h-32"></div>
+<div class="bg-white border border-gray-200 p-6 rounded-lg shadow-sm h-32"></div>
+<div class="col-span-3 bg-white border border-gray-200 p-6 rounded-lg shadow-sm h-96"></div>
+<div class="bg-white border border-gray-200 p-6 rounded-lg shadow-sm h-96"></div>
+</div>
+<!-- Backdrop Overlay -->
+<div class="absolute inset-0 bg-black/40 backdrop-blur-sm z-10"></div>
+<!-- Closure Wizard Modal -->
+<div class="relative z-20 w-full max-w-2xl bg-white rounded-xl shadow-lg flex flex-col max-h-[921px] overflow-hidden">
+<!-- Modal Header -->
+<div class="p-lg border-b border-gray-100 flex items-center justify-between">
+<div>
+<h2 class="font-page-title text-page-title text-gray-900">Cierre de Turno</h2>
+<p class="font-hint text-hint text-gray-500 uppercase tracking-wider mt-1">Terminal ID: #TR-402 • Usuario: Elena R.</p>
+</div>
+<button class="h-10 w-10 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors">
+<span class="material-symbols-outlined text-gray-400" data-icon="close">close</span>
+</button>
+</div>
+<!-- Wizard Progress Indicator -->
+<div class="px-lg pt-6 flex items-center justify-between">
+<div class="flex items-center gap-2 flex-1">
+<div class="h-2 rounded-full bg-primary flex-1"></div>
+<div class="h-2 rounded-full bg-primary flex-1"></div>
+<div class="h-2 rounded-full bg-gray-200 flex-1"></div>
+<div class="h-2 rounded-full bg-gray-200 flex-1"></div>
+</div>
+<span class="ml-4 font-label-caps text-label-caps text-primary font-bold">PASO 2 DE 4</span>
+</div>
+<!-- Step Content Scroll Area -->
+<div class="p-lg flex-1 overflow-y-auto">
+<!-- Step 1: Summary (Hidden in this view but part of the flow) -->
+<div class="hidden">
+<!-- Summary content would go here -->
+</div>
+<!-- Step 2: Efectivo Contado (Active) -->
+<div class="space-y-6">
+<div class="bg-blue-50 border border-blue-100 p-lg rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-blue-600 mt-1" data-icon="info">info</span>
+<div>
+<h4 class="font-subtitle text-subtitle text-blue-900">Verificación de Efectivo</h4>
+<p class="font-body-secondary text-body-secondary text-blue-700 mt-1">Por favor, ingrese el monto total en efectivo disponible actualmente en el cajón.</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-lg">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-gray-500 uppercase">Efectivo Esperado</label>
+<div class="p-4 bg-gray-50 border border-gray-200 rounded-lg">
+<span class="font-metric text-metric text-gray-400 tracking-tight tabular-nums">$ 1.240,50</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-primary-600 font-bold uppercase">Efectivo Contado</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="text-primary-600 font-bold text-xl">$</span>
+</div>
+<input autofocus="" class="block w-full pl-8 pr-4 py-4 text-primary-600 font-metric text-metric bg-white border-2 border-primary-500 rounded-lg focus:ring-4 focus:ring-primary-100 outline-none transition-all placeholder:text-primary-200 tabular-nums" placeholder="0.00" type="text"/>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">1</button>
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">2</button>
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">3</button>
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">4</button>
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">5</button>
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">6</button>
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">7</button>
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">8</button>
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">9</button>
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">.</button>
+<button class="h-16 bg-gray-50 border border-gray-200 rounded-lg font-subtitle text-subtitle text-gray-700 active:bg-gray-200 transition-colors">0</button>
+<button class="h-16 bg-gray-100 border border-gray-200 rounded-lg flex items-center justify-center text-gray-600 active:bg-gray-200 transition-colors">
+<span class="material-symbols-outlined" data-icon="backspace">backspace</span>
+</button>
+</div>
+</div>
+<!-- Step 3: Sync Status (Illustration) -->
+<div class="mt-xl pt-xl border-t border-gray-100 opacity-50 grayscale pointer-events-none">
+<h3 class="font-label-caps text-label-caps text-gray-500 uppercase mb-4">Próxima Fase: Sincronización</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<div class="h-6 w-6 rounded-full bg-gray-200 flex items-center justify-center text-[12px] font-bold text-gray-500">1</div>
+<span class="font-body-secondary text-body-secondary text-gray-500">Verificación local de integridad</span>
+<div class="ml-auto h-1.5 w-16 bg-gray-200 rounded-full"></div>
+</div>
+<div class="flex items-center gap-3">
+<div class="h-6 w-6 rounded-full bg-gray-200 flex items-center justify-center text-[12px] font-bold text-gray-500">2</div>
+<span class="font-body-secondary text-body-secondary text-gray-500">Sincronización con la nube</span>
+<div class="ml-auto h-1.5 w-16 bg-gray-200 rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="p-lg border-t border-gray-100 bg-gray-50 flex items-center justify-between">
+<button class="px-6 h-[44px] flex items-center gap-2 font-subtitle text-body-main text-gray-600 hover:text-gray-900 hover:bg-gray-200 rounded-lg transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="arrow_back">arrow_back</span>
+                    Atrás
+                </button>
+<div class="flex items-center gap-4">
+<button class="px-6 h-[44px] border border-gray-300 bg-white font-subtitle text-body-main text-gray-700 hover:bg-gray-50 rounded-lg transition-colors">
+                        Cancelar Cierre
+                    </button>
+<button class="px-8 h-[44px] bg-primary-600 text-white font-subtitle text-body-main font-bold hover:bg-primary-700 rounded-lg shadow-sm transition-colors flex items-center gap-2">
+                        Siguiente
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Success Feedback Overlay (Hidden state example) -->
+<div class="fixed inset-0 z-[60] bg-white flex flex-col items-center justify-center p-xl text-center hidden">
+<div class="mb-lg">
+<div class="h-24 w-24 rounded-full bg-success-50 border-4 border-success-600 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-success-600 text-5xl" data-icon="check_circle" data-weight="fill">check_circle</span>
+</div>
+<h1 class="font-page-title text-metric text-gray-900 mb-2">Turno Finalizado</h1>
+<p class="font-subtitle text-subtitle text-gray-500 max-w-md mx-auto">
+                El cierre se ha procesado correctamente. El informe de terminal ha sido enviado a la administración.
+            </p>
+</div>
+<div class="w-full max-w-sm space-y-3">
+<div class="p-lg bg-gray-50 rounded-xl border border-gray-200 text-left space-y-2">
+<div class="flex justify-between font-hint text-hint text-gray-500 uppercase">
+<span>Efectivo Real</span>
+<span>Diferencia</span>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="font-metric text-page-title text-gray-900">$ 1.240,50</span>
+<span class="font-subtitle text-success-700">+$ 0,00</span>
+</div>
+</div>
+<button class="w-full h-14 bg-gray-900 text-white rounded-lg font-subtitle text-subtitle hover:bg-black transition-colors flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="print">print</span>
+                Imprimir Comprobante
+            </button>
+<button class="w-full h-14 border border-gray-300 text-gray-700 rounded-lg font-subtitle text-subtitle hover:bg-gray-50 transition-colors">
+                Volver al Menú Principal
+            </button>
+</div>
+</div>
+</body></html>

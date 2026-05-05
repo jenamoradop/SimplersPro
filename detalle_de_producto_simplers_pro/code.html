@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#ffb786",
+                    "inverse-primary": "#adc6ff",
+                    "on-tertiary-fixed": "#311400",
+                    "on-surface": "#191b23",
+                    "secondary-fixed": "#dce2f3",
+                    "surface-bright": "#f9f9ff",
+                    "primary-600": "#2563EB",
+                    "background": "#f9f9ff",
+                    "gray-700": "#374151",
+                    "on-secondary-container": "#5e6572",
+                    "error-700": "#B91C1C",
+                    "gray-600": "#4B5563",
+                    "on-secondary-fixed-variant": "#404754",
+                    "surface": "#f9f9ff",
+                    "gray-500": "#6B7280",
+                    "outline-variant": "#c2c6d6",
+                    "warning-50": "#FFFBEB",
+                    "primary-fixed": "#d8e2ff",
+                    "on-tertiary-container": "#fffbff",
+                    "surface-container-highest": "#e1e2ec",
+                    "on-primary-container": "#fefcff",
+                    "gray-50": "#F9FAFB",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e6e7f2",
+                    "primary-container": "#2170e4",
+                    "surface-container-low": "#f2f3fd",
+                    "on-tertiary-fixed-variant": "#723600",
+                    "on-surface-variant": "#424754",
+                    "on-tertiary": "#ffffff",
+                    "info-50": "#EFF6FF",
+                    "surface-variant": "#e1e2ec",
+                    "surface-tint": "#005ac2",
+                    "primary-500": "#3B82F6",
+                    "warning-600": "#D97706",
+                    "gray-200": "#E5E7EB",
+                    "success-700": "#047857",
+                    "outline": "#727785",
+                    "primary-50": "#EFF6FF",
+                    "warning-700": "#B45309",
+                    "error-50": "#FEF2F2",
+                    "success-50": "#ECFDF5",
+                    "surface-dim": "#d8d9e3",
+                    "gray-800": "#1F2937",
+                    "secondary": "#585f6c",
+                    "gray-100": "#F3F4F6",
+                    "on-background": "#191b23",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#924700",
+                    "inverse-on-surface": "#eff0fa",
+                    "success-600": "#059669",
+                    "on-primary-fixed": "#001a42",
+                    "tertiary-fixed": "#ffdcc6",
+                    "error-600": "#DC2626",
+                    "error": "#ba1a1a",
+                    "primary-700": "#1D4ED8",
+                    "primary-fixed-dim": "#adc6ff",
+                    "surface-container": "#ecedf7",
+                    "primary-100": "#DBEAFE",
+                    "inverse-surface": "#2e3038",
+                    "primary": "#0058be",
+                    "tertiary-container": "#b75b00",
+                    "on-secondary-fixed": "#151c27",
+                    "info-600": "#2563EB",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#c0c7d6",
+                    "gray-300": "#D1D5DB",
+                    "secondary-container": "#dce2f3",
+                    "gray-400": "#9CA3AF",
+                    "on-error-container": "#93000a",
+                    "info-700": "#1D4ED8",
+                    "on-primary-fixed-variant": "#004395",
+                    "gray-900": "#111827",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "md": "12px",
+                    "lg": "24px",
+                    "header-air": "48px",
+                    "xs": "4px",
+                    "base": "16px",
+                    "sm": "8px",
+                    "xl": "32px"
+            },
+            "fontFamily": {
+                    "hint": ["Inter"],
+                    "subtitle": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-main": ["Inter"],
+                    "metric": ["Inter"],
+                    "page-title": ["Inter"],
+                    "body-secondary": ["Inter"]
+            },
+            "fontSize": {
+                    "hint": ["12px", {"lineHeight": "1.25", "fontWeight": "400"}],
+                    "subtitle": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "1.25", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-main": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "metric": ["30px", {"lineHeight": "1.25", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "page-title": ["24px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                    "body-secondary": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9ff;
+        }
+    </style>
+</head>
+<body class="font-body-main text-on-surface antialiased">
+<!-- SideNavBar Shell -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 flex flex-col gap-1 p-4 transition-all duration-200 ease-in-out font-['Inter'] text-sm antialiased z-50">
+<div class="mb-8 px-2 flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary-600 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-base">terminal</span>
+</div>
+<div>
+<h1 class="text-lg font-bold tracking-tight text-gray-900 dark:text-gray-50 leading-none">Simplers Pro</h1>
+<p class="text-[10px] text-gray-500 font-medium uppercase tracking-widest mt-1">Enterprise Admin</p>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-gray-100 dark:bg-gray-900 text-blue-600 dark:text-blue-400 font-semibold transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span>Inventory</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span>Invoices</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span>Cash Drawers</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">terminal</span>
+<span>Terminals</span>
+</a>
+</nav>
+<div class="mt-auto border-t border-gray-100 pt-4 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-900/50 transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">help</span>
+<span>Help</span>
+</a>
+<div class="mt-4 flex items-center gap-3 px-3 py-2">
+<div class="w-8 h-8 rounded-full bg-gray-200 flex-shrink-0 overflow-hidden">
+<img alt="Admin user profile" class="w-full h-full object-cover" data-alt="Admin user profile professional headshot in studio lighting with neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClmBvfY0iNU3AR5QjaiaEa14bBux2dFwTdUQOahe1zEIuPTtl8kLCT8JM3CsuP3CfCZi-YqjzJ2yr44mDHXvVCbp3Zj8pHWDs96vfLAzgiJYi52ar8NKsaSN1WBuLx4tjVooNh-WvlOuyWkzwQs4XOwE6hHM9Q9g1Y3iA1x_dqQw-e23NbX1L_8beWcIwL4zCUlp8OmHh0OIVVOYPD46xXLlcYJ-9wrb3ZVHRzz79rbh2h0a1ja4_P4U4TPSw2xL-QWlPRyE06"/>
+</div>
+<div class="overflow-hidden">
+<p class="text-xs font-bold text-gray-900 dark:text-gray-50 truncate">Alex Rivera</p>
+<p class="text-[10px] text-gray-500 truncate">System Admin</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 p-lg min-h-screen">
+<!-- Header Section -->
+<header class="mb-xl flex items-center justify-between">
+<div class="flex items-center gap-4">
+<a class="w-10 h-10 flex items-center justify-center rounded-lg border border-gray-200 bg-white hover:bg-gray-50 text-gray-500 transition-colors" href="#">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<div>
+<span class="text-hint font-label-caps text-gray-500 uppercase tracking-widest">Inventory / Products</span>
+<h2 class="text-page-title font-page-title text-gray-900">Premium Wireless Headphones X1</h2>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-base py-sm rounded-lg border border-gray-300 bg-white text-gray-700 font-medium text-body-secondary hover:bg-gray-50 transition-colors">
+                    Cancelar
+                </button>
+<button class="px-base py-sm rounded-lg bg-blue-600 text-white font-medium text-body-secondary hover:bg-blue-700 transition-shadow shadow-sm">
+                    Guardar cambios
+                </button>
+</div>
+</header>
+<!-- Bento Layout -->
+<div class="grid grid-cols-12 gap-lg items-start">
+<!-- Left Panel: Form -->
+<section class="col-span-12 lg:col-span-8 bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+<div class="p-lg border-b border-gray-100 flex items-center justify-between">
+<h3 class="font-subtitle text-subtitle text-gray-900">Información del Producto</h3>
+<span class="px-2 py-1 bg-success-50 text-success-700 text-[10px] font-bold rounded uppercase">Active</span>
+</div>
+<form class="p-lg space-y-lg">
+<div class="grid grid-cols-2 gap-lg">
+<div class="col-span-2 sm:col-span-1">
+<label class="block text-hint font-label-caps text-gray-500 mb-2">NAME</label>
+<input class="w-full rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 text-body-main" type="text" value="Premium Wireless Headphones X1"/>
+</div>
+<div class="col-span-2 sm:col-span-1">
+<label class="block text-hint font-label-caps text-gray-500 mb-2">CODE (SKU)</label>
+<input class="w-full rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 text-body-main font-mono" type="text" value="SKU-8829-X1"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-lg">
+<div class="col-span-2 sm:col-span-1">
+<label class="block text-hint font-label-caps text-gray-500 mb-2">PRICE (USD)</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">$</span>
+<input class="w-full pl-8 rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 text-body-main" type="number" value="249.00"/>
+</div>
+</div>
+<div class="col-span-2 sm:col-span-1">
+<label class="block text-hint font-label-caps text-gray-500 mb-2">COST (USD)</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">$</span>
+<input class="w-full pl-8 rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 text-body-main" type="number" value="120.00"/>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-lg">
+<div class="col-span-3 sm:col-span-1">
+<label class="block text-hint font-label-caps text-gray-500 mb-2">CATEGORY</label>
+<select class="w-full rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 text-body-main bg-white">
+<option>Electronics</option>
+<option>Accessories</option>
+<option>Audio</option>
+</select>
+</div>
+<div class="col-span-3 sm:col-span-1">
+<label class="block text-hint font-label-caps text-gray-500 mb-2">CURRENT STOCK</label>
+<input class="w-full rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 text-body-main" type="number" value="48"/>
+</div>
+<div class="col-span-3 sm:col-span-1">
+<label class="block text-hint font-label-caps text-gray-500 mb-2">SUPPLIER</label>
+<input class="w-full rounded-lg border-gray-300 focus:ring-2 focus:ring-blue-100 focus:border-blue-500 text-body-main" type="text" value="SoundMaster Global"/>
+</div>
+</div>
+<div class="pt-lg border-t border-gray-100 flex items-center justify-between">
+<button class="flex items-center gap-2 text-error-600 font-medium text-body-secondary hover:text-error-700 transition-colors" type="button">
+<span class="material-symbols-outlined text-lg">delete</span>
+                            Eliminar Producto
+                        </button>
+<p class="text-hint text-gray-400 italic">Last updated: 2 hours ago by Alex Rivera</p>
+</div>
+</form>
+</section>
+<!-- Right Panel: Historial -->
+<section class="col-span-12 lg:col-span-4 space-y-lg">
+<div class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+<div class="p-base border-b border-gray-100 bg-gray-50/50">
+<h3 class="font-subtitle text-body-main font-semibold text-gray-900">Historial de Movimientos</h3>
+</div>
+<div class="p-lg">
+<div class="relative space-y-6 before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-[2px] before:bg-gray-100">
+<!-- Timeline Item: Restock -->
+<div class="relative pl-8">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-success-50 border-4 border-white flex items-center justify-center ring-1 ring-success-600">
+<span class="material-symbols-outlined text-[12px] text-success-700" data-weight="fill">add</span>
+</div>
+<div class="flex flex-col">
+<div class="flex justify-between items-start mb-1">
+<span class="text-body-secondary font-semibold text-gray-900">Restock</span>
+<span class="text-hint text-gray-400">Hoy, 10:45 AM</span>
+</div>
+<p class="text-body-secondary text-gray-600">+25 unidades recibidas de SoundMaster</p>
+<div class="mt-2 flex items-center gap-2">
+<div class="w-4 h-4 rounded-full bg-gray-200 overflow-hidden">
+<img alt="User" data-alt="Male employee profile photo small avatar for timeline interaction" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZTPdVjk6DzwMALxjABUGjLwsGPbjHDy1LinNUwxHCYZbdt2iFiU63Q0cqZXhCJsDAXLS6xPlIHdjT0Lo190wwkJGa9BmaiNeiri4h9QuQ7v8zVQu381iPkoJgVHJNcjESnt7fokRN7wRPHYT7UmA5Zu4oqXGjwFK7QlS1fUeNojxcS25MidF9gvlCNrzd-q4EbwECW3Bqz8fEEO9zDHH-jvKY1gY4EcZ-o9-2dTHMvlwfIupxlfHV51AQUU9vRlDCsiflJqcj"/>
+</div>
+<span class="text-hint text-gray-500">Alex Rivera</span>
+</div>
+</div>
+</div>
+<!-- Timeline Item: Sale -->
+<div class="relative pl-8">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-blue-50 border-4 border-white flex items-center justify-center ring-1 ring-blue-600">
+<span class="material-symbols-outlined text-[12px] text-blue-700" data-weight="fill">shopping_cart</span>
+</div>
+<div class="flex flex-col">
+<div class="flex justify-between items-start mb-1">
+<span class="text-body-secondary font-semibold text-gray-900">Sale</span>
+<span class="text-hint text-gray-400">Ayer, 4:20 PM</span>
+</div>
+<p class="text-body-secondary text-gray-600">-2 unidades (Venta #8812)</p>
+<div class="mt-2 flex items-center gap-2">
+<div class="w-4 h-4 rounded-full bg-gray-200 overflow-hidden">
+<img alt="User" data-alt="Female store clerk profile photo small avatar for timeline interaction" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe9zEFflb2_IadIBEkU7L-tVy5hkcIbqMJhsxqukNiSwy38E-WqwT26lukBgT6oj1Xgepn3fNeVVZiSxW_veZTiqGFGu34ipEq0-DVm0OPq7u0Mx0W2peOgYpPKJmTx5Puv1SewCbPDrnBsjD-1aO7-Nnp4OdDOjqWgNLE6Hw1cedmNykFZdFmomspbcujx2idzZXCy95e7Vi87mt5oPy0ty7ozXLXLcuJHkUXTWxXiKamsQJ3hEE7hIFPjUCLVCYnYZo6UtqW"/>
+</div>
+<span class="text-hint text-gray-500">Maria Lopez</span>
+</div>
+</div>
+</div>
+<!-- Timeline Item: Adjustment -->
+<div class="relative pl-8">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-warning-50 border-4 border-white flex items-center justify-center ring-1 ring-warning-600">
+<span class="material-symbols-outlined text-[12px] text-warning-700" data-weight="fill">edit_square</span>
+</div>
+<div class="flex flex-col">
+<div class="flex justify-between items-start mb-1">
+<span class="text-body-secondary font-semibold text-gray-900">Adjustment</span>
+<span class="text-hint text-gray-400">12 Oct, 9:00 AM</span>
+</div>
+<p class="text-body-secondary text-gray-600">Corrección de inventario (-1 dañada)</p>
+<div class="mt-2 flex items-center gap-2">
+<div class="w-4 h-4 rounded-full bg-gray-200 overflow-hidden">
+<img alt="User" data-alt="Male staff member headshot for attribution" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD646SRjgwi_7rJz4tBL49BKMP2BnOMpwkHbrNsVugh773iIH2GkXDikFKitl8FTflnUGCkRgIA0jTBR6ids_5RPRpPLp_O0S5Mu3oS6rsbxHgwSNGJGxY7OaTGCq7JEJqzc0eRqwRnkuXo6htW4FfjRUSmSktduaPCg57g6Y1hw9KL7A9ygeIMP5lUxu8LuAAOrI4BxiTDDTGTm7Z4xP1VjeZxEPnhgqEDqdQTUtcZSRC0c9XTv0fZplsstGq6m8cXIIuSRs8e"/>
+</div>
+<span class="text-hint text-gray-500">Alex Rivera</span>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full mt-lg py-2 border border-gray-200 rounded-lg text-hint font-medium text-gray-600 hover:bg-gray-50 transition-colors">
+                            Ver historial completo
+                        </button>
+</div>
+</div>
+<!-- Secondary Info Card -->
+<div class="bg-blue-600 rounded-xl p-lg text-white shadow-md relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="text-hint font-label-caps opacity-80 mb-1">VENTAS DEL MES</h4>
+<p class="text-metric font-metric mb-2">$12,450.00</p>
+<div class="flex items-center gap-2 text-hint text-success-50 bg-white/10 w-fit px-2 py-1 rounded">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+12.5% vs last month</span>
+</div>
+</div>
+<!-- Decorative element -->
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]">analytics</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+</body></html>
